@@ -10,7 +10,7 @@
 | [gpu-mode/lectures](https://github.com/gpu-mode/lectures) | ⭐ 7.1k | Jupyter Notebook | GPU模式讲座的资料 |
 | [NVIDIA/cccl](https://github.com/NVIDIA/cccl) | ⭐ 2.6k | C++ | CUDA 核心计算库 |
 | [siboehm/SGEMM_CUDA](https://github.com/siboehm/SGEMM_CUDA) | ⭐ 1.4k | Cuda | 从零开始实现的快速 CUDA 矩阵乘法 |
-| [dstdev/awesome-hpc](https://github.com/dstdev/awesome-hpc) | ⭐ 283 |  | 精选HPC优秀软件与工具合集 |
+| [dstdev/awesome-hpc](https://github.com/dstdev/awesome-hpc) | ⭐ 282 |  | 精选HPC优秀软件与工具合集 |
 
 ---
 [⬆ 返回顶部](#top)
