@@ -20,12 +20,12 @@
 | [crazyhottommy/RNA-seq-analysis](https://github.com/crazyhottommy/RNA-seq-analysis) | ⭐ 1.1k | Python | Ming Tang的RNAseq分析笔记 |
 | [mikolmogorov/Flye](https://github.com/mikolmogorov/Flye) | ⭐ 959 | C | 基于重复图谱的单分子测序读段从头组装工具 |
 | [bwa-mem2/bwa-mem2](https://github.com/bwa-mem2/bwa-mem2) | ⭐ 870 | C++ | bwa-mem 的下一代版本 |
-| [openwdl/wdl](https://github.com/openwdl/wdl) | ⭐ 855 |  | 工作流描述语言（WDL）规范 |
+| [openwdl/wdl](https://github.com/openwdl/wdl) | ⭐ 856 |  | 工作流描述语言（WDL）规范 |
 | [crazyhottommy/scRNAseq-analysis-notes](https://github.com/crazyhottommy/scRNAseq-analysis-notes) | ⭐ 846 |  | Ming Tang 的单细胞 RNA 测序分析笔记 |
 | [mdozmorov/scRNA-seq_notes](https://github.com/mdozmorov/scRNA-seq_notes) | ⭐ 831 | R | 单细胞RNA测序分析工具清单 |
 | [bebop/poly](https://github.com/bebop/poly) | ⭐ 740 | Go | 用于工程改造生物体的Go包 |
 | [OysterQAQ/ACG2vec](https://github.com/OysterQAQ/ACG2vec) | ⭐ 579 |  | ACG2vec (Anime Comics Games to vector) are committed to creating a playground th… |
-| [wdecoster/NanoPlot](https://github.com/wdecoster/NanoPlot) | ⭐ 565 | HTML | 用于长读长测序数据的绘图脚本 |
+| [wdecoster/NanoPlot](https://github.com/wdecoster/NanoPlot) | ⭐ 568 | HTML | 用于长读长测序数据的绘图脚本 |
 | [10XGenomics/cellranger](https://github.com/10XGenomics/cellranger) | ⭐ 483 | Rust | 10x Genomics 单细胞分析 |
 | [seqan/seqan3](https://github.com/seqan/seqan3) | ⭐ 465 | C++ | 用于序列分析的现代C++库，包含该库的第3版本及API文档。 |
 | [openbiox/weekly](https://github.com/openbiox/weekly) | ⭐ 461 | HTML | 生信爱好者周刊（每周日发布） |
@@ -53,7 +53,7 @@
 | [rkhetani/In-depth-NGS-Data-Analysis-Course🔀](https://github.com/rkhetani/In-depth-NGS-Data-Analysis-Course) | ⭐ 16 | HTML | 用于分析RNA-Seq、ChIP-Seq和变异检测数据的12天课程资料 |
 | [holtwood-genomics/micos-2024](https://github.com/holtwood-genomics/micos-2024) | ⭐ 11 | Python | 2024"猛犸杯"参赛作品 · 宏基因组学端到端分析流程 |
 | [ArcticMicrobialEcology/Kilpisjarvi-MAGs](https://github.com/ArcticMicrobialEcology/Kilpisjarvi-MAGs) | ⭐ 8 |  |  |
-| [microbiome-immunity-project/metagenome_assembly](https://github.com/microbiome-immunity-project/metagenome_assembly) | ⭐ 7 | Roff | 用于宏基因组组装的WDL工作流 |
+| [microbiome-immunity-project/metagenome_assembly](https://github.com/microbiome-immunity-project/metagenome_assembly) | ⭐ 6 | Roff | 用于宏基因组组装的WDL工作流 |
 | [holtwood-genomics/fastq-tools](https://github.com/holtwood-genomics/fastq-tools) | ⭐ 4 | C++ | 高性能 FASTQ 质控工具（统计/过滤）；零拷贝 I/O、TBB 流水线、C++23 |
 | [holtwood-genomics/fq-compressor](https://github.com/holtwood-genomics/fq-compressor) | ⭐ 4 | C++ | FASTQ 专用压缩归档：列式分离 + 2-bit 碱基打包 + Zstd，三层 XXH64 校验，内存有界。C++23 并发流水线。 |
 | [Roick-Leo/Freesia](https://github.com/Roick-Leo/Freesia) | ⭐ 2 |  | SNV 检测工具 |
