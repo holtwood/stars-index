@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:31:21.873889+00:00",
+ "generated_at": "2026-12-03T03:32:06.207358+00:00",
  "total": 1392,
  "categories": {
   "ai": {
@@ -168,7 +168,7 @@
   {
    "full_name": "fortypercnt/stream-translator",
    "html_url": "https://github.com/fortypercnt/stream-translator",
-   "stars": 269,
+   "stars": 268,
    "language": "Python",
    "topics": [],
    "description": null,
@@ -253,7 +253,7 @@
   {
    "full_name": "datawhalechina/zero-to-sglang",
    "html_url": "https://github.com/datawhalechina/zero-to-sglang",
-   "stars": 2423,
+   "stars": 2436,
    "language": "Python",
    "topics": [
     "cuda",
@@ -297,7 +297,7 @@
   {
    "full_name": "TooonyChen/finallyshell",
    "html_url": "https://github.com/TooonyChen/finallyshell",
-   "stars": 813,
+   "stars": 817,
    "language": "Go",
    "topics": [
     "finalshell",
@@ -319,7 +319,7 @@
   {
    "full_name": "wxyhgk/retain-pdf",
    "html_url": "https://github.com/wxyhgk/retain-pdf",
-   "stars": 2769,
+   "stars": 2771,
    "language": "Python",
    "topics": [
     "document-ai",
@@ -343,7 +343,7 @@
   {
    "full_name": "alienator88/Pearcleaner",
    "html_url": "https://github.com/alienator88/Pearcleaner",
-   "stars": 15227,
+   "stars": 15228,
    "language": "Swift",
    "topics": [],
    "description": "A free, source-available and fair-code licensed mac app cleaner",
@@ -358,7 +358,7 @@
   {
    "full_name": "rxhanson/Rectangle",
    "html_url": "https://github.com/rxhanson/Rectangle",
-   "stars": 30379,
+   "stars": 30387,
    "language": "Swift",
    "topics": [],
    "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
@@ -373,7 +373,7 @@
   {
    "full_name": "aonez/Keka",
    "html_url": "https://github.com/aonez/Keka",
-   "stars": 7742,
+   "stars": 7746,
    "language": "PHP",
    "topics": [
     "7zip",
@@ -401,7 +401,7 @@
   {
    "full_name": "thaw-app/Thaw",
    "html_url": "https://github.com/thaw-app/Thaw",
-   "stars": 12998,
+   "stars": 13011,
    "language": "Swift",
    "topics": [
     "macos",
@@ -425,7 +425,7 @@
   {
    "full_name": "kvcache-ai/Mooncake",
    "html_url": "https://github.com/kvcache-ai/Mooncake",
-   "stars": 7176,
+   "stars": 7185,
    "language": "C++",
    "topics": [
     "disaggregation",
@@ -451,7 +451,7 @@
   {
    "full_name": "bojieli/ai-infra-book",
    "html_url": "https://github.com/bojieli/ai-infra-book",
-   "stars": 8510,
+   "stars": 8538,
    "language": "Python",
    "topics": [
     "accelerator",
@@ -482,7 +482,7 @@
   {
    "full_name": "Saivineeth147/lora-speedrun",
    "html_url": "https://github.com/Saivineeth147/lora-speedrun",
-   "stars": 152,
+   "stars": 153,
    "language": "Python",
    "topics": [
     "benchmark",
@@ -506,7 +506,7 @@
   {
    "full_name": "gpu-mode/reference-kernels",
    "html_url": "https://github.com/gpu-mode/reference-kernels",
-   "stars": 338,
+   "stars": 340,
    "language": "Python",
    "topics": [
     "cuda",
@@ -541,7 +541,7 @@
   {
    "full_name": "deepseek-ai/DeepInfer",
    "html_url": "https://github.com/deepseek-ai/DeepInfer",
-   "stars": 27099,
+   "stars": 27526,
    "language": "Python",
    "topics": [],
    "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
@@ -556,7 +556,7 @@
   {
    "full_name": "deepseek-ai/deepseek-recipe",
    "html_url": "https://github.com/deepseek-ai/deepseek-recipe",
-   "stars": 2945,
+   "stars": 2954,
    "language": "Rust",
    "topics": [],
    "description": null,
@@ -571,7 +571,7 @@
   {
    "full_name": "looplj/axonhub",
    "html_url": "https://github.com/looplj/axonhub",
-   "stars": 5512,
+   "stars": 5511,
    "language": "Go",
    "topics": [
     "agent",
@@ -602,7 +602,7 @@
   {
    "full_name": "JetBrains/thinkrail",
    "html_url": "https://github.com/JetBrains/thinkrail",
-   "stars": 8524,
+   "stars": 8526,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -631,7 +631,7 @@
   {
    "full_name": "yetone/magpie",
    "html_url": "https://github.com/yetone/magpie",
-   "stars": 44457,
+   "stars": 44982,
    "language": "Go",
    "topics": [
     "ai-agents",
@@ -662,7 +662,7 @@
   {
    "full_name": "Tencent/BrowserSkill",
    "html_url": "https://github.com/Tencent/BrowserSkill",
-   "stars": 10867,
+   "stars": 10885,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -681,7 +681,7 @@
   {
    "full_name": "vastsa/FileCodeBox",
    "html_url": "https://github.com/vastsa/FileCodeBox",
-   "stars": 8831,
+   "stars": 8833,
    "language": "Python",
    "topics": [
     "anonymous",
@@ -704,7 +704,7 @@
   {
    "full_name": "angusdevgo/IDM_Pro_Tool",
    "html_url": "https://github.com/angusdevgo/IDM_Pro_Tool",
-   "stars": 2619,
+   "stars": 2629,
    "language": "C#",
    "topics": [],
    "description": "Activation & Lifecycle State Maintenance Toolkit",
@@ -734,7 +734,7 @@
   {
    "full_name": "atuinsh/atuin",
    "html_url": "https://github.com/atuinsh/atuin",
-   "stars": 32785,
+   "stars": 32814,
    "language": "Rust",
    "topics": [
     "ai-agents",
@@ -761,7 +761,7 @@
   {
    "full_name": "bookorbit/bookorbit",
    "html_url": "https://github.com/bookorbit/bookorbit",
-   "stars": 6927,
+   "stars": 6946,
    "language": "TypeScript",
    "topics": [
     "audiobook-player",
@@ -788,7 +788,7 @@
   {
    "full_name": "Dailin521/codex-provider-sync",
    "html_url": "https://github.com/Dailin521/codex-provider-sync",
-   "stars": 3651,
+   "stars": 3652,
    "language": "JavaScript",
    "topics": [
     "avalonia",
@@ -817,31 +817,31 @@
   {
    "full_name": "LibreChat-AI/LibreChat",
    "html_url": "https://github.com/LibreChat-AI/LibreChat",
-   "stars": 47745,
+   "stars": 47772,
    "language": "TypeScript",
    "topics": [
+    "agentic-ai",
     "ai",
+    "ai-agents",
     "anthropic",
-    "artifacts",
-    "aws",
-    "azure",
-    "chatgpt",
-    "chatgpt-clone",
+    "artificial-intelligence",
     "claude",
-    "clone",
     "deepseek",
     "gemini",
-    "google",
-    "gpt-5",
+    "generative-ai",
     "librechat",
+    "llm",
+    "llm-ui",
     "mcp",
-    "o1",
+    "mcp-client",
+    "multi-agent",
+    "ollama",
     "openai",
-    "responses-api",
-    "vision",
-    "webui"
+    "rag",
+    "self-hosted",
+    "skills"
    ],
-   "description": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active",
+   "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
    "description_zh": null,
    "archived": false,
    "fork": false,
@@ -853,7 +853,7 @@
   {
    "full_name": "DEEIX-AI/DEEIX-Chat",
    "html_url": "https://github.com/DEEIX-AI/DEEIX-Chat",
-   "stars": 1643,
+   "stars": 1647,
    "language": "Go",
    "topics": [
     "ai",
@@ -894,7 +894,7 @@
   {
    "full_name": "zai-org/ZCode",
    "html_url": "https://github.com/zai-org/ZCode",
-   "stars": 9011,
+   "stars": 9033,
    "language": "TypeScript",
    "topics": [],
    "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
@@ -909,7 +909,7 @@
   {
    "full_name": "Jia-Ethan/zcode-keysmith",
    "html_url": "https://github.com/Jia-Ethan/zcode-keysmith",
-   "stars": 373,
+   "stars": 374,
    "language": "Python",
    "topics": [
     "agent-tools",
@@ -932,7 +932,7 @@
   {
    "full_name": "Minglink/dsh-infinite-gen-5",
    "html_url": "https://github.com/Minglink/dsh-infinite-gen-5",
-   "stars": 4887,
+   "stars": 4867,
    "language": "JavaScript",
    "topics": [
     "deepseek",
@@ -994,7 +994,7 @@
   {
    "full_name": "nezhahq/nezha",
    "html_url": "https://github.com/nezhahq/nezha",
-   "stars": 10445,
+   "stars": 10447,
    "language": "Go",
    "topics": [
     "monitoring",
@@ -1013,7 +1013,7 @@
   {
    "full_name": "PrivateBin/PrivateBin",
    "html_url": "https://github.com/PrivateBin/PrivateBin",
-   "stars": 8783,
+   "stars": 8784,
    "language": "PHP",
    "topics": [
     "crypto",
@@ -1064,7 +1064,7 @@
   {
    "full_name": "stablyai/orca",
    "html_url": "https://github.com/stablyai/orca",
-   "stars": 149799,
+   "stars": 152107,
    "language": "TypeScript",
    "topics": [
     "agent-ide",
@@ -1100,7 +1100,7 @@
   {
    "full_name": "can1357/oh-my-pi",
    "html_url": "https://github.com/can1357/oh-my-pi",
-   "stars": 40324,
+   "stars": 40405,
    "language": "TypeScript",
    "topics": [
     "ai-agent",
@@ -1154,7 +1154,7 @@
   {
    "full_name": "wechat-miniprogram/weui-miniprogram",
    "html_url": "https://github.com/wechat-miniprogram/weui-miniprogram",
-   "stars": 2436,
+   "stars": 2437,
    "language": "TypeScript",
    "topics": [],
    "description": "小程序WeUI组件库",
@@ -1169,7 +1169,7 @@
   {
    "full_name": "OpenBMB/MiniCPM",
    "html_url": "https://github.com/OpenBMB/MiniCPM",
-   "stars": 11952,
+   "stars": 11959,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "MiniCPM5: SOTA on-device LLMs, small yet powerful.",
@@ -1202,7 +1202,7 @@
   {
    "full_name": "docmost/docmost",
    "html_url": "https://github.com/docmost/docmost",
-   "stars": 22480,
+   "stars": 22496,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -1238,7 +1238,7 @@
   {
    "full_name": "Caldis/Mos",
    "html_url": "https://github.com/Caldis/Mos",
-   "stars": 22044,
+   "stars": 22052,
    "language": "Swift",
    "topics": [
     "homebrew",
@@ -1264,7 +1264,7 @@
   {
    "full_name": "p0deje/Maccy",
    "html_url": "https://github.com/p0deje/Maccy",
-   "stars": 22555,
+   "stars": 22572,
    "language": "Swift",
    "topics": [
     "clipboard-manager",
@@ -1298,7 +1298,7 @@
   {
    "full_name": "openchamber/openchamber",
    "html_url": "https://github.com/openchamber/openchamber",
-   "stars": 13452,
+   "stars": 13485,
    "language": "TypeScript",
    "topics": [
     "agentic-engineering",
@@ -1319,7 +1319,7 @@
   {
    "full_name": "alibaba/zvec",
    "html_url": "https://github.com/alibaba/zvec",
-   "stars": 16314,
+   "stars": 16317,
    "language": "C++",
    "topics": [
     "agent-skills",
@@ -1374,7 +1374,7 @@
   {
    "full_name": "charmbracelet/freeze",
    "html_url": "https://github.com/charmbracelet/freeze",
-   "stars": 4928,
+   "stars": 4932,
    "language": "Go",
    "topics": [],
    "description": "Generate images of code and terminal output 📸",
@@ -1389,7 +1389,7 @@
   {
    "full_name": "ShareX/ShareX",
    "html_url": "https://github.com/ShareX/ShareX",
-   "stars": 41586,
+   "stars": 41621,
    "language": "C#",
    "topics": [
     "avalonia",
@@ -1425,7 +1425,7 @@
   {
    "full_name": "zellij-org/zellij",
    "html_url": "https://github.com/zellij-org/zellij",
-   "stars": 36404,
+   "stars": 36453,
    "language": "Rust",
    "topics": [
     "multiplexer",
@@ -1444,7 +1444,7 @@
   {
    "full_name": "Kuddev/pebrel",
    "html_url": "https://github.com/Kuddev/pebrel",
-   "stars": 3967,
+   "stars": 4007,
    "language": "Rust",
    "topics": [
     "ai-cli",
@@ -1498,7 +1498,7 @@
   {
    "full_name": "MAXeaglet/commandcode-proxy",
    "html_url": "https://github.com/MAXeaglet/commandcode-proxy",
-   "stars": 806,
+   "stars": 807,
    "language": "JavaScript",
    "topics": [],
    "description": "Command Code API 反代代理，兼容 OpenAI 与 Anthropic 接口 | Reverse proxy exposing Command Code API as OpenAI- and Anthropic-compatible endpoints",
@@ -1513,7 +1513,7 @@
   {
    "full_name": "NousResearch/hermes-agent",
    "html_url": "https://github.com/NousResearch/hermes-agent",
-   "stars": 267552,
+   "stars": 267843,
    "language": "Python",
    "topics": [
     "ai",
@@ -1542,7 +1542,7 @@
   {
    "full_name": "tt-a1i/archify",
    "html_url": "https://github.com/tt-a1i/archify",
-   "stars": 102203,
+   "stars": 102612,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -1666,7 +1666,7 @@
   {
    "full_name": "AnnaSuSu/TechSpar",
    "html_url": "https://github.com/AnnaSuSu/TechSpar",
-   "stars": 1147,
+   "stars": 1146,
    "language": "TypeScript",
    "topics": [
     "ai-interview",
@@ -1690,7 +1690,7 @@
   {
    "full_name": "CometixSpace/CCursor",
    "html_url": "https://github.com/CometixSpace/CCursor",
-   "stars": 1222,
+   "stars": 1224,
    "language": "TypeScript",
    "topics": [
     "cursor"
@@ -1707,7 +1707,7 @@
   {
    "full_name": "gethomepage/homepage",
    "html_url": "https://github.com/gethomepage/homepage",
-   "stars": 33910,
+   "stars": 33921,
    "language": "JavaScript",
    "topics": [
     "docker",
@@ -1745,7 +1745,7 @@
   {
    "full_name": "OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL",
    "html_url": "https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL",
-   "stars": 1017,
+   "stars": 1022,
    "language": null,
    "topics": [],
    "description": "去AI味提示词-作家增强-SKILL",
@@ -1760,7 +1760,7 @@
   {
    "full_name": "louislam/dockge",
    "html_url": "https://github.com/louislam/dockge",
-   "stars": 24947,
+   "stars": 24953,
    "language": "TypeScript",
    "topics": [
     "docker",
@@ -1789,7 +1789,7 @@
   {
    "full_name": "louislam/uptime-kuma",
    "html_url": "https://github.com/louislam/uptime-kuma",
-   "stars": 95110,
+   "stars": 95141,
    "language": "JavaScript",
    "topics": [
     "docker",
@@ -1817,7 +1817,7 @@
   {
    "full_name": "sissbruecker/linkding",
    "html_url": "https://github.com/sissbruecker/linkding",
-   "stars": 11491,
+   "stars": 11494,
    "language": "Python",
    "topics": [
     "bookmark-manager",
@@ -1837,7 +1837,7 @@
   {
    "full_name": "paperless-ngx/paperless-ngx",
    "html_url": "https://github.com/paperless-ngx/paperless-ngx",
-   "stars": 48864,
+   "stars": 48891,
    "language": "Python",
    "topics": [
     "ai",
@@ -1880,7 +1880,7 @@
   {
    "full_name": "Christ9038/Ydisks-Xianyu-Helper",
    "html_url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
-   "stars": 2560,
+   "stars": 2579,
    "language": "Go",
    "topics": [
     "xianyu",
@@ -1901,7 +1901,7 @@
   {
    "full_name": "huifer/WellAlly-health",
    "html_url": "https://github.com/huifer/WellAlly-health",
-   "stars": 969,
+   "stars": 970,
    "language": "Shell",
    "topics": [
     "claude",
@@ -1921,7 +1921,7 @@
   {
    "full_name": "henrygd/beszel",
    "html_url": "https://github.com/henrygd/beszel",
-   "stars": 27788,
+   "stars": 27808,
    "language": "Go",
    "topics": [
     "homelab",
@@ -1940,7 +1940,7 @@
   {
    "full_name": "searxng/searxng",
    "html_url": "https://github.com/searxng/searxng",
-   "stars": 40078,
+   "stars": 40123,
    "language": "Python",
    "topics": [
     "bing",
@@ -1971,7 +1971,7 @@
   {
    "full_name": "baidu-baige/LoongForge",
    "html_url": "https://github.com/baidu-baige/LoongForge",
-   "stars": 986,
+   "stars": 997,
    "language": "Python",
    "topics": [
     "gpu",
@@ -2001,7 +2001,7 @@
   {
    "full_name": "ttionya/vaultwarden-backup",
    "html_url": "https://github.com/ttionya/vaultwarden-backup",
-   "stars": 1923,
+   "stars": 1925,
    "language": "Shell",
    "topics": [
     "bitwarden-rs",
@@ -2021,7 +2021,7 @@
   {
    "full_name": "Mailu/Mailu",
    "html_url": "https://github.com/Mailu/Mailu",
-   "stars": 7648,
+   "stars": 7649,
    "language": "Python",
    "topics": [
     "2fa",
@@ -2052,7 +2052,7 @@
   {
    "full_name": "DigitalPlatDev/FreeDomain",
    "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
-   "stars": 209806,
+   "stars": 209920,
    "language": "Markdown",
    "topics": [
     "digitalplat",
@@ -2083,7 +2083,7 @@
   {
    "full_name": "docker-mailserver/docker-mailserver",
    "html_url": "https://github.com/docker-mailserver/docker-mailserver",
-   "stars": 19789,
+   "stars": 19794,
    "language": "Shell",
    "topics": [
     "container",
@@ -2105,7 +2105,7 @@
   {
    "full_name": "dani-garcia/vaultwarden",
    "html_url": "https://github.com/dani-garcia/vaultwarden",
-   "stars": 71960,
+   "stars": 72019,
    "language": "Rust",
    "topics": [
     "bitwarden",
@@ -2127,7 +2127,7 @@
   {
    "full_name": "yjh051108/dsh-routing-suite",
    "html_url": "https://github.com/yjh051108/dsh-routing-suite",
-   "stars": 7028,
+   "stars": 7031,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -2148,7 +2148,7 @@
   {
    "full_name": "xiaobright/dsh-anchored-standard",
    "html_url": "https://github.com/xiaobright/dsh-anchored-standard",
-   "stars": 3701,
+   "stars": 3700,
    "language": "JavaScript",
    "topics": [
     "deepseek",
@@ -2189,7 +2189,7 @@
   {
    "full_name": "reubeno/brush",
    "html_url": "https://github.com/reubeno/brush",
-   "stars": 2473,
+   "stars": 2475,
    "language": "Rust",
    "topics": [
     "bash",
@@ -2210,7 +2210,7 @@
   {
    "full_name": "deepseek-ai/deepseek-harness",
    "html_url": "https://github.com/deepseek-ai/deepseek-harness",
-   "stars": 289797,
+   "stars": 290252,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -2230,7 +2230,7 @@
   {
    "full_name": "mudkipme/MoeMemosAndroid",
    "html_url": "https://github.com/mudkipme/MoeMemosAndroid",
-   "stars": 1261,
+   "stars": 1262,
    "language": "Kotlin",
    "topics": [
     "android-application",
@@ -2254,7 +2254,7 @@
   {
    "full_name": "bin456789/reinstall",
    "html_url": "https://github.com/bin456789/reinstall",
-   "stars": 14345,
+   "stars": 14358,
    "language": "Shell",
    "topics": [
     "alpine",
@@ -2312,7 +2312,7 @@
   {
    "full_name": "vrtmrz/obsidian-livesync",
    "html_url": "https://github.com/vrtmrz/obsidian-livesync",
-   "stars": 13123,
+   "stars": 13129,
    "language": "TypeScript",
    "topics": [],
    "description": null,
@@ -2376,7 +2376,7 @@
   {
    "full_name": "gpu-mode/lectures",
    "html_url": "https://github.com/gpu-mode/lectures",
-   "stars": 7157,
+   "stars": 7159,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "Material for gpu-mode lectures",
@@ -2391,7 +2391,7 @@
   {
    "full_name": "siboehm/SGEMM_CUDA",
    "html_url": "https://github.com/siboehm/SGEMM_CUDA",
-   "stars": 1373,
+   "stars": 1374,
    "language": "Cuda",
    "topics": [],
    "description": "Fast CUDA matrix multiplication from scratch",
@@ -2406,7 +2406,7 @@
   {
    "full_name": "manaflow-ai/cmux",
    "html_url": "https://github.com/manaflow-ai/cmux",
-   "stars": 29057,
+   "stars": 29070,
    "language": "Swift",
    "topics": [
     "amp",
@@ -2455,7 +2455,7 @@
   {
    "full_name": "karpathy/minGPT",
    "html_url": "https://github.com/karpathy/minGPT",
-   "stars": 25071,
+   "stars": 25073,
    "language": "Python",
    "topics": [],
    "description": "A minimal PyTorch re-implementation of the OpenAI GPT (Generative Pretrained Transformer) training",
@@ -2490,7 +2490,7 @@
   {
    "full_name": "sirmalloc/ccstatusline",
    "html_url": "https://github.com/sirmalloc/ccstatusline",
-   "stars": 13718,
+   "stars": 13726,
    "language": "TypeScript",
    "topics": [
     "ai-tools",
@@ -2516,7 +2516,7 @@
   {
    "full_name": "shadcn/improve",
    "html_url": "https://github.com/shadcn/improve",
-   "stars": 12251,
+   "stars": 12259,
    "language": null,
    "topics": [],
    "description": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
@@ -2531,7 +2531,7 @@
   {
    "full_name": "xai-org/grok-build",
    "html_url": "https://github.com/xai-org/grok-build",
-   "stars": 28042,
+   "stars": 28073,
    "language": "Rust",
    "topics": [],
    "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
@@ -2546,7 +2546,7 @@
   {
    "full_name": "GothenburgBitFactory/taskwarrior",
    "html_url": "https://github.com/GothenburgBitFactory/taskwarrior",
-   "stars": 6193,
+   "stars": 6195,
    "language": "C++",
    "topics": [
     "gtd",
@@ -2567,7 +2567,7 @@
   {
    "full_name": "NVIDIA/stdexec",
    "html_url": "https://github.com/NVIDIA/stdexec",
-   "stars": 2500,
+   "stars": 2503,
    "language": "C++",
    "topics": [],
    "description": "`std::execution`, the standard C++ framework for asynchronous and parallel programming.",
@@ -2609,7 +2609,7 @@
   {
    "full_name": "eatmoreduck/boss-zhipin-scraper",
    "html_url": "https://github.com/eatmoreduck/boss-zhipin-scraper",
-   "stars": 1837,
+   "stars": 1839,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -2639,7 +2639,7 @@
   {
    "full_name": "binaricat/Netcatty",
    "html_url": "https://github.com/binaricat/Netcatty",
-   "stars": 7758,
+   "stars": 7812,
    "language": "TypeScript",
    "topics": [
     "electron",
@@ -2700,7 +2700,7 @@
   {
    "full_name": "sgl-project/sglang",
    "html_url": "https://github.com/sgl-project/sglang",
-   "stars": 39275,
+   "stars": 39314,
    "language": "Python",
    "topics": [
     "attention",
@@ -2763,7 +2763,7 @@
   {
    "full_name": "triton-lang/triton",
    "html_url": "https://github.com/triton-lang/triton",
-   "stars": 20672,
+   "stars": 20679,
    "language": "MLIR",
    "topics": [],
    "description": "Development repository for the Triton language and compiler",
@@ -2802,7 +2802,7 @@
   {
    "full_name": "hackjutsu/Lepton",
    "html_url": "https://github.com/hackjutsu/Lepton",
-   "stars": 10348,
+   "stars": 10349,
    "language": "JavaScript",
    "topics": [
     "desktop-client",
@@ -2863,7 +2863,7 @@
   {
    "full_name": "GanyuanRan/Aegis",
    "html_url": "https://github.com/GanyuanRan/Aegis",
-   "stars": 1459,
+   "stars": 1460,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -2952,7 +2952,7 @@
   {
    "full_name": "XiaomiMiMo/MiMo-Code",
    "html_url": "https://github.com/XiaomiMiMo/MiMo-Code",
-   "stars": 13801,
+   "stars": 13804,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -2973,7 +2973,7 @@
   {
    "full_name": "danielmiessler/LifeOS",
    "html_url": "https://github.com/danielmiessler/LifeOS",
-   "stars": 20655,
+   "stars": 20691,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -2998,7 +2998,7 @@
   {
    "full_name": "geekxh/hello-algorithm",
    "html_url": "https://github.com/geekxh/hello-algorithm",
-   "stars": 36109,
+   "stars": 36110,
    "language": "Java",
    "topics": [
     "algorithms",
@@ -3019,7 +3019,7 @@
   {
    "full_name": "taizilongxu/interview_python",
    "html_url": "https://github.com/taizilongxu/interview_python",
-   "stars": 17427,
+   "stars": 17428,
    "language": "Shell",
    "topics": [],
    "description": "关于Python的面试题",
@@ -3035,7 +3035,7 @@
   {
    "full_name": "karanpratapsingh/system-design",
    "html_url": "https://github.com/karanpratapsingh/system-design",
-   "stars": 47198,
+   "stars": 47221,
    "language": null,
    "topics": [
     "architecture",
@@ -3062,7 +3062,7 @@
   {
    "full_name": "genieincodebottle/generative-ai",
    "html_url": "https://github.com/genieincodebottle/generative-ai",
-   "stars": 2681,
+   "stars": 2680,
    "language": "Jupyter Notebook",
    "topics": [
     "agentic-ai",
@@ -3099,7 +3099,7 @@
   {
    "full_name": "dunwu/db-tutorial",
    "html_url": "https://github.com/dunwu/db-tutorial",
-   "stars": 5386,
+   "stars": 5387,
    "language": "Java",
    "topics": [
     "database",
@@ -3125,7 +3125,7 @@
   {
    "full_name": "andkret/Cookbook",
    "html_url": "https://github.com/andkret/Cookbook",
-   "stars": 15613,
+   "stars": 15617,
    "language": "Python",
    "topics": [
     "best-practices",
@@ -3147,7 +3147,7 @@
   {
    "full_name": "donnemartin/interactive-coding-challenges",
    "html_url": "https://github.com/donnemartin/interactive-coding-challenges",
-   "stars": 31984,
+   "stars": 31985,
    "language": "Python",
    "topics": [
     "algorithm",
@@ -3173,7 +3173,7 @@
   {
    "full_name": "Wechat-ggGitHub/Awesome-GitHub-Repo",
    "html_url": "https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo",
-   "stars": 17460,
+   "stars": 17461,
    "language": null,
    "topics": [],
    "description": "收集整理 GitHub 上高质量、有趣的开源项目。",
@@ -3188,7 +3188,7 @@
   {
    "full_name": "GitHubDaily/GitHubDaily",
    "html_url": "https://github.com/GitHubDaily/GitHubDaily",
-   "stars": 48608,
+   "stars": 48618,
    "language": null,
    "topics": [
     "ai",
@@ -3220,7 +3220,7 @@
   {
    "full_name": "DataExpert-io/data-engineer-handbook",
    "html_url": "https://github.com/DataExpert-io/data-engineer-handbook",
-   "stars": 45346,
+   "stars": 45355,
    "language": "Jupyter Notebook",
    "topics": [
     "apachespark",
@@ -3242,7 +3242,7 @@
   {
    "full_name": "luhengshiwo/LLMForEverybody",
    "html_url": "https://github.com/luhengshiwo/LLMForEverybody",
-   "stars": 7599,
+   "stars": 7603,
    "language": "Jupyter Notebook",
    "topics": [
     "agent",
@@ -3279,7 +3279,7 @@
   {
    "full_name": "dipjul/Grokking-the-Coding-Interview-Patterns-for-Coding-Questions",
    "html_url": "https://github.com/dipjul/Grokking-the-Coding-Interview-Patterns-for-Coding-Questions",
-   "stars": 4494,
+   "stars": 4496,
    "language": null,
    "topics": [
     "algorithm",
@@ -3324,7 +3324,7 @@
   {
    "full_name": "liquidslr/leetcode-company-wise-problems",
    "html_url": "https://github.com/liquidslr/leetcode-company-wise-problems",
-   "stars": 35972,
+   "stars": 36121,
    "language": null,
    "topics": [
     "amazon-interview",
@@ -3381,7 +3381,7 @@
   {
    "full_name": "0voice/Campus_recruitment_interview_questions",
    "html_url": "https://github.com/0voice/Campus_recruitment_interview_questions",
-   "stars": 4070,
+   "stars": 4071,
    "language": null,
    "topics": [
     "awesome",
@@ -3495,7 +3495,7 @@
   {
    "full_name": "cybergeekgyan/Quant-Developers-Resources",
    "html_url": "https://github.com/cybergeekgyan/Quant-Developers-Resources",
-   "stars": 4217,
+   "stars": 4227,
    "language": "Python",
    "topics": [
     "algorithmic-trading",
@@ -3551,7 +3551,7 @@
   {
    "full_name": "aishwaryanr/awesome-generative-ai-guide",
    "html_url": "https://github.com/aishwaryanr/awesome-generative-ai-guide",
-   "stars": 30465,
+   "stars": 30482,
    "language": "HTML",
    "topics": [
     "awesome",
@@ -3627,7 +3627,7 @@
   {
    "full_name": "LambdaLabsML/distributed-training-guide",
    "html_url": "https://github.com/LambdaLabsML/distributed-training-guide",
-   "stars": 637,
+   "stars": 638,
    "language": "Python",
    "topics": [
     "cluster",
@@ -3718,7 +3718,7 @@
   {
    "full_name": "alexeygrigorev/ai-engineering-field-guide",
    "html_url": "https://github.com/alexeygrigorev/ai-engineering-field-guide",
-   "stars": 6203,
+   "stars": 6207,
    "language": "HTML",
    "topics": [],
    "description": "Research into AI engineering interview assignments, take-home challenges, and hiring practices from 2026",
@@ -3753,7 +3753,7 @@
   {
    "full_name": "amitshekhariitbhu/ai-engineering-interview-questions",
    "html_url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions",
-   "stars": 3778,
+   "stars": 3783,
    "language": "Markdown",
    "topics": [
     "agents",
@@ -3813,7 +3813,7 @@
   {
    "full_name": "microsoft/coreutils",
    "html_url": "https://github.com/microsoft/coreutils",
-   "stars": 5415,
+   "stars": 5414,
    "language": "Rust",
    "topics": [
     "command-line-tool",
@@ -3872,7 +3872,7 @@
   {
    "full_name": "OthmanAdi/planning-with-files",
    "html_url": "https://github.com/OthmanAdi/planning-with-files",
-   "stars": 28317,
+   "stars": 28341,
    "language": "Shell",
    "topics": [
     "agent-skills",
@@ -3908,7 +3908,7 @@
   {
    "full_name": "muratcankoylan/Agent-Skills-for-Context-Engineering",
    "html_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
-   "stars": 18469,
+   "stars": 18477,
    "language": "Python",
    "topics": [],
    "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
@@ -3923,7 +3923,7 @@
   {
    "full_name": "BigPizzaV3/CodexPlusPlus",
    "html_url": "https://github.com/BigPizzaV3/CodexPlusPlus",
-   "stars": 33467,
+   "stars": 33493,
    "language": "Rust",
    "topics": [],
    "description": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
@@ -3938,7 +3938,7 @@
   {
    "full_name": "MoonshotAI/kimi-code",
    "html_url": "https://github.com/MoonshotAI/kimi-code",
-   "stars": 8343,
+   "stars": 8349,
    "language": "TypeScript",
    "topics": [],
    "description": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents",
@@ -4003,7 +4003,7 @@
   {
    "full_name": "psmux/psmux",
    "html_url": "https://github.com/psmux/psmux",
-   "stars": 3922,
+   "stars": 3927,
    "language": "PowerShell",
    "topics": [
     "cli",
@@ -4035,7 +4035,7 @@
   {
    "full_name": "OpenBMB/MiniCPM-V",
    "html_url": "https://github.com/OpenBMB/MiniCPM-V",
-   "stars": 27217,
+   "stars": 27224,
    "language": "Python",
    "topics": [
     "minicpm",
@@ -4078,7 +4078,7 @@
   {
    "full_name": "vercel-labs/agent-skills",
    "html_url": "https://github.com/vercel-labs/agent-skills",
-   "stars": 35317,
+   "stars": 35370,
    "language": "JavaScript",
    "topics": [],
    "description": "Vercel's official collection of agent skills",
@@ -4093,7 +4093,7 @@
   {
    "full_name": "mxyhi/ok-skills",
    "html_url": "https://github.com/mxyhi/ok-skills",
-   "stars": 518,
+   "stars": 519,
    "language": "HTML",
    "topics": [
     "agent-skills",
@@ -4125,7 +4125,7 @@
   {
    "full_name": "karpathy/nanochat",
    "html_url": "https://github.com/karpathy/nanochat",
-   "stars": 61033,
+   "stars": 61053,
    "language": "Python",
    "topics": [],
    "description": "The best ChatGPT that $100 can buy.",
@@ -4155,7 +4155,7 @@
   {
    "full_name": "RethinkFun/DeepLearning",
    "html_url": "https://github.com/RethinkFun/DeepLearning",
-   "stars": 465,
+   "stars": 466,
    "language": "Python",
    "topics": [],
    "description": null,
@@ -4220,7 +4220,7 @@
   {
    "full_name": "deepseek-ai/TileKernels",
    "html_url": "https://github.com/deepseek-ai/TileKernels",
-   "stars": 2106,
+   "stars": 2111,
    "language": "Python",
    "topics": [],
    "description": "A kernel library written in tilelang",
@@ -4235,7 +4235,7 @@
   {
    "full_name": "jlcodes99/cockpit-tools",
    "html_url": "https://github.com/jlcodes99/cockpit-tools",
-   "stars": 20847,
+   "stars": 20900,
    "language": "Rust",
    "topics": [
     "account-manager",
@@ -4260,7 +4260,7 @@
   {
    "full_name": "a9gent/mindfs",
    "html_url": "https://github.com/a9gent/mindfs",
-   "stars": 1888,
+   "stars": 1889,
    "language": "TypeScript",
    "topics": [],
    "description": "Access your personal AI agents and workstation data anywhere, anytime through MindFS.",
@@ -4275,7 +4275,7 @@
   {
    "full_name": "aaif-goose/goose",
    "html_url": "https://github.com/aaif-goose/goose",
-   "stars": 57216,
+   "stars": 57261,
    "language": "Rust",
    "topics": [
     "acp",
@@ -4295,7 +4295,7 @@
   {
    "full_name": "JuliusBrussee/caveman",
    "html_url": "https://github.com/JuliusBrussee/caveman",
-   "stars": 124256,
+   "stars": 124490,
    "language": "Go",
    "topics": [
     "ai",
@@ -4321,7 +4321,7 @@
   {
    "full_name": "Rabithua/Rote",
    "html_url": "https://github.com/Rabithua/Rote",
-   "stars": 1050,
+   "stars": 1051,
    "language": "TypeScript",
    "topics": [
     "bun",
@@ -4345,7 +4345,7 @@
   {
    "full_name": "earendil-works/pi",
    "html_url": "https://github.com/earendil-works/pi",
-   "stars": 125134,
+   "stars": 125334,
    "language": "TypeScript",
    "topics": [],
    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
@@ -4360,7 +4360,7 @@
   {
    "full_name": "twpayne/chezmoi",
    "html_url": "https://github.com/twpayne/chezmoi",
-   "stars": 22427,
+   "stars": 22436,
    "language": "Go",
    "topics": [
     "configuration",
@@ -4431,7 +4431,7 @@
   {
    "full_name": "wzsx150/MobaXterm_CN",
    "html_url": "https://github.com/wzsx150/MobaXterm_CN",
-   "stars": 673,
+   "stars": 674,
    "language": null,
    "topics": [],
    "description": "MobaXterm 综合远程工具 汉化版",
@@ -4446,7 +4446,7 @@
   {
    "full_name": "amir1376/ab-download-manager",
    "html_url": "https://github.com/amir1376/ab-download-manager",
-   "stars": 19670,
+   "stars": 19694,
    "language": "Kotlin",
    "topics": [
     "chrome",
@@ -4477,7 +4477,7 @@
   {
    "full_name": "MarkEdit-app/MarkEdit",
    "html_url": "https://github.com/MarkEdit-app/MarkEdit",
-   "stars": 6049,
+   "stars": 6056,
    "language": "Swift",
    "topics": [
     "codemirror",
@@ -4502,7 +4502,7 @@
   {
    "full_name": "jaywcjlove/linux-command",
    "html_url": "https://github.com/jaywcjlove/linux-command",
-   "stars": 37382,
+   "stars": 37391,
    "language": "Markdown",
    "topics": [
     "bash",
@@ -4532,7 +4532,7 @@
   {
    "full_name": "uutils/coreutils",
    "html_url": "https://github.com/uutils/coreutils",
-   "stars": 24470,
+   "stars": 24472,
    "language": "Rust",
    "topics": [
     "busybox",
@@ -4554,7 +4554,7 @@
   {
    "full_name": "ghostty-org/ghostty",
    "html_url": "https://github.com/ghostty-org/ghostty",
-   "stars": 64689,
+   "stars": 64740,
    "language": "Zig",
    "topics": [],
    "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
@@ -4584,10 +4584,24 @@
   {
    "full_name": "ZMGID/kivio",
    "html_url": "https://github.com/ZMGID/kivio",
-   "stars": 581,
+   "stars": 587,
    "language": "Rust",
-   "topics": [],
-   "description": null,
+   "topics": [
+    "ai-agent",
+    "byok",
+    "claude-code",
+    "desktop-app",
+    "macos",
+    "mcp",
+    "ocr",
+    "openai-codex",
+    "opencode",
+    "rust",
+    "tauri",
+    "translation",
+    "windows"
+   ],
+   "description": "Open-source desktop workspace for the coding CLIs you already use (Claude Code, Codex, OpenCode, and more), plus a Rust agent, translation, and screen Q&A.",
    "description_zh": "",
    "archived": false,
    "fork": false,
@@ -4659,7 +4673,7 @@
   {
    "full_name": "mattpocock/skills",
    "html_url": "https://github.com/mattpocock/skills",
-   "stars": 337267,
+   "stars": 337992,
    "language": "Shell",
    "topics": [],
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
@@ -4674,7 +4688,7 @@
   {
    "full_name": "code-yeongyu/oh-my-openagent",
    "html_url": "https://github.com/code-yeongyu/oh-my-openagent",
-   "stars": 71263,
+   "stars": 71297,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -4750,7 +4764,7 @@
   {
    "full_name": "warpdotdev/warp",
    "html_url": "https://github.com/warpdotdev/warp",
-   "stars": 66196,
+   "stars": 66205,
    "language": "Rust",
    "topics": [
     "bash",
@@ -4774,7 +4788,7 @@
   {
    "full_name": "junhoyeo/tokscale",
    "html_url": "https://github.com/junhoyeo/tokscale",
-   "stars": 5932,
+   "stars": 5940,
    "language": "Rust",
    "topics": [
     "ai",
@@ -4810,7 +4824,7 @@
   {
    "full_name": "hellowind777/hello2cc",
    "html_url": "https://github.com/hellowind777/hello2cc",
-   "stars": 684,
+   "stars": 683,
    "language": "JavaScript",
    "topics": [],
    "description": "Native-first Claude Code plugin for third-party models with silent Agent model injection and output styles.",
@@ -4840,7 +4854,7 @@
   {
    "full_name": "DetachHead/rebased",
    "html_url": "https://github.com/DetachHead/rebased",
-   "stars": 6662,
+   "stars": 6681,
    "language": "Java",
    "topics": [],
    "description": "A git client based on the IntelliJ platform",
@@ -4855,7 +4869,7 @@
   {
    "full_name": "OpenCoworkAI/open-codesign",
    "html_url": "https://github.com/OpenCoworkAI/open-codesign",
-   "stars": 8312,
+   "stars": 8314,
    "language": "TypeScript",
    "topics": [
     "ai-design",
@@ -4891,7 +4905,7 @@
   {
    "full_name": "codestable/CodeStable",
    "html_url": "https://github.com/codestable/CodeStable",
-   "stars": 1103,
+   "stars": 1102,
    "language": "Python",
    "topics": [],
    "description": "CodeStable 是一套面向严肃软件工程、坚持人在环的 AI 编码工作流。它不以编排 Agent 为中心，而是组织需求、架构、特性、问题与历史决策，让 Codex 和 Claude 驱动的开发过程可控、可追溯、可持续演进。",
@@ -4906,7 +4920,7 @@
   {
    "full_name": "catlog22/maestro-flow",
    "html_url": "https://github.com/catlog22/maestro-flow",
-   "stars": 581,
+   "stars": 582,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -4932,7 +4946,7 @@
   {
    "full_name": "obra/superpowers",
    "html_url": "https://github.com/obra/superpowers",
-   "stars": 330682,
+   "stars": 331546,
    "language": "Shell",
    "topics": [
     "ai",
@@ -4956,7 +4970,7 @@
   {
    "full_name": "bmad-code-org/BMAD-METHOD",
    "html_url": "https://github.com/bmad-code-org/BMAD-METHOD",
-   "stars": 56025,
+   "stars": 56095,
    "language": "Python",
    "topics": [
     "agile",
@@ -4977,7 +4991,7 @@
   {
    "full_name": "microsoft/TRELLIS",
    "html_url": "https://github.com/microsoft/TRELLIS",
-   "stars": 14441,
+   "stars": 14444,
    "language": "Python",
    "topics": [
     "3d",
@@ -4998,7 +5012,7 @@
   {
    "full_name": "Fission-AI/OpenSpec",
    "html_url": "https://github.com/Fission-AI/OpenSpec",
-   "stars": 76218,
+   "stars": 76291,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -5054,7 +5068,7 @@
   {
    "full_name": "multica-ai/andrej-karpathy-skills",
    "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
-   "stars": 237862,
+   "stars": 238103,
    "language": null,
    "topics": [],
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
@@ -5069,7 +5083,7 @@
   {
    "full_name": "datawhalechina/hello-agents",
    "html_url": "https://github.com/datawhalechina/hello-agents",
-   "stars": 88401,
+   "stars": 88522,
    "language": "Python",
    "topics": [
     "agent",
@@ -5089,7 +5103,7 @@
   {
    "full_name": "ComposioHQ/awesome-claude-skills",
    "html_url": "https://github.com/ComposioHQ/awesome-claude-skills",
-   "stars": 80811,
+   "stars": 80879,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -5141,7 +5155,7 @@
   {
    "full_name": "rtk-ai/rtk",
    "html_url": "https://github.com/rtk-ai/rtk",
-   "stars": 88463,
+   "stars": 88605,
    "language": "Rust",
    "topics": [
     "agentic-coding",
@@ -5313,7 +5327,7 @@
   {
    "full_name": "lsdefine/GenericAgent",
    "html_url": "https://github.com/lsdefine/GenericAgent",
-   "stars": 14499,
+   "stars": 14506,
    "language": "Python",
    "topics": [
     "ai-agent",
@@ -5344,7 +5358,7 @@
   {
    "full_name": "zhukunpenglinyutong/desktop-cc-gui",
    "html_url": "https://github.com/zhukunpenglinyutong/desktop-cc-gui",
-   "stars": 4638,
+   "stars": 4642,
    "language": "TypeScript",
    "topics": [
     "ai-coding",
@@ -5368,7 +5382,7 @@
   {
    "full_name": "Mouseww/anything-analyzer",
    "html_url": "https://github.com/Mouseww/anything-analyzer",
-   "stars": 3944,
+   "stars": 3950,
    "language": "TypeScript",
    "topics": [
     "2api",
@@ -5409,7 +5423,7 @@
   {
    "full_name": "funny-vibes/agent-vibes",
    "html_url": "https://github.com/funny-vibes/agent-vibes",
-   "stars": 361,
+   "stars": 362,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -5434,7 +5448,7 @@
   {
    "full_name": "ztx888/HaloWebUI",
    "html_url": "https://github.com/ztx888/HaloWebUI",
-   "stars": 1146,
+   "stars": 1145,
    "language": "Python",
    "topics": [],
    "description": "基于官方OpenWebUI，汉化界面提高中文使用体验，增加了模型计费和用量统计",
@@ -5490,7 +5504,7 @@
   {
    "full_name": "sigoden/aichat",
    "html_url": "https://github.com/sigoden/aichat",
-   "stars": 10623,
+   "stars": 10625,
    "language": "Rust",
    "topics": [
     "ai",
@@ -5520,7 +5534,7 @@
   {
    "full_name": "TheR1D/shell_gpt",
    "html_url": "https://github.com/TheR1D/shell_gpt",
-   "stars": 12332,
+   "stars": 12334,
    "language": "Python",
    "topics": [
     "chatgpt",
@@ -5552,7 +5566,7 @@
   {
    "full_name": "breezewish/CodexPotter",
    "html_url": "https://github.com/breezewish/CodexPotter",
-   "stars": 636,
+   "stars": 637,
    "language": "JavaScript",
    "topics": [
     "codex",
@@ -5675,7 +5689,7 @@
   {
    "full_name": "bytedance/deer-flow",
    "html_url": "https://github.com/bytedance/deer-flow",
-   "stars": 86046,
+   "stars": 86077,
    "language": "Python",
    "topics": [
     "agent",
@@ -5709,7 +5723,7 @@
   {
    "full_name": "cita-777/metapi",
    "html_url": "https://github.com/cita-777/metapi",
-   "stars": 3339,
+   "stars": 3338,
    "language": "TypeScript",
    "topics": [],
    "description": "把你在各处注册的 New API / One API / OneHub / DoneHub / Veloera / AnyRouter / Sub2API 等站点， 汇聚成 一个 API Key、一个入口，自动发现模型、智能路由、成本最优",
@@ -5754,7 +5768,7 @@
   {
    "full_name": "LigphiDonk/academic-figure-generator",
    "html_url": "https://github.com/LigphiDonk/academic-figure-generator",
-   "stars": 3103,
+   "stars": 3110,
    "language": "Python",
    "topics": [],
    "description": "AI 驱动的学术论文配图生成平台。上传论文 → AI 分析内容生成 Prompt → 一键生成高质量科研配图，还有配套的skill可在主流agent中使用",
@@ -5769,7 +5783,7 @@
   {
    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
    "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 157037,
+   "stars": 157688,
    "language": "Python",
    "topics": [
     "ai-skills",
@@ -5831,7 +5845,7 @@
   {
    "full_name": "BiFangKNT/mtga",
    "html_url": "https://github.com/BiFangKNT/mtga",
-   "stars": 1154,
+   "stars": 1153,
    "language": "Python",
    "topics": [],
    "description": "基于本地代理的方式，绕过 IDE 的固定模型服务商限制",
@@ -5846,7 +5860,7 @@
   {
    "full_name": "wavetermdev/waveterm",
    "html_url": "https://github.com/wavetermdev/waveterm",
-   "stars": 22769,
+   "stars": 22777,
    "language": "Go",
    "topics": [
     "command-line",
@@ -5870,7 +5884,7 @@
   {
    "full_name": "lissy93/dashy",
    "html_url": "https://github.com/lissy93/dashy",
-   "stars": 27122,
+   "stars": 27133,
    "language": "Vue",
    "topics": [
     "awesome",
@@ -5973,7 +5987,7 @@
   {
    "full_name": "LingyiChen-AI/JadeAI",
    "html_url": "https://github.com/LingyiChen-AI/JadeAI",
-   "stars": 2027,
+   "stars": 2028,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -6071,7 +6085,7 @@
   {
    "full_name": "chengazhen/gitlens-pro",
    "html_url": "https://github.com/chengazhen/gitlens-pro",
-   "stars": 524,
+   "stars": 525,
    "language": "Go",
    "topics": [],
    "description": "一个用于激活 GitLens Pro 的工具。",
@@ -6086,7 +6100,7 @@
   {
    "full_name": "wzdnzd/resume",
    "html_url": "https://github.com/wzdnzd/resume",
-   "stars": 430,
+   "stars": 431,
    "language": "TypeScript",
    "topics": [
     "resume",
@@ -6106,7 +6120,7 @@
   {
    "full_name": "Haleclipse/CodexDesktop-Rebuild",
    "html_url": "https://github.com/Haleclipse/CodexDesktop-Rebuild",
-   "stars": 2711,
+   "stars": 2710,
    "language": "JavaScript",
    "topics": [],
    "description": "Codex Desktop App - Cross-platform Rebuild",
@@ -6121,7 +6135,7 @@
   {
    "full_name": "trpc-group/trpc-agent-go",
    "html_url": "https://github.com/trpc-group/trpc-agent-go",
-   "stars": 1951,
+   "stars": 1950,
    "language": "Go",
    "topics": [
     "a2a",
@@ -6155,7 +6169,7 @@
   {
    "full_name": "assimon/dujiaoka",
    "html_url": "https://github.com/assimon/dujiaoka",
-   "stars": 12108,
+   "stars": 12107,
    "language": null,
    "topics": [
     "dujiaofaka",
@@ -6174,7 +6188,7 @@
   {
    "full_name": "tw93/Kaku",
    "html_url": "https://github.com/tw93/Kaku",
-   "stars": 6285,
+   "stars": 6287,
    "language": "Rust",
    "topics": [
     "ai-coding",
@@ -6227,7 +6241,7 @@
   {
    "full_name": "anthropics/skills",
    "html_url": "https://github.com/anthropics/skills",
-   "stars": 203307,
+   "stars": 203706,
    "language": "Python",
    "topics": [
     "agent-skills"
@@ -6244,7 +6258,7 @@
   {
    "full_name": "Script-Hub-Org/Script-Hub",
    "html_url": "https://github.com/Script-Hub-Org/Script-Hub",
-   "stars": 3887,
+   "stars": 3889,
    "language": "JavaScript",
    "topics": [],
    "description": "Advanced Script Converter for QX, Loon, Surge, Stash, Egern, LanceX and Shadowrocket - 重写 & 规则集转换",
@@ -6259,7 +6273,7 @@
   {
    "full_name": "Syngnat/GoNavi",
    "html_url": "https://github.com/Syngnat/GoNavi",
-   "stars": 2117,
+   "stars": 2116,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -6310,7 +6324,7 @@
   {
    "full_name": "mindfold-ai/Trellis",
    "html_url": "https://github.com/mindfold-ai/Trellis",
-   "stars": 15207,
+   "stars": 15209,
    "language": "TypeScript",
    "topics": [
     "agentic-coding",
@@ -6349,7 +6363,7 @@
   {
    "full_name": "affaan-m/ECC",
    "html_url": "https://github.com/affaan-m/ECC",
-   "stars": 314634,
+   "stars": 315387,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -6373,7 +6387,7 @@
   {
    "full_name": "Yeachan-Heo/oh-my-claudecode",
    "html_url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
-   "stars": 41154,
+   "stars": 41169,
    "language": "TypeScript",
    "topics": [
     "agentic-coding",
@@ -6399,7 +6413,7 @@
   {
    "full_name": "oomol-lab/pdf-craft",
    "html_url": "https://github.com/oomol-lab/pdf-craft",
-   "stars": 6832,
+   "stars": 6838,
    "language": "Python",
    "topics": [
     "book-digitization",
@@ -6435,7 +6449,7 @@
   {
    "full_name": "haierkeys/obsidian-fast-note-sync",
    "html_url": "https://github.com/haierkeys/obsidian-fast-note-sync",
-   "stars": 3206,
+   "stars": 3212,
    "language": "JavaScript",
    "topics": [
     "better-sync",
@@ -6484,7 +6498,7 @@
   {
    "full_name": "SeemSeam/claude_codex_bridge",
    "html_url": "https://github.com/SeemSeam/claude_codex_bridge",
-   "stars": 3639,
+   "stars": 3637,
    "language": "Python",
    "topics": [
     "ai-coding",
@@ -6520,7 +6534,7 @@
   {
    "full_name": "carlvellotti/claude-code-everyone-course",
    "html_url": "https://github.com/carlvellotti/claude-code-everyone-course",
-   "stars": 580,
+   "stars": 581,
    "language": "MDX",
    "topics": [],
    "description": "Claude Code for Everyone - Learn Claude Code in Claude Code",
@@ -6535,8 +6549,8 @@
   {
    "full_name": "yuaotian/antigravity-proxy",
    "html_url": "https://github.com/yuaotian/antigravity-proxy",
-   "stars": 6384,
-   "language": "C++",
+   "stars": 6464,
+   "language": "JavaScript",
    "topics": [
     "antigravity",
     "dll-injection",
@@ -6561,7 +6575,7 @@
   {
    "full_name": "lbjlaq/Antigravity-Manager",
    "html_url": "https://github.com/lbjlaq/Antigravity-Manager",
-   "stars": 34715,
+   "stars": 34788,
    "language": "Rust",
    "topics": [
     "account-manager",
@@ -6624,7 +6638,7 @@
   {
    "full_name": "niumoo/bing-wallpaper",
    "html_url": "https://github.com/niumoo/bing-wallpaper",
-   "stars": 3884,
+   "stars": 3888,
    "language": "Java",
    "topics": [
     "bing",
@@ -6644,7 +6658,7 @@
   {
    "full_name": "madler/pigz",
    "html_url": "https://github.com/madler/pigz",
-   "stars": 2982,
+   "stars": 2981,
    "language": "C",
    "topics": [],
    "description": "A parallel implementation of gzip for modern multi-processor, multi-core machines.",
@@ -6659,7 +6673,7 @@
   {
    "full_name": "dishait/tov-template",
    "html_url": "https://github.com/dishait/tov-template",
-   "stars": 963,
+   "stars": 964,
    "language": "TypeScript",
    "topics": [
     "modern",
@@ -6683,7 +6697,7 @@
   {
    "full_name": "Asabeneh/30-Days-Of-Python",
    "html_url": "https://github.com/Asabeneh/30-Days-Of-Python",
-   "stars": 79988,
+   "stars": 80048,
    "language": "Python",
    "topics": [
     "30-days-of-python",
@@ -6737,7 +6751,7 @@
   {
    "full_name": "rust-lang/rustlings",
    "html_url": "https://github.com/rust-lang/rustlings",
-   "stars": 64878,
+   "stars": 64899,
    "language": "Rust",
    "topics": [
     "beginner-friendly",
@@ -6772,7 +6786,7 @@
   {
    "full_name": "zhukunpenglinyutong/jetbrains-cc-gui",
    "html_url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
-   "stars": 7863,
+   "stars": 7879,
    "language": "Java",
    "topics": [],
    "description": "Jetbrains Claude Code and Codex GUI Plugin",
@@ -6787,7 +6801,7 @@
   {
    "full_name": "odygrd/quill",
    "html_url": "https://github.com/odygrd/quill",
-   "stars": 3103,
+   "stars": 3104,
    "language": "C++",
    "topics": [
     "async",
@@ -6887,7 +6901,7 @@
   {
    "full_name": "Y-Research-SBU/QuantHarness",
    "html_url": "https://github.com/Y-Research-SBU/QuantHarness",
-   "stars": 2908,
+   "stars": 2909,
    "language": "HTML",
    "topics": [
     "agentic-ai",
@@ -6905,7 +6919,7 @@
   {
    "full_name": "mlabonne/llm-course",
    "html_url": "https://github.com/mlabonne/llm-course",
-   "stars": 85392,
+   "stars": 85417,
    "language": null,
    "topics": [
     "course",
@@ -6926,7 +6940,7 @@
   {
    "full_name": "minio/minio",
    "html_url": "https://github.com/minio/minio",
-   "stars": 61291,
+   "stars": 61306,
    "language": "Go",
    "topics": [
     "amazon-s3",
@@ -6979,7 +6993,7 @@
   {
    "full_name": "DayuanJiang/next-ai-draw-io",
    "html_url": "https://github.com/DayuanJiang/next-ai-draw-io",
-   "stars": 37289,
+   "stars": 37320,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -7011,7 +7025,7 @@
   {
    "full_name": "GuDaStudio/skills",
    "html_url": "https://github.com/GuDaStudio/skills",
-   "stars": 2005,
+   "stars": 2004,
    "language": "PowerShell",
    "topics": [],
    "description": "This repository contains a collection of Agent Skills developed by GudaStudio, enabling seamless collaboration between Claude and other AI models and tools.",
@@ -7026,7 +7040,7 @@
   {
    "full_name": "mongodb/mongo",
    "html_url": "https://github.com/mongodb/mongo",
-   "stars": 28786,
+   "stars": 28806,
    "language": "C++",
    "topics": [
     "c-plus-plus",
@@ -7046,7 +7060,7 @@
   {
    "full_name": "anomalyco/opencode",
    "html_url": "https://github.com/anomalyco/opencode",
-   "stars": 230501,
+   "stars": 230707,
    "language": "TypeScript",
    "topics": [],
    "description": "The open source coding agent.",
@@ -7061,7 +7075,7 @@
   {
    "full_name": "MikeWang000000/vscode-server-centos7",
    "html_url": "https://github.com/MikeWang000000/vscode-server-centos7",
-   "stars": 467,
+   "stars": 469,
    "language": "C",
    "topics": [
     "centos7",
@@ -7112,7 +7126,7 @@
   {
    "full_name": "farion1231/cc-switch",
    "html_url": "https://github.com/farion1231/cc-switch",
-   "stars": 158562,
+   "stars": 158808,
    "language": "Rust",
    "topics": [
     "ai-tools",
@@ -7147,7 +7161,7 @@
   {
    "full_name": "Haleclipse/Claudix",
    "html_url": "https://github.com/Haleclipse/Claudix",
-   "stars": 1118,
+   "stars": 1117,
    "language": "Vue",
    "topics": [],
    "description": "Gorgeous Claude Code Extend for VS Code.",
@@ -7162,7 +7176,7 @@
   {
    "full_name": "fawney19/Aether",
    "html_url": "https://github.com/fawney19/Aether",
-   "stars": 1494,
+   "stars": 1493,
    "language": "Rust",
    "topics": [],
    "description": null,
@@ -7177,7 +7191,7 @@
   {
    "full_name": "Lapis0x0/obsidian-yolo",
    "html_url": "https://github.com/Lapis0x0/obsidian-yolo",
-   "stars": 1396,
+   "stars": 1398,
    "language": "TypeScript",
    "topics": [],
    "description": "Agent-native AI assistant — chat, write, whiteboard, learning, all in one.",
@@ -7213,7 +7227,7 @@
   {
    "full_name": "ahpxex/open-dictionary",
    "html_url": "https://github.com/ahpxex/open-dictionary",
-   "stars": 147,
+   "stars": 148,
    "language": "Python",
    "topics": [
     "ai",
@@ -7234,7 +7248,7 @@
   {
    "full_name": "ChristosChristofidis/awesome-deep-learning",
    "html_url": "https://github.com/ChristosChristofidis/awesome-deep-learning",
-   "stars": 29250,
+   "stars": 29253,
    "language": null,
    "topics": [
     "awesome",
@@ -7259,7 +7273,7 @@
   {
    "full_name": "wusimpl/AntigravityQuotaWatcher",
    "html_url": "https://github.com/wusimpl/AntigravityQuotaWatcher",
-   "stars": 2271,
+   "stars": 2272,
    "language": "TypeScript",
    "topics": [],
    "description": "Google Antigravity AI模型配额监控插件 (Antigravity AI Model Quota Watching)",
@@ -7274,7 +7288,7 @@
   {
    "full_name": "phusion/baseimage-docker",
    "html_url": "https://github.com/phusion/baseimage-docker",
-   "stars": 9079,
+   "stars": 9080,
    "language": "Shell",
    "topics": [],
    "description": "A minimal Ubuntu base image modified for Docker-friendliness",
@@ -7306,7 +7320,7 @@
   {
    "full_name": "docker/awesome-compose",
    "html_url": "https://github.com/docker/awesome-compose",
-   "stars": 46797,
+   "stars": 46802,
    "language": "HTML",
    "topics": [
     "awesome",
@@ -7344,7 +7358,7 @@
   {
    "full_name": "devcontainers/images",
    "html_url": "https://github.com/devcontainers/images",
-   "stars": 2154,
+   "stars": 2153,
    "language": "Shell",
    "topics": [
     "containers",
@@ -7405,7 +7419,7 @@
   {
    "full_name": "NVIDIA/accelerated-computing-hub",
    "html_url": "https://github.com/NVIDIA/accelerated-computing-hub",
-   "stars": 2274,
+   "stars": 2276,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "NVIDIA curated collection of educational resources related to general purpose GPU programming.",
@@ -7420,7 +7434,7 @@
   {
    "full_name": "ai-dynamo/dynamo",
    "html_url": "https://github.com/ai-dynamo/dynamo",
-   "stars": 8604,
+   "stars": 8618,
    "language": "Rust",
    "topics": [
     "diffusion",
@@ -7558,7 +7572,7 @@
   {
    "full_name": "pionxzh/chatgpt-exporter",
    "html_url": "https://github.com/pionxzh/chatgpt-exporter",
-   "stars": 2924,
+   "stars": 2928,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -7595,7 +7609,7 @@
   {
    "full_name": "hellodigua/code996",
    "html_url": "https://github.com/hellodigua/code996",
-   "stars": 2158,
+   "stars": 2159,
    "language": "TypeScript",
    "topics": [],
    "description": "统计 Git 项目的 commit 时间分布，进而推导出项目的编码工作强度。  Analyzes the commit time distribution of Git projects to infer coding work intensity.",
@@ -7610,7 +7624,7 @@
   {
    "full_name": "fastfetch-cli/fastfetch",
    "html_url": "https://github.com/fastfetch-cli/fastfetch",
-   "stars": 25520,
+   "stars": 25533,
    "language": "C",
    "topics": [
     "bsdfetch",
@@ -7659,7 +7673,7 @@
   {
    "full_name": "BGI-HangzhouAI/Genos",
    "html_url": "https://github.com/BGI-HangzhouAI/Genos",
-   "stars": 188,
+   "stars": 189,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "A Genomic Foundation Model",
@@ -7694,7 +7708,7 @@
   {
    "full_name": "Loyalsoldier/v2ray-rules-dat",
    "html_url": "https://github.com/Loyalsoldier/v2ray-rules-dat",
-   "stars": 21154,
+   "stars": 21161,
    "language": null,
    "topics": [
     "adblock",
@@ -7730,7 +7744,7 @@
   {
    "full_name": "ghuntley/how-to-build-a-coding-agent",
    "html_url": "https://github.com/ghuntley/how-to-build-a-coding-agent",
-   "stars": 5939,
+   "stars": 5941,
    "language": "Go",
    "topics": [
     "agent",
@@ -7751,7 +7765,7 @@
   {
    "full_name": "modelcontextprotocol/python-sdk",
    "html_url": "https://github.com/modelcontextprotocol/python-sdk",
-   "stars": 25036,
+   "stars": 25040,
    "language": "Python",
    "topics": [
     "mcp",
@@ -7771,7 +7785,7 @@
   {
    "full_name": "yamadashy/repomix",
    "html_url": "https://github.com/yamadashy/repomix",
-   "stars": 29565,
+   "stars": 29586,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -7807,7 +7821,7 @@
   {
    "full_name": "FoundationAgents/OpenManus",
    "html_url": "https://github.com/FoundationAgents/OpenManus",
-   "stars": 59068,
+   "stars": 59069,
    "language": "Python",
    "topics": [],
    "description": "No fortress, purely open ground.  OpenManus is Coming.",
@@ -7822,7 +7836,7 @@
   {
    "full_name": "ZJU-LLMs/Foundations-of-LLMs",
    "html_url": "https://github.com/ZJU-LLMs/Foundations-of-LLMs",
-   "stars": 18671,
+   "stars": 18673,
    "language": null,
    "topics": [],
    "description": "A book for Learning the Foundations of LLMs",
@@ -7837,7 +7851,7 @@
   {
    "full_name": "SwanHubX/SwanLab",
    "html_url": "https://github.com/SwanHubX/SwanLab",
-   "stars": 4434,
+   "stars": 4436,
    "language": "Python",
    "topics": [
     "ai-infra",
@@ -7869,7 +7883,7 @@
   {
    "full_name": "hacksider/Deep-Live-Cam",
    "html_url": "https://github.com/hacksider/Deep-Live-Cam",
-   "stars": 99068,
+   "stars": 99208,
    "language": "Python",
    "topics": [
     "ai",
@@ -7903,7 +7917,7 @@
   {
    "full_name": "mindverse/Second-Me",
    "html_url": "https://github.com/mindverse/Second-Me",
-   "stars": 15702,
+   "stars": 15703,
    "language": "Python",
    "topics": [],
    "description": "Train your AI self, amplify you, bridge the world",
@@ -7918,7 +7932,7 @@
   {
    "full_name": "humanlayer/12-factor-agents",
    "html_url": "https://github.com/humanlayer/12-factor-agents",
-   "stars": 27520,
+   "stars": 27532,
    "language": "TypeScript",
    "topics": [
     "12-factor",
@@ -7945,7 +7959,7 @@
   {
    "full_name": "GeeeekExplorer/nano-vllm",
    "html_url": "https://github.com/GeeeekExplorer/nano-vllm",
-   "stars": 16667,
+   "stars": 16686,
    "language": "Python",
    "topics": [
     "deep-learning",
@@ -7968,7 +7982,7 @@
   {
    "full_name": "KlingAIResearch/LivePortrait",
    "html_url": "https://github.com/KlingAIResearch/LivePortrait",
-   "stars": 19650,
+   "stars": 19661,
    "language": "Python",
    "topics": [
     "face-animation",
@@ -8023,7 +8037,7 @@
   {
    "full_name": "coderamp-labs/gitingest",
    "html_url": "https://github.com/coderamp-labs/gitingest",
-   "stars": 16218,
+   "stars": 16220,
    "language": "Python",
    "topics": [
     "ai",
@@ -8043,7 +8057,7 @@
   {
    "full_name": "CrowCpp/Crow",
    "html_url": "https://github.com/CrowCpp/Crow",
-   "stars": 5038,
+   "stars": 5039,
    "language": "C++",
    "topics": [
     "cpp",
@@ -8067,7 +8081,7 @@
   {
    "full_name": "github/spec-kit",
    "html_url": "https://github.com/github/spec-kit",
-   "stars": 153354,
+   "stars": 153537,
    "language": "Python",
    "topics": [
     "ai",
@@ -8090,7 +8104,7 @@
   {
    "full_name": "tw93/Mole",
    "html_url": "https://github.com/tw93/Mole",
-   "stars": 76837,
+   "stars": 76975,
    "language": "Shell",
    "topics": [
     "analyzer",
@@ -8227,7 +8241,7 @@
   {
    "full_name": "MiniMax-AI/Mini-Agent",
    "html_url": "https://github.com/MiniMax-AI/Mini-Agent",
-   "stars": 3083,
+   "stars": 3084,
    "language": "Python",
    "topics": [
     "agent",
@@ -8294,7 +8308,7 @@
   {
    "full_name": "tisfeng/Easydict",
    "html_url": "https://github.com/tisfeng/Easydict",
-   "stars": 15500,
+   "stars": 15510,
    "language": "Swift",
    "topics": [
     "app",
@@ -8325,7 +8339,7 @@
   {
    "full_name": "alibaba/tengine",
    "html_url": "https://github.com/alibaba/tengine",
-   "stars": 13438,
+   "stars": 13442,
    "language": "C",
    "topics": [
     "forward-proxy",
@@ -8356,7 +8370,7 @@
   {
    "full_name": "lintsinghua/DeepAudit",
    "html_url": "https://github.com/lintsinghua/DeepAudit",
-   "stars": 7383,
+   "stars": 7388,
    "language": "Python",
    "topics": [
     "ai",
@@ -8410,7 +8424,7 @@
   {
    "full_name": "myysophia/codex-config",
    "html_url": "https://github.com/myysophia/codex-config",
-   "stars": 195,
+   "stars": 194,
    "language": "Shell",
    "topics": [],
    "description": "codex best practice",
@@ -8440,7 +8454,7 @@
   {
    "full_name": "9001/copyparty",
    "html_url": "https://github.com/9001/copyparty",
-   "stars": 47521,
+   "stars": 47533,
    "language": "Python",
    "topics": [
     "copyparty",
@@ -8464,7 +8478,7 @@
   {
    "full_name": "xujiangjiang/Easy-Cat-Timer",
    "html_url": "https://github.com/xujiangjiang/Easy-Cat-Timer",
-   "stars": 557,
+   "stars": 558,
    "language": "C#",
    "topics": [],
    "description": "This is a very simple cat timer, made using WPF（这是一个非常简单的猫咪计时器，使用WPF制作）",
@@ -8509,7 +8523,7 @@
   {
    "full_name": "Devolutions/UniGetUI",
    "html_url": "https://github.com/Devolutions/UniGetUI",
-   "stars": 27387,
+   "stars": 27419,
    "language": "C#",
    "topics": [
     "chocolatey",
@@ -8537,7 +8551,7 @@
   {
    "full_name": "ChromeDevTools/chrome-devtools-mcp",
    "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-   "stars": 60109,
+   "stars": 60231,
    "language": "TypeScript",
    "topics": [
     "browser",
@@ -8576,7 +8590,7 @@
   {
    "full_name": "jae-jae/fetcher-mcp",
    "html_url": "https://github.com/jae-jae/fetcher-mcp",
-   "stars": 1088,
+   "stars": 1087,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -8595,7 +8609,7 @@
   {
    "full_name": "anthropics/claude-agent-sdk-python",
    "html_url": "https://github.com/anthropics/claude-agent-sdk-python",
-   "stars": 8686,
+   "stars": 8696,
    "language": "Python",
    "topics": [],
    "description": null,
@@ -8640,7 +8654,7 @@
   {
    "full_name": "ikas-mc/ContextMenuForWindows11",
    "html_url": "https://github.com/ikas-mc/ContextMenuForWindows11",
-   "stars": 2951,
+   "stars": 2952,
    "language": "C#",
    "topics": [
     "context-menu",
@@ -8660,7 +8674,7 @@
   {
    "full_name": "iOfficeAI/AionUi",
    "html_url": "https://github.com/iOfficeAI/AionUi",
-   "stars": 34618,
+   "stars": 34631,
    "language": "TypeScript",
    "topics": [
     "acp",
@@ -8696,7 +8710,7 @@
   {
    "full_name": "iChochy/NCE",
    "html_url": "https://github.com/iChochy/NCE",
-   "stars": 4599,
+   "stars": 4605,
    "language": "JavaScript",
    "topics": [
     "english",
@@ -8737,7 +8751,7 @@
   {
    "full_name": "nicejade/wealth-tracker",
    "html_url": "https://github.com/nicejade/wealth-tracker",
-   "stars": 919,
+   "stars": 921,
    "language": "Svelte",
    "topics": [
     "analyzer",
@@ -8764,7 +8778,7 @@
   {
    "full_name": "Alibaba-NLP/DeepResearch",
    "html_url": "https://github.com/Alibaba-NLP/DeepResearch",
-   "stars": 20200,
+   "stars": 20201,
    "language": "Python",
    "topics": [
     "agent",
@@ -8789,7 +8803,7 @@
   {
    "full_name": "Gar-b-age/CookLikeHOC",
    "html_url": "https://github.com/Gar-b-age/CookLikeHOC",
-   "stars": 24933,
+   "stars": 24937,
    "language": "JavaScript",
    "topics": [],
    "description": "🥢像老乡鸡🐔那样做饭。已添加2026年发布的《老乡鸡菜品溯源报告 2.0中新出现的菜品。主要部分于2024年完工，非老乡鸡官方仓库。文字来自《老乡鸡菜品溯源报告》，并做归纳、编辑与整理。CookLikeHOC.",
@@ -8849,7 +8863,7 @@
   {
    "full_name": "beekeeper-studio/beekeeper-studio",
    "html_url": "https://github.com/beekeeper-studio/beekeeper-studio",
-   "stars": 23949,
+   "stars": 23954,
    "language": "TypeScript",
    "topics": [
     "cockroachdb",
@@ -8919,7 +8933,7 @@
   {
    "full_name": "obgnail/typora_plugin",
    "html_url": "https://github.com/obgnail/typora_plugin",
-   "stars": 4762,
+   "stars": 4764,
    "language": "JavaScript",
    "topics": [
     "electron",
@@ -8944,7 +8958,7 @@
   {
    "full_name": "Auto-Plugin/milkup",
    "html_url": "https://github.com/Auto-Plugin/milkup",
-   "stars": 965,
+   "stars": 966,
    "language": "TypeScript",
    "topics": [
     "markdown",
@@ -8977,7 +8991,7 @@
   {
    "full_name": "KaringX/karing",
    "html_url": "https://github.com/KaringX/karing",
-   "stars": 16453,
+   "stars": 16470,
    "language": "Dart",
    "topics": [],
    "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
@@ -8992,7 +9006,7 @@
   {
    "full_name": "KaringX/clashmi",
    "html_url": "https://github.com/KaringX/clashmi",
-   "stars": 10922,
+   "stars": 10940,
    "language": "Dart",
    "topics": [
     "clash",
@@ -9074,7 +9088,7 @@
   {
    "full_name": "wshobson/agents",
    "html_url": "https://github.com/wshobson/agents",
-   "stars": 43117,
+   "stars": 43169,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -9110,7 +9124,7 @@
   {
    "full_name": "tw93/MiaoYan",
    "html_url": "https://github.com/tw93/MiaoYan",
-   "stars": 8861,
+   "stars": 8864,
    "language": "Swift",
    "topics": [
     "editor",
@@ -9139,7 +9153,7 @@
   {
    "full_name": "dair-ai/Prompt-Engineering-Guide",
    "html_url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
-   "stars": 80502,
+   "stars": 80517,
    "language": "MDX",
    "topics": [
     "agent",
@@ -9166,7 +9180,7 @@
   {
    "full_name": "facebookresearch/faiss",
    "html_url": "https://github.com/facebookresearch/faiss",
-   "stars": 42000,
+   "stars": 42011,
    "language": "C++",
    "topics": [],
    "description": "A library for efficient similarity search and clustering of dense vectors.",
@@ -9181,7 +9195,7 @@
   {
    "full_name": "pocketbase/pocketbase",
    "html_url": "https://github.com/pocketbase/pocketbase",
-   "stars": 61619,
+   "stars": 61634,
    "language": "Go",
    "topics": [
     "authentication",
@@ -9201,7 +9215,7 @@
   {
    "full_name": "crewAIInc/crewAI",
    "html_url": "https://github.com/crewAIInc/crewAI",
-   "stars": 61417,
+   "stars": 61451,
    "language": "Python",
    "topics": [
     "agents",
@@ -9222,7 +9236,7 @@
   {
    "full_name": "eriklindernoren/ML-From-Scratch",
    "html_url": "https://github.com/eriklindernoren/ML-From-Scratch",
-   "stars": 33484,
+   "stars": 33481,
    "language": "Python",
    "topics": [
     "data-mining",
@@ -9245,7 +9259,7 @@
   {
    "full_name": "datawhalechina/happy-llm",
    "html_url": "https://github.com/datawhalechina/happy-llm",
-   "stars": 35183,
+   "stars": 35191,
    "language": "Jupyter Notebook",
    "topics": [
     "agent",
@@ -9264,7 +9278,7 @@
   {
    "full_name": "agentscope-ai/agentscope",
    "html_url": "https://github.com/agentscope-ai/agentscope",
-   "stars": 37016,
+   "stars": 37082,
    "language": "Python",
    "topics": [
     "agent",
@@ -9373,7 +9387,7 @@
   {
    "full_name": "fastapi/fastapi",
    "html_url": "https://github.com/fastapi/fastapi",
-   "stars": 105165,
+   "stars": 105201,
    "language": "Python",
    "topics": [
     "api",
@@ -9403,7 +9417,7 @@
   {
    "full_name": "gin-gonic/gin",
    "html_url": "https://github.com/gin-gonic/gin",
-   "stars": 89651,
+   "stars": 89667,
    "language": "Go",
    "topics": [
     "framework",
@@ -9426,7 +9440,7 @@
   {
    "full_name": "vitejs/vite",
    "html_url": "https://github.com/vitejs/vite",
-   "stars": 84273,
+   "stars": 84321,
    "language": "TypeScript",
    "topics": [
     "build-tool",
@@ -9447,7 +9461,7 @@
   {
    "full_name": "knownsec/aipyapp",
    "html_url": "https://github.com/knownsec/aipyapp",
-   "stars": 4031,
+   "stars": 4029,
    "language": "HTML",
    "topics": [],
    "description": "AI-Powered Python & Python-Powered AI (Python-Use)",
@@ -9462,7 +9476,7 @@
   {
    "full_name": "getzep/graphiti",
    "html_url": "https://github.com/getzep/graphiti",
-   "stars": 33232,
+   "stars": 33270,
    "language": "Python",
    "topics": [
     "agents",
@@ -9482,7 +9496,7 @@
   {
    "full_name": "datawhalechina/all-in-rag",
    "html_url": "https://github.com/datawhalechina/all-in-rag",
-   "stars": 13451,
+   "stars": 13482,
    "language": "Python",
    "topics": [
     "ai",
@@ -9510,7 +9524,7 @@
   {
    "full_name": "xuanli199/weekly",
    "html_url": "https://github.com/xuanli199/weekly",
-   "stars": 3868,
+   "stars": 3867,
    "language": "TypeScript",
    "topics": [],
    "description": "保存玄离199每周科技补全中提到的各种软件和项目",
@@ -9525,7 +9539,7 @@
   {
    "full_name": "lin-snow/Ech0",
    "html_url": "https://github.com/lin-snow/Ech0",
-   "stars": 2142,
+   "stars": 2143,
    "language": "Go",
    "topics": [
     "ech0",
@@ -9584,7 +9598,7 @@
   {
    "full_name": "2dust/v2rayNG",
    "html_url": "https://github.com/2dust/v2rayNG",
-   "stars": 66946,
+   "stars": 67012,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -9612,7 +9626,7 @@
   {
    "full_name": "LMCache/LMCache",
    "html_url": "https://github.com/LMCache/LMCache",
-   "stars": 12550,
+   "stars": 12560,
    "language": "Python",
    "topics": [
     "amd",
@@ -9640,7 +9654,7 @@
   {
    "full_name": "Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
    "html_url": "https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
-   "stars": 11173,
+   "stars": 11174,
    "language": null,
    "topics": [],
    "description": "This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights into machine learning (ML) system design. The contents are organized to help you easily find relevant case studies based on industry or specific ML use cases. ",
@@ -9655,7 +9669,7 @@
   {
    "full_name": "firecrawl/open-lovable",
    "html_url": "https://github.com/firecrawl/open-lovable",
-   "stars": 28983,
+   "stars": 28997,
    "language": "TypeScript",
    "topics": [],
    "description": "🔥 Clone and recreate any website as a modern React app in seconds",
@@ -9670,7 +9684,7 @@
   {
    "full_name": "go-gitea/gitea",
    "html_url": "https://github.com/go-gitea/gitea",
-   "stars": 59407,
+   "stars": 59433,
    "language": "Go",
    "topics": [
     "bitbucket",
@@ -9752,7 +9766,7 @@
   {
    "full_name": "hoppscotch/hoppscotch",
    "html_url": "https://github.com/hoppscotch/hoppscotch",
-   "stars": 81032,
+   "stars": 81036,
    "language": "TypeScript",
    "topics": [
     "api",
@@ -9786,7 +9800,7 @@
   {
    "full_name": "rustfs/rustfs",
    "html_url": "https://github.com/rustfs/rustfs",
-   "stars": 36780,
+   "stars": 36848,
    "language": "Rust",
    "topics": [
     "ai-native",
@@ -9844,7 +9858,7 @@
   {
    "full_name": "laishulu/Sarasa-Term-SC-Nerd",
    "html_url": "https://github.com/laishulu/Sarasa-Term-SC-Nerd",
-   "stars": 1247,
+   "stars": 1246,
    "language": "Python",
    "topics": [],
    "description": "简体中文终端更纱黑体+Nerd图标字体库。中英文宽度完美2:1，图标长宽经过调整，不会出现对齐问题，尤其适合作为终端字体。 ",
@@ -9882,7 +9896,7 @@
   {
    "full_name": "mengxi-ream/read-frog",
    "html_url": "https://github.com/mengxi-ream/read-frog",
-   "stars": 10601,
+   "stars": 10613,
    "language": "TypeScript",
    "topics": [
     "anki",
@@ -9967,7 +9981,7 @@
   {
    "full_name": "Maciek-roboblog/Claude-Code-Usage-Monitor",
    "html_url": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
-   "stars": 8825,
+   "stars": 8826,
    "language": "Python",
    "topics": [
     "ai",
@@ -10007,7 +10021,7 @@
   {
    "full_name": "LadybirdBrowser/ladybird",
    "html_url": "https://github.com/LadybirdBrowser/ladybird",
-   "stars": 70162,
+   "stars": 70236,
    "language": "Rust",
    "topics": [
     "browser",
@@ -10025,7 +10039,7 @@
   {
    "full_name": "stellarlinkco/myclaude",
    "html_url": "https://github.com/stellarlinkco/myclaude",
-   "stars": 2755,
+   "stars": 2754,
    "language": "Go",
    "topics": [],
    "description": "Multi-agent orchestration workflow (Claude Code  Codex Gemini OpenCode)",
@@ -10040,7 +10054,7 @@
   {
    "full_name": "charmbracelet/crush",
    "html_url": "https://github.com/charmbracelet/crush",
-   "stars": 29259,
+   "stars": 29267,
    "language": "Go",
    "topics": [
     "agentic-ai",
@@ -10060,7 +10074,7 @@
   {
    "full_name": "Delppine1024/TGreen",
    "html_url": "https://github.com/Delppine1024/TGreen",
-   "stars": 794,
+   "stars": 795,
    "language": null,
    "topics": [],
    "description": "Some files work well on T v1.1 (The latest support v1.13.7/1.13.1-dev), Powered by TC",
@@ -10075,7 +10089,7 @@
   {
    "full_name": "2dust/v2rayN",
    "html_url": "https://github.com/2dust/v2rayN",
-   "stars": 121910,
+   "stars": 121985,
    "language": "C#",
    "topics": [
     "proxy",
@@ -10102,7 +10116,7 @@
   {
    "full_name": "UfoMiao/zcf",
    "html_url": "https://github.com/UfoMiao/zcf",
-   "stars": 6060,
+   "stars": 6059,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -10138,7 +10152,7 @@
   {
    "full_name": "openai/codex",
    "html_url": "https://github.com/openai/codex",
-   "stars": 137028,
+   "stars": 137142,
    "language": "Rust",
    "topics": [],
    "description": "Lightweight coding agent that runs in your terminal",
@@ -10153,7 +10167,7 @@
   {
    "full_name": "AlibabaCloudDocs/aliyun_acp_learning",
    "html_url": "https://github.com/AlibabaCloudDocs/aliyun_acp_learning",
-   "stars": 1262,
+   "stars": 1264,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": null,
@@ -10183,7 +10197,7 @@
   {
    "full_name": "tw93/Pake",
    "html_url": "https://github.com/tw93/Pake",
-   "stars": 64164,
+   "stars": 64200,
    "language": "Rust",
    "topics": [
     "chatgpt",
@@ -10232,7 +10246,7 @@
   {
    "full_name": "Jeric-X/SyncClipboard",
    "html_url": "https://github.com/Jeric-X/SyncClipboard",
-   "stars": 5303,
+   "stars": 5309,
    "language": "C#",
    "topics": [
     "clipboard"
@@ -10249,7 +10263,7 @@
   {
    "full_name": "QuantumNous/new-api",
    "html_url": "https://github.com/QuantumNous/new-api",
-   "stars": 52862,
+   "stars": 52929,
    "language": "Go",
    "topics": [
     "ai-gateway",
@@ -10306,7 +10320,7 @@
   {
    "full_name": "QwenLM/qwen-code",
    "html_url": "https://github.com/QwenLM/qwen-code",
-   "stars": 31076,
+   "stars": 31100,
    "language": "TypeScript",
    "topics": [
     "agentic",
@@ -10334,7 +10348,7 @@
   {
    "full_name": "TriliumNext/Trilium",
    "html_url": "https://github.com/TriliumNext/Trilium",
-   "stars": 39231,
+   "stars": 39246,
    "language": "TypeScript",
    "topics": [
     "electron",
@@ -10369,7 +10383,7 @@
   {
    "full_name": "BluePointLilac/ContextMenuManager",
    "html_url": "https://github.com/BluePointLilac/ContextMenuManager",
-   "stars": 20522,
+   "stars": 20531,
    "language": "C#",
    "topics": [],
    "description": "🖱️ 纯粹的Windows右键菜单管理程序",
@@ -10439,7 +10453,7 @@
   {
    "full_name": "BloopAI/vibe-kanban",
    "html_url": "https://github.com/BloopAI/vibe-kanban",
-   "stars": 28882,
+   "stars": 28893,
    "language": "Rust",
    "topics": [
     "agent",
@@ -10475,7 +10489,7 @@
   {
    "full_name": "containers/bubblewrap",
    "html_url": "https://github.com/containers/bubblewrap",
-   "stars": 9706,
+   "stars": 9714,
    "language": "C",
    "topics": [
     "linux-containers",
@@ -10493,7 +10507,7 @@
   {
    "full_name": "terryso/claude-auto-resume",
    "html_url": "https://github.com/terryso/claude-auto-resume",
-   "stars": 820,
+   "stars": 819,
    "language": "Shell",
    "topics": [
     "auto-resume",
@@ -10514,7 +10528,7 @@
   {
    "full_name": "tailcallhq/forgecode",
    "html_url": "https://github.com/tailcallhq/forgecode",
-   "stars": 7640,
+   "stars": 7639,
    "language": "Rust",
    "topics": [
     "ai-pair-programming",
@@ -10546,7 +10560,7 @@
   {
    "full_name": "imhuso/cunzhi",
    "html_url": "https://github.com/imhuso/cunzhi",
-   "stars": 1387,
+   "stars": 1386,
    "language": "Rust",
    "topics": [
     "ai",
@@ -10564,7 +10578,7 @@
   {
    "full_name": "InkSha/rust-tutorial",
    "html_url": "https://github.com/InkSha/rust-tutorial",
-   "stars": 1026,
+   "stars": 1027,
    "language": "Rust",
    "topics": [
     "beginner",
@@ -10653,7 +10667,7 @@
   {
    "full_name": "coleam00/context-engineering-intro",
    "html_url": "https://github.com/coleam00/context-engineering-intro",
-   "stars": 13923,
+   "stars": 13921,
    "language": "Python",
    "topics": [],
    "description": "Context engineering is the new vibe coding - it's the way to actually make AI coding assistants work. Claude Code is the best for this so that's what this repo is centered around, but you can apply this strategy with any AI coding assistant!",
@@ -10668,7 +10682,7 @@
   {
    "full_name": "xai-org/grok-prompts",
    "html_url": "https://github.com/xai-org/grok-prompts",
-   "stars": 4725,
+   "stars": 4732,
    "language": "Jinja",
    "topics": [],
    "description": "Prompts for our Grok chat assistant and the `@grok` bot on X.",
@@ -10683,7 +10697,7 @@
   {
    "full_name": "nutstore/obsidian-nutstore-sync",
    "html_url": "https://github.com/nutstore/obsidian-nutstore-sync",
-   "stars": 659,
+   "stars": 661,
    "language": "TypeScript",
    "topics": [],
    "description": null,
@@ -10713,7 +10727,7 @@
   {
    "full_name": "geekgeekrun/geekgeekrun",
    "html_url": "https://github.com/geekgeekrun/geekgeekrun",
-   "stars": 3371,
+   "stars": 3378,
    "language": "Vue",
    "topics": [
     "automatic-control",
@@ -10769,7 +10783,7 @@
   {
    "full_name": "sligter/LandPPT",
    "html_url": "https://github.com/sligter/LandPPT",
-   "stars": 3653,
+   "stars": 3656,
    "language": "Python",
    "topics": [
     "ai",
@@ -10788,7 +10802,7 @@
   {
    "full_name": "freeCodeCamp/freeCodeCamp",
    "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-   "stars": 459829,
+   "stars": 459877,
    "language": "TypeScript",
    "topics": [
     "careers",
@@ -10819,7 +10833,7 @@
   {
    "full_name": "OpenListTeam/OpenList",
    "html_url": "https://github.com/OpenListTeam/OpenList",
-   "stars": 25951,
+   "stars": 25971,
    "language": "Go",
    "topics": [
     "alist",
@@ -10874,7 +10888,7 @@
   {
    "full_name": "punkpeye/awesome-mcp-servers",
    "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
-   "stars": 98713,
+   "stars": 98753,
    "language": null,
    "topics": [
     "ai",
@@ -10892,7 +10906,7 @@
   {
    "full_name": "lvwzhen/medicine",
    "html_url": "https://github.com/lvwzhen/medicine",
-   "stars": 1441,
+   "stars": 1440,
    "language": "Vue",
    "topics": [],
    "description": "原研药列表",
@@ -10931,7 +10945,7 @@
   {
    "full_name": "funstory-ai/BabelDOC",
    "html_url": "https://github.com/funstory-ai/BabelDOC",
-   "stars": 9927,
+   "stars": 9933,
    "language": "Rust",
    "topics": [],
    "description": "Yet Another Document Translator",
@@ -10961,7 +10975,7 @@
   {
    "full_name": "xlite-dev/LeetCUDA",
    "html_url": "https://github.com/xlite-dev/LeetCUDA",
-   "stars": 12243,
+   "stars": 12247,
    "language": "TeX",
    "topics": [
     "cuda",
@@ -10991,7 +11005,7 @@
   {
    "full_name": "SchedMD/slurm",
    "html_url": "https://github.com/SchedMD/slurm",
-   "stars": 4553,
+   "stars": 4556,
    "language": "C",
    "topics": [
     "slurm",
@@ -11027,7 +11041,7 @@
   {
    "full_name": "mpitutorial/mpitutorial",
    "html_url": "https://github.com/mpitutorial/mpitutorial",
-   "stars": 2357,
+   "stars": 2359,
    "language": "C",
    "topics": [],
    "description": "MPI programming lessons in C and executable code examples",
@@ -11042,7 +11056,7 @@
   {
    "full_name": "trevor-vincent/awesome-high-performance-computing",
    "html_url": "https://github.com/trevor-vincent/awesome-high-performance-computing",
-   "stars": 1349,
+   "stars": 1348,
    "language": null,
    "topics": [
     "awesome",
@@ -11061,7 +11075,7 @@
   {
    "full_name": "iamgio/quarkdown",
    "html_url": "https://github.com/iamgio/quarkdown",
-   "stars": 16422,
+   "stars": 16427,
    "language": "Kotlin",
    "topics": [
     "compiler",
@@ -11092,7 +11106,7 @@
   {
    "full_name": "typst/typst",
    "html_url": "https://github.com/typst/typst",
-   "stars": 57615,
+   "stars": 57661,
    "language": "Rust",
    "topics": [
     "compiler",
@@ -11142,7 +11156,7 @@
   {
    "full_name": "magiksoft/aider-desk",
    "html_url": "https://github.com/magiksoft/aider-desk",
-   "stars": 1486,
+   "stars": 1488,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -11165,7 +11179,7 @@
   {
    "full_name": "ArcSurge/Termius-Pro-zh_CN",
    "html_url": "https://github.com/ArcSurge/Termius-Pro-zh_CN",
-   "stars": 2959,
+   "stars": 2960,
    "language": "Python",
    "topics": [
     "android",
@@ -11215,7 +11229,7 @@
   {
    "full_name": "bostrot/wslmanager",
    "html_url": "https://github.com/bostrot/wslmanager",
-   "stars": 4080,
+   "stars": 4081,
    "language": "Dart",
    "topics": [
     "ai",
@@ -11248,7 +11262,7 @@
   {
    "full_name": "microsoft/edit",
    "html_url": "https://github.com/microsoft/edit",
-   "stars": 14831,
+   "stars": 14835,
    "language": "Rust",
    "topics": [
     "editor",
@@ -11268,7 +11282,7 @@
   {
    "full_name": "microsoft/WSL",
    "html_url": "https://github.com/microsoft/WSL",
-   "stars": 34518,
+   "stars": 34528,
    "language": "C++",
    "topics": [],
    "description": "Windows Subsystem for Linux",
@@ -11283,7 +11297,7 @@
   {
    "full_name": "oraios/serena",
    "html_url": "https://github.com/oraios/serena",
-   "stars": 31881,
+   "stars": 31921,
    "language": "Python",
    "topics": [
     "agent",
@@ -11311,7 +11325,7 @@
   {
    "full_name": "SuperClaude-Org/SuperClaude_Framework",
    "html_url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
-   "stars": 23976,
+   "stars": 23980,
    "language": "Python",
    "topics": [],
    "description": "A configuration framework that enhances Claude Code with specialized commands, cognitive personas, and development methodologies.",
@@ -11326,7 +11340,7 @@
   {
    "full_name": "ccusage/ccusage",
    "html_url": "https://github.com/ccusage/ccusage",
-   "stars": 19691,
+   "stars": 19707,
    "language": "Rust",
    "topics": [],
    "description": "npx ccusage",
@@ -11341,7 +11355,7 @@
   {
    "full_name": "winfunc/opcode",
    "html_url": "https://github.com/winfunc/opcode",
-   "stars": 22479,
+   "stars": 22484,
    "language": "TypeScript",
    "topics": [
     "anthropic",
@@ -11408,7 +11422,7 @@
   {
    "full_name": "google-gemini/gemini-cli",
    "html_url": "https://github.com/google-gemini/gemini-cli",
-   "stars": 109502,
+   "stars": 109533,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -11446,7 +11460,7 @@
   {
    "full_name": "jamez-bondos/awesome-gpt4o-images",
    "html_url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
-   "stars": 8183,
+   "stars": 8182,
    "language": "JavaScript",
    "topics": [
     "ai-art",
@@ -11477,7 +11491,7 @@
   {
    "full_name": "Johnshall/Shadowrocket-ADBlock-Rules-Forever",
    "html_url": "https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever",
-   "stars": 32558,
+   "stars": 32583,
    "language": null,
    "topics": [
     "adblock",
@@ -11498,7 +11512,7 @@
   {
    "full_name": "aws/amazon-q-developer-cli",
    "html_url": "https://github.com/aws/amazon-q-developer-cli",
-   "stars": 1987,
+   "stars": 1986,
    "language": "Rust",
    "topics": [
     "agent",
@@ -11528,7 +11542,7 @@
   {
    "full_name": "musistudio/claude-code-router",
    "html_url": "https://github.com/musistudio/claude-code-router",
-   "stars": 38448,
+   "stars": 38458,
    "language": "TypeScript",
    "topics": [],
    "description": "One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.",
@@ -11543,7 +11557,7 @@
   {
    "full_name": "wonderwhy-er/DesktopCommanderMCP",
    "html_url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
-   "stars": 10498,
+   "stars": 10512,
    "language": "JavaScript",
    "topics": [
     "agent",
@@ -11568,7 +11582,7 @@
   {
    "full_name": "hesreallyhim/awesome-claude-code",
    "html_url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "stars": 59200,
+   "stars": 59286,
    "language": "Python",
    "topics": [
     "agent-skills",
@@ -11603,7 +11617,7 @@
   {
    "full_name": "vibrantlabsai/ragas",
    "html_url": "https://github.com/vibrantlabsai/ragas",
-   "stars": 16494,
+   "stars": 16510,
    "language": "Python",
    "topics": [
     "evaluation",
@@ -11622,7 +11636,7 @@
   {
    "full_name": "astralapp/astral",
    "html_url": "https://github.com/astralapp/astral",
-   "stars": 3607,
+   "stars": 3608,
    "language": "PHP",
    "topics": [
     "github",
@@ -11642,7 +11656,7 @@
   {
    "full_name": "xlite-dev/lite.ai.toolkit",
    "html_url": "https://github.com/xlite-dev/lite.ai.toolkit",
-   "stars": 4450,
+   "stars": 4451,
    "language": "C++",
    "topics": [
     "facefusion",
@@ -11673,7 +11687,7 @@
   {
    "full_name": "deepseek-ai/DeepSeek-R1",
    "html_url": "https://github.com/deepseek-ai/DeepSeek-R1",
-   "stars": 92054,
+   "stars": 92057,
    "language": null,
    "topics": [],
    "description": null,
@@ -11688,7 +11702,7 @@
   {
    "full_name": "veracrypt/VeraCrypt",
    "html_url": "https://github.com/veracrypt/VeraCrypt",
-   "stars": 12252,
+   "stars": 12261,
    "language": "C",
    "topics": [
     "encryption",
@@ -11710,7 +11724,7 @@
   {
    "full_name": "oslook/cursor-ai-downloads",
    "html_url": "https://github.com/oslook/cursor-ai-downloads",
-   "stars": 3243,
+   "stars": 3244,
    "language": "TypeScript",
    "topics": [
     "curosr",
@@ -11736,7 +11750,7 @@
   {
    "full_name": "Visualize-ML/Linear-Algebra-Made-Easy---Learn-with-Python-and-Visualization",
    "html_url": "https://github.com/Visualize-ML/Linear-Algebra-Made-Easy---Learn-with-Python-and-Visualization",
-   "stars": 3704,
+   "stars": 3707,
    "language": "Jupyter Notebook",
    "topics": [
     "data-science",
@@ -11758,7 +11772,7 @@
   {
    "full_name": "go-chi/chi",
    "html_url": "https://github.com/go-chi/chi",
-   "stars": 23231,
+   "stars": 23241,
    "language": "Go",
    "topics": [
     "api",
@@ -11783,7 +11797,7 @@
   {
    "full_name": "spf13/cobra",
    "html_url": "https://github.com/spf13/cobra",
-   "stars": 44906,
+   "stars": 44914,
    "language": "Go",
    "topics": [
     "cli",
@@ -11815,7 +11829,7 @@
   {
    "full_name": "rs/zerolog",
    "html_url": "https://github.com/rs/zerolog",
-   "stars": 12533,
+   "stars": 12534,
    "language": "Go",
    "topics": [
     "golang",
@@ -11836,7 +11850,7 @@
   {
    "full_name": "junegunn/fzf",
    "html_url": "https://github.com/junegunn/fzf",
-   "stars": 84714,
+   "stars": 84753,
    "language": "Go",
    "topics": [
     "bash",
@@ -11877,7 +11891,7 @@
   {
    "full_name": "google/flatbuffers",
    "html_url": "https://github.com/google/flatbuffers",
-   "stars": 26681,
+   "stars": 26684,
    "language": "C++",
    "topics": [
     "c",
@@ -11937,7 +11951,7 @@
   {
    "full_name": "apache/brpc",
    "html_url": "https://github.com/apache/brpc",
-   "stars": 17654,
+   "stars": 17657,
    "language": "C++",
    "topics": [
     "rpc"
@@ -12064,7 +12078,7 @@
   {
    "full_name": "renzhezhilu/webp2jpg-online",
    "html_url": "https://github.com/renzhezhilu/webp2jpg-online",
-   "stars": 2036,
+   "stars": 2035,
    "language": "JavaScript",
    "topics": [
     "browser-picture-converter",
@@ -12092,7 +12106,7 @@
   {
    "full_name": "coder2gwy/coder2gwy",
    "html_url": "https://github.com/coder2gwy/coder2gwy",
-   "stars": 27739,
+   "stars": 27737,
    "language": null,
    "topics": [],
    "description": "互联网首份程序员考公指南，由3位已经进入体制内的前大厂程序员联合献上。",
@@ -12107,7 +12121,7 @@
   {
    "full_name": "bleedline/aimoneyhunter",
    "html_url": "https://github.com/bleedline/aimoneyhunter",
-   "stars": 18431,
+   "stars": 18429,
    "language": null,
    "topics": [],
    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
@@ -12137,7 +12151,7 @@
   {
    "full_name": "microsoft/mcp-for-beginners",
    "html_url": "https://github.com/microsoft/mcp-for-beginners",
-   "stars": 17787,
+   "stars": 17794,
    "language": "Jupyter Notebook",
    "topics": [
     "csharp",
@@ -12167,7 +12181,7 @@
   {
    "full_name": "exacity/deeplearningbook-chinese",
    "html_url": "https://github.com/exacity/deeplearningbook-chinese",
-   "stars": 38118,
+   "stars": 38127,
    "language": "TeX",
    "topics": [],
    "description": "Deep Learning Book Chinese Translation",
@@ -12197,7 +12211,7 @@
   {
    "full_name": "google-gemini/gemini-fullstack-langgraph-quickstart",
    "html_url": "https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart",
-   "stars": 18398,
+   "stars": 18401,
    "language": "Jupyter Notebook",
    "topics": [
     "gemini",
@@ -12230,7 +12244,7 @@
   {
    "full_name": "upstash/context7",
    "html_url": "https://github.com/upstash/context7",
-   "stars": 65760,
+   "stars": 65804,
    "language": "TypeScript",
    "topics": [
     "llm",
@@ -12373,7 +12387,7 @@
   {
    "full_name": "d2l-ai/d2l-zh",
    "html_url": "https://github.com/d2l-ai/d2l-zh",
-   "stars": 82854,
+   "stars": 82879,
    "language": "Python",
    "topics": [
     "book",
@@ -12397,7 +12411,7 @@
   {
    "full_name": "The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
    "html_url": "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-   "stars": 12777,
+   "stars": 12782,
    "language": "Python",
    "topics": [
     "coding",
@@ -12456,7 +12470,7 @@
   {
    "full_name": "photoview/photoview",
    "html_url": "https://github.com/photoview/photoview",
-   "stars": 6575,
+   "stars": 6576,
    "language": "Go",
    "topics": [
     "docker",
@@ -12665,7 +12679,7 @@
   {
    "full_name": "SpotX-Official/SpotX",
    "html_url": "https://github.com/SpotX-Official/SpotX",
-   "stars": 23595,
+   "stars": 23618,
    "language": "PowerShell",
    "topics": [
     "adblock",
@@ -12694,7 +12708,7 @@
   {
    "full_name": "mrpond/BlockTheSpot",
    "html_url": "https://github.com/mrpond/BlockTheSpot",
-   "stars": 12361,
+   "stars": 12358,
    "language": "C++",
    "topics": [
     "adsblock",
@@ -12713,7 +12727,7 @@
   {
    "full_name": "caddyserver/caddy",
    "html_url": "https://github.com/caddyserver/caddy",
-   "stars": 79829,
+   "stars": 79879,
    "language": "Go",
    "topics": [
     "acme",
@@ -12759,7 +12773,7 @@
   {
    "full_name": "Google-Health/medgemma",
    "html_url": "https://github.com/Google-Health/medgemma",
-   "stars": 1655,
+   "stars": 1658,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": null,
@@ -12774,7 +12788,7 @@
   {
    "full_name": "lobehub/lobehub",
    "html_url": "https://github.com/lobehub/lobehub",
-   "stars": 86343,
+   "stars": 86376,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -12800,7 +12814,7 @@
   {
    "full_name": "stagewise-io/stagewise",
    "html_url": "https://github.com/stagewise-io/stagewise",
-   "stars": 6836,
+   "stars": 6833,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -12874,7 +12888,7 @@
   {
    "full_name": "bggRGjQaUbCoE/PiliPlus",
    "html_url": "https://github.com/bggRGjQaUbCoE/PiliPlus",
-   "stars": 21633,
+   "stars": 21677,
    "language": "Dart",
    "topics": [
     "android",
@@ -12896,7 +12910,7 @@
   {
    "full_name": "AsyncFuncAI/deepwiki-open",
    "html_url": "https://github.com/AsyncFuncAI/deepwiki-open",
-   "stars": 18530,
+   "stars": 18537,
    "language": "Python",
    "topics": [
     "ai",
@@ -12923,7 +12937,7 @@
   {
    "full_name": "rikkahub/rikkahub",
    "html_url": "https://github.com/rikkahub/rikkahub",
-   "stars": 9335,
+   "stars": 9360,
    "language": "Kotlin",
    "topics": [
     "agent",
@@ -12987,7 +13001,7 @@
   {
    "full_name": "nvm-windows/nvm",
    "html_url": "https://github.com/nvm-windows/nvm",
-   "stars": 48287,
+   "stars": 48291,
    "language": "Inno Setup",
    "topics": [
     "install",
@@ -13010,7 +13024,7 @@
   {
    "full_name": "x1xhlol/system-prompts-and-models-of-ai-tools",
    "html_url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-   "stars": 144960,
+   "stars": 144983,
    "language": null,
    "topics": [
     "ai",
@@ -13046,7 +13060,7 @@
   {
    "full_name": "jingyaogong/minimind",
    "html_url": "https://github.com/jingyaogong/minimind",
-   "stars": 74369,
+   "stars": 74905,
    "language": "Python",
    "topics": [
     "artificial-intelligence",
@@ -13064,7 +13078,7 @@
   {
    "full_name": "open-webui/open-webui",
    "html_url": "https://github.com/open-webui/open-webui",
-   "stars": 160009,
+   "stars": 160095,
    "language": "Svelte",
    "topics": [
     "ai",
@@ -13110,7 +13124,7 @@
   {
    "full_name": "Vinzent03/obsidian-git",
    "html_url": "https://github.com/Vinzent03/obsidian-git",
-   "stars": 12369,
+   "stars": 12376,
    "language": "TypeScript",
    "topics": [
     "git",
@@ -13149,7 +13163,7 @@
   {
    "full_name": "toeverything/AFFiNE",
    "html_url": "https://github.com/toeverything/AFFiNE",
-   "stars": 81354,
+   "stars": 81807,
    "language": "TypeScript",
    "topics": [
     "app",
@@ -13183,7 +13197,7 @@
   {
    "full_name": "HanaokaYuzu/Gemini-API",
    "html_url": "https://github.com/HanaokaYuzu/Gemini-API",
-   "stars": 3876,
+   "stars": 3878,
    "language": "Python",
    "topics": [
     "ai",
@@ -13290,7 +13304,7 @@
   {
    "full_name": "readest/readest",
    "html_url": "https://github.com/readest/readest",
-   "stars": 26877,
+   "stars": 26918,
    "language": "TypeScript",
    "topics": [
     "calibre",
@@ -13326,7 +13340,7 @@
   {
    "full_name": "u14app/deep-research",
    "html_url": "https://github.com/u14app/deep-research",
-   "stars": 4690,
+   "stars": 4691,
    "language": "JavaScript",
    "topics": [
     "anthropic",
@@ -13431,7 +13445,7 @@
   {
    "full_name": "pocoproject/poco",
    "html_url": "https://github.com/pocoproject/poco",
-   "stars": 9504,
+   "stars": 9506,
    "language": "C++",
    "topics": [
     "c-plus-plus",
@@ -13565,7 +13579,7 @@
   {
    "full_name": "0xJacky/nginx-ui",
    "html_url": "https://github.com/0xJacky/nginx-ui",
-   "stars": 11934,
+   "stars": 11939,
    "language": "Go",
    "topics": [
     "code-completion",
@@ -13624,7 +13638,7 @@
   {
    "full_name": "Aider-AI/aider",
    "html_url": "https://github.com/Aider-AI/aider",
-   "stars": 50340,
+   "stars": 50342,
    "language": "Python",
    "topics": [
     "anthropic",
@@ -13653,7 +13667,7 @@
   {
    "full_name": "FilipePS/Traduzir-paginas-web",
    "html_url": "https://github.com/FilipePS/Traduzir-paginas-web",
-   "stars": 6095,
+   "stars": 6099,
    "language": "JavaScript",
    "topics": [
     "addons",
@@ -13714,7 +13728,7 @@
   {
    "full_name": "git-jiadong/wechatDataBackup",
    "html_url": "https://github.com/git-jiadong/wechatDataBackup",
-   "stars": 6411,
+   "stars": 6410,
    "language": null,
    "topics": [],
    "description": null,
@@ -13729,7 +13743,7 @@
   {
    "full_name": "LC044/WeChatMsg",
    "html_url": "https://github.com/LC044/WeChatMsg",
-   "stars": 42379,
+   "stars": 42380,
    "language": null,
    "topics": [
     "chatgpt",
@@ -13749,7 +13763,7 @@
   {
    "full_name": "pdm-project/pdm",
    "html_url": "https://github.com/pdm-project/pdm",
-   "stars": 8737,
+   "stars": 8748,
    "language": "Python",
    "topics": [
     "hacktoberfest",
@@ -13772,7 +13786,7 @@
   {
    "full_name": "J3n5en/bye",
    "html_url": "https://github.com/J3n5en/bye",
-   "stars": 1039,
+   "stars": 1038,
    "language": null,
    "topics": [],
    "description": null,
@@ -13835,7 +13849,7 @@
   {
    "full_name": "karakeep-app/karakeep",
    "html_url": "https://github.com/karakeep-app/karakeep",
-   "stars": 30989,
+   "stars": 31016,
    "language": "TypeScript",
    "topics": [
     "bookmark-manager",
@@ -13877,7 +13891,7 @@
   {
    "full_name": "blinkospace/blinko",
    "html_url": "https://github.com/blinkospace/blinko",
-   "stars": 11268,
+   "stars": 11274,
    "language": "TypeScript",
    "topics": [
     "markdown",
@@ -13901,7 +13915,7 @@
   {
    "full_name": "Sergei-Korneev/obsidian-local-images-plus",
    "html_url": "https://github.com/Sergei-Korneev/obsidian-local-images-plus",
-   "stars": 578,
+   "stars": 579,
    "language": "TypeScript",
    "topics": [],
    "description": "This repo is a reincarnation of obsidian-local-images plugin which main aim was downloading images in md notes to local storage.",
@@ -13931,7 +13945,7 @@
   {
    "full_name": "tom-snow/wechat-windows-versions",
    "html_url": "https://github.com/tom-snow/wechat-windows-versions",
-   "stars": 3364,
+   "stars": 3366,
    "language": "Shell",
    "topics": [],
    "description": "保存微信历史版本",
@@ -13946,7 +13960,7 @@
   {
    "full_name": "DJB-Developer/wechat-android-history-versions",
    "html_url": "https://github.com/DJB-Developer/wechat-android-history-versions",
-   "stars": 829,
+   "stars": 830,
    "language": "JavaScript",
    "topics": [],
    "description": "微信Android 微信安卓版 微信安卓 历史版本 官方下载地址",
@@ -13961,7 +13975,7 @@
   {
    "full_name": "huiyadanli/RevokeMsgPatcher",
    "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher",
-   "stars": 39494,
+   "stars": 39512,
    "language": "C#",
    "topics": [
     "hex-editor",
@@ -14018,7 +14032,7 @@
   {
    "full_name": "Mai-with-u/MaiBot",
    "html_url": "https://github.com/Mai-with-u/MaiBot",
-   "stars": 7169,
+   "stars": 7171,
    "language": "Python",
    "topics": [
     "agent",
@@ -14058,7 +14072,7 @@
   {
    "full_name": "TermoraDev/termora",
    "html_url": "https://github.com/TermoraDev/termora",
-   "stars": 3857,
+   "stars": 3858,
    "language": "Kotlin",
    "topics": [],
    "description": "Termora is a terminal emulator and SSH client for Windows, macOS and Linux.",
@@ -14117,7 +14131,7 @@
   {
    "full_name": "SpaceTimee/Fusion-JetBrainsMapleMono",
    "html_url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono",
-   "stars": 2368,
+   "stars": 2369,
    "language": "Python",
    "topics": [
     "font",
@@ -14163,7 +14177,7 @@
   {
    "full_name": "LSPosed/MagiskOnWSALocal",
    "html_url": "https://github.com/LSPosed/MagiskOnWSALocal",
-   "stars": 10603,
+   "stars": 10604,
    "language": "Shell",
    "topics": [
     "android",
@@ -14185,7 +14199,7 @@
   {
    "full_name": "RooCodeInc/Roo-Code",
    "html_url": "https://github.com/RooCodeInc/Roo-Code",
-   "stars": 24235,
+   "stars": 24233,
    "language": "TypeScript",
    "topics": [],
    "description": "Roo Code gives you a whole dev team of AI agents in your code editor.",
@@ -14200,7 +14214,7 @@
   {
    "full_name": "xxnuo/MTranServer",
    "html_url": "https://github.com/xxnuo/MTranServer",
-   "stars": 4762,
+   "stars": 4767,
    "language": "C++",
    "topics": [],
    "description": "Ultra-fast, lightweight, self-hosted offline translation server supporting NMT & LLM architectures (tailored for Firefox NMT & Hy-MT3 models), driven by a blazing-fast C++ engine and native cross-platform, multi-hardware ONNX acceleration. 极速、低资源占用、私有部署离线翻译服务器，兼容机器翻译与大语言模型双架构（当前专属适配 Firefox 机器翻译与 Hy-MT3 模型），由超高速 C++ 引擎驱动，具备 ONNX 原生跨平台多硬件加速能力。",
@@ -14215,7 +14229,7 @@
   {
    "full_name": "chengazhen/cursor-auto-free",
    "html_url": "https://github.com/chengazhen/cursor-auto-free",
-   "stars": 9699,
+   "stars": 9698,
    "language": "Python",
    "topics": [],
    "description": "auto sign cursor",
@@ -14245,7 +14259,7 @@
   {
    "full_name": "exelban/stats",
    "html_url": "https://github.com/exelban/stats",
-   "stars": 43794,
+   "stars": 43805,
    "language": "Swift",
    "topics": [
     "battery",
@@ -14275,7 +14289,7 @@
   {
    "full_name": "greg7mdp/parallel-hashmap",
    "html_url": "https://github.com/greg7mdp/parallel-hashmap",
-   "stars": 3233,
+   "stars": 3234,
    "language": "C++",
    "topics": [
     "concurrency",
@@ -14301,7 +14315,7 @@
   {
    "full_name": "DaoCloud/public-image-mirror",
    "html_url": "https://github.com/DaoCloud/public-image-mirror",
-   "stars": 15433,
+   "stars": 15441,
    "language": "Shell",
    "topics": [
     "mirror",
@@ -14319,7 +14333,7 @@
   {
    "full_name": "1Password/for-open-source",
    "html_url": "https://github.com/1Password/for-open-source",
-   "stars": 2017,
+   "stars": 2018,
    "language": "Go",
    "topics": [],
    "description": "Get a 1Password team account for free to support your open source initiatives!",
@@ -14334,7 +14348,7 @@
   {
    "full_name": "VonChange/utao",
    "html_url": "https://github.com/VonChange/utao",
-   "stars": 4679,
+   "stars": 4701,
    "language": "JavaScript",
    "topics": [
     "android",
@@ -14412,7 +14426,7 @@
   {
    "full_name": "qczone/switch2cursor",
    "html_url": "https://github.com/qczone/switch2cursor",
-   "stars": 273,
+   "stars": 272,
    "language": "Kotlin",
    "topics": [
     "cursor",
@@ -14464,7 +14478,7 @@
   {
    "full_name": "chubin/cheat.sh",
    "html_url": "https://github.com/chubin/cheat.sh",
-   "stars": 41896,
+   "stars": 41895,
    "language": "Python",
    "topics": [
     "cheatsheet",
@@ -14490,7 +14504,7 @@
   {
    "full_name": "soulmachine/machine-learning-cheat-sheet",
    "html_url": "https://github.com/soulmachine/machine-learning-cheat-sheet",
-   "stars": 8044,
+   "stars": 8043,
    "language": "TeX",
    "topics": [],
    "description": "Classical equations and diagrams in machine learning",
@@ -14535,7 +14549,7 @@
   {
    "full_name": "nukeop/nuclear",
    "html_url": "https://github.com/nukeop/nuclear",
-   "stars": 19045,
+   "stars": 19057,
    "language": "TypeScript",
    "topics": [
     "desktop-app",
@@ -14565,7 +14579,7 @@
   {
    "full_name": "wezterm/wezterm",
    "html_url": "https://github.com/wezterm/wezterm",
-   "stars": 29772,
+   "stars": 29784,
    "language": "Rust",
    "topics": [
     "rust",
@@ -14587,7 +14601,7 @@
   {
    "full_name": "anthropics/claude-code",
    "html_url": "https://github.com/anthropics/claude-code",
-   "stars": 157809,
+   "stars": 157936,
    "language": "TypeScript",
    "topics": [],
    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
@@ -14602,7 +14616,7 @@
   {
    "full_name": "cline/cline",
    "html_url": "https://github.com/cline/cline",
-   "stars": 72032,
+   "stars": 72039,
    "language": "TypeScript",
    "topics": [],
    "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
@@ -14617,7 +14631,7 @@
   {
    "full_name": "microsoft/ai-dev-gallery",
    "html_url": "https://github.com/microsoft/ai-dev-gallery",
-   "stars": 1525,
+   "stars": 1527,
    "language": "C#",
    "topics": [
     "ai",
@@ -14720,7 +14734,7 @@
   {
    "full_name": "gedoor/legado",
    "html_url": "https://github.com/gedoor/legado",
-   "stars": 47326,
+   "stars": 47333,
    "language": "Kotlin",
    "topics": [],
    "description": "Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。",
@@ -14735,7 +14749,7 @@
   {
    "full_name": "lz4/lz4",
    "html_url": "https://github.com/lz4/lz4",
-   "stars": 12925,
+   "stars": 12934,
    "language": "C",
    "topics": [
     "c",
@@ -14781,7 +14795,7 @@
   {
    "full_name": "microsoft/markitdown",
    "html_url": "https://github.com/microsoft/markitdown",
-   "stars": 199330,
+   "stars": 199529,
    "language": "Python",
    "topics": [
     "autogen",
@@ -14804,7 +14818,7 @@
   {
    "full_name": "lxgw/LxgwNeoZhiSong",
    "html_url": "https://github.com/lxgw/LxgwNeoZhiSong",
-   "stars": 1312,
+   "stars": 1314,
    "language": "Python",
    "topics": [
     "chinese-simplified",
@@ -14902,7 +14916,7 @@
   {
    "full_name": "tpn/pdfs",
    "html_url": "https://github.com/tpn/pdfs",
-   "stars": 10264,
+   "stars": 10265,
    "language": "HTML",
    "topics": [
     "archive",
@@ -14952,7 +14966,7 @@
   {
    "full_name": "gcui-art/markdown-to-image",
    "html_url": "https://github.com/gcui-art/markdown-to-image",
-   "stars": 2000,
+   "stars": 1999,
    "language": "TypeScript",
    "topics": [
     "card",
@@ -14996,7 +15010,7 @@
   {
    "full_name": "putyy/res-downloader",
    "html_url": "https://github.com/putyy/res-downloader",
-   "stars": 21689,
+   "stars": 21705,
    "language": "Go",
    "topics": [
     "douyin",
@@ -15018,7 +15032,7 @@
   {
    "full_name": "usememos/memos",
    "html_url": "https://github.com/usememos/memos",
-   "stars": 64832,
+   "stars": 64850,
    "language": "TypeScript",
    "topics": [
     "docker",
@@ -15048,7 +15062,7 @@
   {
    "full_name": "PDFMathTranslate/PDFMathTranslate",
    "html_url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
-   "stars": 38815,
+   "stars": 38829,
    "language": "Python",
    "topics": [
     "chinese",
@@ -15188,7 +15202,7 @@
   {
    "full_name": "microsoft/BitNet",
    "html_url": "https://github.com/microsoft/BitNet",
-   "stars": 42580,
+   "stars": 42597,
    "language": "C++",
    "topics": [],
    "description": "Official inference framework for 1-bit LLMs",
@@ -15204,7 +15218,7 @@
   {
    "full_name": "HuolalaTech/page-spy-web",
    "html_url": "https://github.com/HuolalaTech/page-spy-web",
-   "stars": 5633,
+   "stars": 5634,
    "language": "TypeScript",
    "topics": [
     "console",
@@ -15248,7 +15262,7 @@
   {
    "full_name": "OdysseusYuan/LKY_OfficeTools",
    "html_url": "https://github.com/OdysseusYuan/LKY_OfficeTools",
-   "stars": 13074,
+   "stars": 13076,
    "language": "C#",
    "topics": [
     "access",
@@ -15551,7 +15565,7 @@
   {
    "full_name": "rust-boom/rust-boom",
    "html_url": "https://github.com/rust-boom/rust-boom",
-   "stars": 1742,
+   "stars": 1743,
    "language": "JavaScript",
    "topics": [
     "awesome",
@@ -15571,7 +15585,7 @@
   {
    "full_name": "spf13/viper",
    "html_url": "https://github.com/spf13/viper",
-   "stars": 30585,
+   "stars": 30591,
    "language": "Go",
    "topics": [],
    "description": "Go configuration with fangs",
@@ -15604,7 +15618,7 @@
   {
    "full_name": "sunface/rust-course",
    "html_url": "https://github.com/sunface/rust-course",
-   "stars": 31165,
+   "stars": 31167,
    "language": "Rust",
    "topics": [
     "book",
@@ -15637,7 +15651,7 @@
   {
    "full_name": "origin-brain/rust-by-practice",
    "html_url": "https://github.com/origin-brain/rust-by-practice",
-   "stars": 14823,
+   "stars": 14826,
    "language": "Rust",
    "topics": [
     "example",
@@ -15695,7 +15709,7 @@
   {
    "full_name": "deepseek-ai/awesome-deepseek-integration",
    "html_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
-   "stars": 40096,
+   "stars": 40106,
    "language": null,
    "topics": [
     "awesome",
@@ -15713,7 +15727,7 @@
   {
    "full_name": "mihomo-party-org/clash-party",
    "html_url": "https://github.com/mihomo-party-org/clash-party",
-   "stars": 27426,
+   "stars": 27444,
    "language": "TypeScript",
    "topics": [
     "clash",
@@ -15733,7 +15747,7 @@
   {
    "full_name": "concord-net/FlClash",
    "html_url": "https://github.com/concord-net/FlClash",
-   "stars": 66880,
+   "stars": 67069,
    "language": "Dart",
    "topics": [
     "clash",
@@ -15758,7 +15772,7 @@
   {
    "full_name": "ossu/bioinformatics",
    "html_url": "https://github.com/ossu/bioinformatics",
-   "stars": 7136,
+   "stars": 7138,
    "language": null,
    "topics": [],
    "description": ":microscope: Path to a free self-taught education in Bioinformatics!",
@@ -15864,7 +15878,7 @@
   {
    "full_name": "struy-cn/Y-TOC",
    "html_url": "https://github.com/struy-cn/Y-TOC",
-   "stars": 105,
+   "stars": 104,
    "language": "Vue",
    "topics": [],
    "description": null,
@@ -15879,7 +15893,7 @@
   {
    "full_name": "521xueweihan/GitHub520",
    "html_url": "https://github.com/521xueweihan/GitHub520",
-   "stars": 30408,
+   "stars": 30413,
    "language": "Python",
    "topics": [
     "dns",
@@ -15898,7 +15912,7 @@
   {
    "full_name": "Sophia-Community/SophiApp",
    "html_url": "https://github.com/Sophia-Community/SophiApp",
-   "stars": 5259,
+   "stars": 5261,
    "language": "C#",
    "topics": [
     "22h2",
@@ -15969,7 +15983,7 @@
   {
    "full_name": "libre-tube/LibreTube",
    "html_url": "https://github.com/libre-tube/LibreTube",
-   "stars": 13113,
+   "stars": 13121,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -16082,7 +16096,7 @@
   {
    "full_name": "bebop/poly",
    "html_url": "https://github.com/bebop/poly",
-   "stars": 740,
+   "stars": 741,
    "language": "Go",
    "topics": [
     "alignment",
@@ -16207,7 +16221,7 @@
   {
    "full_name": "public-apis/public-apis",
    "html_url": "https://github.com/public-apis/public-apis",
-   "stars": 502470,
+   "stars": 502677,
    "language": "Python",
    "topics": [
     "api",
@@ -16236,7 +16250,7 @@
   {
    "full_name": "srwi/EverythingToolbar",
    "html_url": "https://github.com/srwi/EverythingToolbar",
-   "stars": 15164,
+   "stars": 15183,
    "language": "C#",
    "topics": [
     "deskband",
@@ -16262,7 +16276,7 @@
   {
    "full_name": "subframe7536/maple-font",
    "html_url": "https://github.com/subframe7536/maple-font",
-   "stars": 29997,
+   "stars": 30046,
    "language": "Python",
    "topics": [
     "coding-font",
@@ -16289,7 +16303,7 @@
   {
    "full_name": "CosmosShadow/gptpdf",
    "html_url": "https://github.com/CosmosShadow/gptpdf",
-   "stars": 3553,
+   "stars": 3552,
    "language": "Python",
    "topics": [],
    "description": "Using GPT to parse PDF",
@@ -16349,7 +16363,7 @@
   {
    "full_name": "cooderl/wewe-rss",
    "html_url": "https://github.com/cooderl/wewe-rss",
-   "stars": 9618,
+   "stars": 9616,
    "language": "TypeScript",
    "topics": [
     "mysql",
@@ -16374,7 +16388,7 @@
   {
    "full_name": "Milkdown/milkdown",
    "html_url": "https://github.com/Milkdown/milkdown",
-   "stars": 12105,
+   "stars": 12110,
    "language": "TypeScript",
    "topics": [
     "editor",
@@ -16402,7 +16416,7 @@
   {
    "full_name": "MatsuriDayo/nekoray",
    "html_url": "https://github.com/MatsuriDayo/nekoray",
-   "stars": 15201,
+   "stars": 15199,
    "language": "C++",
    "topics": [],
    "description": "不再维护，自寻替代品。 Qt based cross-platform GUI proxy configuration manager (backend: sing-box)",
@@ -16460,7 +16474,7 @@
   {
    "full_name": "gitpod-io/openvscode-server",
    "html_url": "https://github.com/gitpod-io/openvscode-server",
-   "stars": 6210,
+   "stars": 6211,
    "language": "TypeScript",
    "topics": [
     "ide",
@@ -16479,7 +16493,7 @@
   {
    "full_name": "coder/coder",
    "html_url": "https://github.com/coder/coder",
-   "stars": 17523,
+   "stars": 17532,
    "language": "Go",
    "topics": [
     "agents",
@@ -16505,7 +16519,7 @@
   {
    "full_name": "007revad/Synology_HDD_db",
    "html_url": "https://github.com/007revad/Synology_HDD_db",
-   "stars": 6060,
+   "stars": 6064,
    "language": "Shell",
    "topics": [
     "diskstation",
@@ -16573,7 +16587,7 @@
   {
    "full_name": "maotoumao/MusicFreeDesktop",
    "html_url": "https://github.com/maotoumao/MusicFreeDesktop",
-   "stars": 9268,
+   "stars": 9290,
    "language": "TypeScript",
    "topics": [
     "electron",
@@ -16595,7 +16609,7 @@
   {
    "full_name": "breezy-weather/breezy-weather",
    "html_url": "https://github.com/breezy-weather/breezy-weather",
-   "stars": 12197,
+   "stars": 12210,
    "language": "Kotlin",
    "topics": [],
    "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
@@ -16665,7 +16679,7 @@
   {
    "full_name": "RROrg/rr",
    "html_url": "https://github.com/RROrg/rr",
-   "stars": 8846,
+   "stars": 8851,
    "language": "Shell",
    "topics": [
     "bootloader",
@@ -16791,7 +16805,7 @@
   {
    "full_name": "blossom-editor/blossom",
    "html_url": "https://github.com/blossom-editor/blossom",
-   "stars": 3798,
+   "stars": 3797,
    "language": "Java",
    "topics": [
     "blog",
@@ -16811,7 +16825,7 @@
   {
    "full_name": "2noise/ChatTTS",
    "html_url": "https://github.com/2noise/ChatTTS",
-   "stars": 40055,
+   "stars": 40056,
    "language": "Python",
    "topics": [
     "agent",
@@ -16890,7 +16904,7 @@
   {
    "full_name": "quickwit-oss/tantivy",
    "html_url": "https://github.com/quickwit-oss/tantivy",
-   "stars": 16516,
+   "stars": 16528,
    "language": "Rust",
    "topics": [
     "rust",
@@ -17052,7 +17066,7 @@
   {
    "full_name": "mdozmorov/scRNA-seq_notes",
    "html_url": "https://github.com/mdozmorov/scRNA-seq_notes",
-   "stars": 831,
+   "stars": 832,
    "language": "R",
    "topics": [
     "scrna-seq",
@@ -17070,7 +17084,7 @@
   {
    "full_name": "crazyhottommy/awesome_spatial_omics",
    "html_url": "https://github.com/crazyhottommy/awesome_spatial_omics",
-   "stars": 374,
+   "stars": 375,
    "language": null,
    "topics": [],
    "description": "tools and notes for spatial omics",
@@ -17130,7 +17144,7 @@
   {
    "full_name": "janhq/jan",
    "html_url": "https://github.com/janhq/jan",
-   "stars": 46332,
+   "stars": 46352,
    "language": "Rust",
    "topics": [
     "chatgpt",
@@ -17155,7 +17169,7 @@
   {
    "full_name": "solidSpoon/DashPlayer",
    "html_url": "https://github.com/solidSpoon/DashPlayer",
-   "stars": 4711,
+   "stars": 4715,
    "language": "TypeScript",
    "topics": [
     "app",
@@ -17195,7 +17209,7 @@
   {
    "full_name": "songquanpeng/one-api",
    "html_url": "https://github.com/songquanpeng/one-api",
-   "stars": 37504,
+   "stars": 37508,
    "language": "JavaScript",
    "topics": [
     "api",
@@ -17237,7 +17251,7 @@
   {
    "full_name": "fishjar/kiss-translator",
    "html_url": "https://github.com/fishjar/kiss-translator",
-   "stars": 13611,
+   "stars": 13630,
    "language": "JavaScript",
    "topics": [
     "extension",
@@ -17259,7 +17273,7 @@
   {
    "full_name": "FluentRead/FluentRead",
    "html_url": "https://github.com/FluentRead/FluentRead",
-   "stars": 11273,
+   "stars": 11292,
    "language": "TypeScript",
    "topics": [],
    "description": "An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。",
@@ -17274,7 +17288,7 @@
   {
    "full_name": "zero-peak/ZeroOmega",
    "html_url": "https://github.com/zero-peak/ZeroOmega",
-   "stars": 8179,
+   "stars": 8187,
    "language": "CoffeeScript",
    "topics": [
     "proxy",
@@ -17293,7 +17307,7 @@
   {
    "full_name": "nlp-with-transformers/notebooks",
    "html_url": "https://github.com/nlp-with-transformers/notebooks",
-   "stars": 4838,
+   "stars": 4839,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "Jupyter notebooks for the Natural Language Processing with Transformers book",
@@ -17360,7 +17374,7 @@
   {
    "full_name": "alexdobin/STAR",
    "html_url": "https://github.com/alexdobin/STAR",
-   "stars": 2294,
+   "stars": 2296,
    "language": "C",
    "topics": [],
    "description": "RNA-seq aligner",
@@ -17390,7 +17404,7 @@
   {
    "full_name": "kusti8/proton-native",
    "html_url": "https://github.com/kusti8/proton-native",
-   "stars": 10865,
+   "stars": 10867,
    "language": "TypeScript",
    "topics": [
     "cross-platform",
@@ -17411,7 +17425,7 @@
   {
    "full_name": "dnote/dnote",
    "html_url": "https://github.com/dnote/dnote",
-   "stars": 3104,
+   "stars": 3105,
    "language": "Go",
    "topics": [
     "agentic-coding",
@@ -17436,7 +17450,7 @@
   {
    "full_name": "FoundationAgents/MetaGPT",
    "html_url": "https://github.com/FoundationAgents/MetaGPT",
-   "stars": 71550,
+   "stars": 71557,
    "language": "Python",
    "topics": [
     "agent",
@@ -17472,7 +17486,7 @@
   {
    "full_name": "scriptscat/scriptcat",
    "html_url": "https://github.com/scriptscat/scriptcat",
-   "stars": 6009,
+   "stars": 6018,
    "language": "TypeScript",
    "topics": [
     "chrome-extension",
@@ -17493,7 +17507,7 @@
   {
    "full_name": "langchain-ai/langchain",
    "html_url": "https://github.com/langchain-ai/langchain",
-   "stars": 150261,
+   "stars": 150321,
    "language": "Python",
    "topics": [
     "agents",
@@ -17529,7 +17543,7 @@
   {
    "full_name": "zhuima/awesome-cloudflare",
    "html_url": "https://github.com/zhuima/awesome-cloudflare",
-   "stars": 15656,
+   "stars": 15662,
    "language": null,
    "topics": [],
    "description": "⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources.",
@@ -17544,7 +17558,7 @@
   {
    "full_name": "weijunext/landing-page-boilerplate",
    "html_url": "https://github.com/weijunext/landing-page-boilerplate",
-   "stars": 1348,
+   "stars": 1347,
    "language": "TypeScript",
    "topics": [],
    "description": "A versatile landing page boilerplate, ideal for various projects and marketing campaigns.",
@@ -17559,7 +17573,7 @@
   {
    "full_name": "OneUptime/oneuptime",
    "html_url": "https://github.com/OneUptime/oneuptime",
-   "stars": 7866,
+   "stars": 7869,
    "language": "TypeScript",
    "topics": [
     "devops",
@@ -17601,7 +17615,7 @@
   {
    "full_name": "xM4ddy/OFGB",
    "html_url": "https://github.com/xM4ddy/OFGB",
-   "stars": 7521,
+   "stars": 7520,
    "language": "C#",
    "topics": [],
    "description": "GUI Tool To Remove Ads From Various Places Around Windows 11",
@@ -17616,7 +17630,7 @@
   {
    "full_name": "PharMolix/OpenBioMed",
    "html_url": "https://github.com/PharMolix/OpenBioMed",
-   "stars": 1113,
+   "stars": 1114,
    "language": "Python",
    "topics": [],
    "description": null,
@@ -17720,7 +17734,7 @@
   {
    "full_name": "openai/openai-cookbook",
    "html_url": "https://github.com/openai/openai-cookbook",
-   "stars": 77600,
+   "stars": 77619,
    "language": "Jupyter Notebook",
    "topics": [
     "chatgpt",
@@ -17740,7 +17754,7 @@
   {
    "full_name": "openai/whisper",
    "html_url": "https://github.com/openai/whisper",
-   "stars": 113945,
+   "stars": 114042,
    "language": "Python",
    "topics": [],
    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
@@ -17789,7 +17803,7 @@
   {
    "full_name": "dxxzst/mml-book-chinese",
    "html_url": "https://github.com/dxxzst/mml-book-chinese",
-   "stars": 292,
+   "stars": 293,
    "language": null,
    "topics": [
     "book",
@@ -17813,7 +17827,7 @@
   {
    "full_name": "maboloshi/github-chinese",
    "html_url": "https://github.com/maboloshi/github-chinese",
-   "stars": 39758,
+   "stars": 39833,
    "language": "JavaScript",
    "topics": [
     "github",
@@ -17850,7 +17864,7 @@
   {
    "full_name": "sparanoid/chinese-copywriting-guidelines",
    "html_url": "https://github.com/sparanoid/chinese-copywriting-guidelines",
-   "stars": 15864,
+   "stars": 15867,
    "language": null,
    "topics": [
     "chinese",
@@ -17875,7 +17889,7 @@
   {
    "full_name": "yihong0618/bilingual_book_maker",
    "html_url": "https://github.com/yihong0618/bilingual_book_maker",
-   "stars": 9965,
+   "stars": 9966,
    "language": "Python",
    "topics": [],
    "description": "Make bilingual epub books Using AI translate",
@@ -17924,7 +17938,7 @@
   {
    "full_name": "315386775/DeepLearing-Interview-Awesome-2024",
    "html_url": "https://github.com/315386775/DeepLearing-Interview-Awesome-2024",
-   "stars": 2888,
+   "stars": 2890,
    "language": null,
    "topics": [
     "aigc",
@@ -17951,7 +17965,7 @@
   {
    "full_name": "HeyPuter/puter",
    "html_url": "https://github.com/HeyPuter/puter",
-   "stars": 44308,
+   "stars": 44319,
    "language": "TypeScript",
    "topics": [
     "cloud",
@@ -17987,7 +18001,7 @@
   {
    "full_name": "1c7/chinese-independent-developer",
    "html_url": "https://github.com/1c7/chinese-independent-developer",
-   "stars": 62431,
+   "stars": 62472,
    "language": null,
    "topics": [
     "china",
@@ -18036,7 +18050,7 @@
   {
    "full_name": "refined-github/refined-github",
    "html_url": "https://github.com/refined-github/refined-github",
-   "stars": 32565,
+   "stars": 32577,
    "language": "TypeScript",
    "topics": [
     "browser-extension",
@@ -18059,7 +18073,7 @@
   {
    "full_name": "ovity/octotree",
    "html_url": "https://github.com/ovity/octotree",
-   "stars": 23334,
+   "stars": 23337,
    "language": "JavaScript",
    "topics": [
     "browser-extension",
@@ -18085,7 +18099,7 @@
   {
    "full_name": "Anxcye/anx-reader",
    "html_url": "https://github.com/Anxcye/anx-reader",
-   "stars": 9333,
+   "stars": 9337,
    "language": "Dart",
    "topics": [
     "dart",
@@ -18129,7 +18143,7 @@
   {
    "full_name": "PKUFlyingPig/cs-self-learning",
    "html_url": "https://github.com/PKUFlyingPig/cs-self-learning",
-   "stars": 76942,
+   "stars": 76960,
    "language": "HTML",
    "topics": [],
    "description": "计算机自学指南",
@@ -18144,7 +18158,7 @@
   {
    "full_name": "zhugezifang/ai_timeline",
    "html_url": "https://github.com/zhugezifang/ai_timeline",
-   "stars": 233,
+   "stars": 232,
    "language": "HTML",
    "topics": [],
    "description": "AI时间线，产品地址：http://www.ai-timeline.top",
@@ -18185,7 +18199,7 @@
   {
    "full_name": "pdf2htmlEX/pdf2htmlEX",
    "html_url": "https://github.com/pdf2htmlEX/pdf2htmlEX",
-   "stars": 5619,
+   "stars": 5618,
    "language": "HTML",
    "topics": [
     "html",
@@ -18205,7 +18219,7 @@
   {
    "full_name": "0voice/introduce_c-cpp_manual",
    "html_url": "https://github.com/0voice/introduce_c-cpp_manual",
-   "stars": 8350,
+   "stars": 8349,
    "language": "C++",
    "topics": [],
    "description": "一个收集C/C++新手学习的入门项目，整理收纳开发者开源的小项目、工具、框架、游戏等，视频，书籍，面试题/算法题，技术文章。",
@@ -18220,7 +18234,7 @@
   {
    "full_name": "microsoft/garnet",
    "html_url": "https://github.com/microsoft/garnet",
-   "stars": 12106,
+   "stars": 12108,
    "language": "C#",
    "topics": [
     "cache",
@@ -18248,7 +18262,7 @@
   {
    "full_name": "ollama/ollama",
    "html_url": "https://github.com/ollama/ollama",
-   "stars": 188782,
+   "stars": 188914,
    "language": "Go",
    "topics": [
     "deepseek",
@@ -18278,7 +18292,7 @@
   {
    "full_name": "liguodongiot/llm-action",
    "html_url": "https://github.com/liguodongiot/llm-action",
-   "stars": 25311,
+   "stars": 25318,
    "language": "HTML",
    "topics": [
     "llm",
@@ -18333,7 +18347,7 @@
   {
    "full_name": "waydabber/BetterDisplay",
    "html_url": "https://github.com/waydabber/BetterDisplay",
-   "stars": 34794,
+   "stars": 34810,
    "language": null,
    "topics": [
     "4k",
@@ -18366,7 +18380,7 @@
   {
    "full_name": "luncliff/coroutine",
    "html_url": "https://github.com/luncliff/coroutine",
-   "stars": 493,
+   "stars": 492,
    "language": "C++",
    "topics": [
     "clang",
@@ -18391,7 +18405,7 @@
   {
    "full_name": "0voice/cpp_new_features",
    "html_url": "https://github.com/0voice/cpp_new_features",
-   "stars": 6440,
+   "stars": 6439,
    "language": "C++",
    "topics": [
     "cpp",
@@ -18434,7 +18448,7 @@
   {
    "full_name": "xtekky/gpt4free",
    "html_url": "https://github.com/xtekky/gpt4free",
-   "stars": 67147,
+   "stars": 67146,
    "language": "Python",
    "topics": [
     "chatbot",
@@ -18470,7 +18484,7 @@
   {
    "full_name": "heyman/heynote",
    "html_url": "https://github.com/heyman/heynote",
-   "stars": 5390,
+   "stars": 5391,
    "language": "JavaScript",
    "topics": [
     "developer-tools",
@@ -18493,7 +18507,7 @@
   {
    "full_name": "Sanster/IOPaint",
    "html_url": "https://github.com/Sanster/IOPaint",
-   "stars": 23287,
+   "stars": 23285,
    "language": "Python",
    "topics": [
     "inpainting",
@@ -18516,7 +18530,7 @@
   {
    "full_name": "mzjdy/MobaXterm-Keygen",
    "html_url": "https://github.com/mzjdy/MobaXterm-Keygen",
-   "stars": 1083,
+   "stars": 1084,
    "language": "Python",
    "topics": [],
    "description": "MobaXterm Keygen Originally by DoubleLabyrinth",
@@ -18531,7 +18545,7 @@
   {
    "full_name": "ShadowWhisperer/Remove-MS-Edge",
    "html_url": "https://github.com/ShadowWhisperer/Remove-MS-Edge",
-   "stars": 5591,
+   "stars": 5594,
    "language": "Batchfile",
    "topics": [
     "batch",
@@ -18572,7 +18586,7 @@
   {
    "full_name": "version-fox/vfox",
    "html_url": "https://github.com/version-fox/vfox",
-   "stars": 4023,
+   "stars": 4022,
    "language": "Go",
    "topics": [
     "asdf",
@@ -18606,7 +18620,7 @@
   {
    "full_name": "MetaCubeX/ClashMetaForAndroid",
    "html_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
-   "stars": 50629,
+   "stars": 50680,
    "language": "Kotlin",
    "topics": [],
    "description": "A rule-based tunnel for Android.",
@@ -18621,7 +18635,7 @@
   {
    "full_name": "MatsuriDayo/NekoBoxForAndroid",
    "html_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
-   "stars": 23669,
+   "stars": 23677,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -18660,7 +18674,7 @@
   {
    "full_name": "clash-verge-rev/clash-verge-rev",
    "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
-   "stars": 161934,
+   "stars": 162122,
    "language": "TypeScript",
    "topics": [
     "clash",
@@ -18684,7 +18698,7 @@
   {
    "full_name": "sickcodes/Docker-OSX",
    "html_url": "https://github.com/sickcodes/Docker-OSX",
-   "stars": 53031,
+   "stars": 53033,
    "language": "Shell",
    "topics": [
     "container",
@@ -18710,7 +18724,7 @@
   {
    "full_name": "massCodeIO/massCode",
    "html_url": "https://github.com/massCodeIO/massCode",
-   "stars": 7121,
+   "stars": 7122,
    "language": "TypeScript",
    "topics": [
     "api-client",
@@ -18743,7 +18757,7 @@
   {
    "full_name": "charlax/professional-programming",
    "html_url": "https://github.com/charlax/professional-programming",
-   "stars": 51715,
+   "stars": 51717,
    "language": "Python",
    "topics": [
     "architecture",
@@ -18772,7 +18786,7 @@
   {
    "full_name": "byoungd/up",
    "html_url": "https://github.com/byoungd/up",
-   "stars": 71163,
+   "stars": 71186,
    "language": "JavaScript",
    "topics": [
     "ai-literacy",
@@ -18832,7 +18846,7 @@
   {
    "full_name": "lapce/lapce",
    "html_url": "https://github.com/lapce/lapce",
-   "stars": 39148,
+   "stars": 39158,
    "language": "Rust",
    "topics": [
     "code-editor",
@@ -18853,7 +18867,7 @@
   {
    "full_name": "helix-editor/helix",
    "html_url": "https://github.com/helix-editor/helix",
-   "stars": 47154,
+   "stars": 47193,
    "language": "Rust",
    "topics": [
     "kakoune",
@@ -18873,7 +18887,7 @@
   {
    "full_name": "Pal3love/dream-han-cjk",
    "html_url": "https://github.com/Pal3love/dream-han-cjk",
-   "stars": 1333,
+   "stars": 1334,
    "language": "Shell",
    "topics": [
     "source-han-sans",
@@ -18892,7 +18906,7 @@
   {
    "full_name": "sivan/heti",
    "html_url": "https://github.com/sivan/heti",
-   "stars": 6763,
+   "stars": 6762,
    "language": "SCSS",
    "topics": [
     "clreq",
@@ -18927,7 +18941,7 @@
   {
    "full_name": "hellzerg/optimizer",
    "html_url": "https://github.com/hellzerg/optimizer",
-   "stars": 18403,
+   "stars": 18413,
    "language": "C#",
    "topics": [
     "cleanup",
@@ -18997,7 +19011,7 @@
   {
    "full_name": "team-spotube/spotube",
    "html_url": "https://github.com/team-spotube/spotube",
-   "stars": 51076,
+   "stars": 51108,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -19026,7 +19040,7 @@
   {
    "full_name": "cloudanum/50Algorithms",
    "html_url": "https://github.com/cloudanum/50Algorithms",
-   "stars": 404,
+   "stars": 405,
    "language": "Jupyter Notebook",
    "topics": [
     "algorithms",
@@ -19179,7 +19193,7 @@
   {
    "full_name": "Infrasys-AI/AISystem",
    "html_url": "https://github.com/Infrasys-AI/AISystem",
-   "stars": 18238,
+   "stars": 18239,
    "language": "Jupyter Notebook",
    "topics": [
     "ai",
@@ -19200,7 +19214,7 @@
   {
    "full_name": "ocornut/imgui",
    "html_url": "https://github.com/ocornut/imgui",
-   "stars": 77325,
+   "stars": 77340,
    "language": "C++",
    "topics": [
     "api",
@@ -19231,7 +19245,7 @@
   {
    "full_name": "Tiiny-AI/PowerInfer",
    "html_url": "https://github.com/Tiiny-AI/PowerInfer",
-   "stars": 9903,
+   "stars": 9902,
    "language": "C++",
    "topics": [
     "large-language-models",
@@ -19290,7 +19304,7 @@
   {
    "full_name": "blackmatrix7/ios_rule_script",
    "html_url": "https://github.com/blackmatrix7/ios_rule_script",
-   "stars": 28803,
+   "stars": 28801,
    "language": "JavaScript",
    "topics": [],
    "description": "分流规则、重写写规则及脚本。",
@@ -19305,7 +19319,7 @@
   {
    "full_name": "devcontainers/spec",
    "html_url": "https://github.com/devcontainers/spec",
-   "stars": 5864,
+   "stars": 5868,
    "language": null,
    "topics": [
     "containers",
@@ -19323,7 +19337,7 @@
   {
    "full_name": "Loyalsoldier/clash-rules",
    "html_url": "https://github.com/Loyalsoldier/clash-rules",
-   "stars": 29580,
+   "stars": 29600,
    "language": null,
    "topics": [
     "adblock",
@@ -19356,7 +19370,7 @@
   {
    "full_name": "microsoft/generative-ai-for-beginners",
    "html_url": "https://github.com/microsoft/generative-ai-for-beginners",
-   "stars": 124688,
+   "stars": 124739,
    "language": "Jupyter Notebook",
    "topics": [
     "ai",
@@ -19386,7 +19400,7 @@
   {
    "full_name": "kuafuai/DevOpsGPT",
    "html_url": "https://github.com/kuafuai/DevOpsGPT",
-   "stars": 5969,
+   "stars": 5971,
    "language": "HTML",
    "topics": [],
    "description": "Multi agent system for AI-driven software development. Combine LLM with DevOps tools to convert natural language requirements into working software. Supports any development language and extends the existing code.",
@@ -19444,7 +19458,7 @@
   {
    "full_name": "abi/screenshot-to-code",
    "html_url": "https://github.com/abi/screenshot-to-code",
-   "stars": 81539,
+   "stars": 81555,
    "language": "Python",
    "topics": [],
    "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
@@ -19459,7 +19473,7 @@
   {
    "full_name": "rurban/smhasher",
    "html_url": "https://github.com/rurban/smhasher",
-   "stars": 2183,
+   "stars": 2185,
    "language": "C++",
    "topics": [
     "c",
@@ -19496,7 +19510,7 @@
   {
    "full_name": "fluentpython/example-code-2e",
    "html_url": "https://github.com/fluentpython/example-code-2e",
-   "stars": 4178,
+   "stars": 4179,
    "language": "Python",
    "topics": [
     "concurrency",
@@ -19518,7 +19532,7 @@
   {
    "full_name": "udlbook/udlbook",
    "html_url": "https://github.com/udlbook/udlbook",
-   "stars": 10200,
+   "stars": 10202,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "Understanding Deep Learning - Simon J.D. Prince",
@@ -19533,7 +19547,7 @@
   {
    "full_name": "fanmingming/live",
    "html_url": "https://github.com/fanmingming/live",
-   "stars": 29044,
+   "stars": 29053,
    "language": "JavaScript",
    "topics": [
     "china",
@@ -19563,7 +19577,7 @@
   {
    "full_name": "dail8859/NotepadNext",
    "html_url": "https://github.com/dail8859/NotepadNext",
-   "stars": 14846,
+   "stars": 14849,
    "language": "C++",
    "topics": [
     "desktop",
@@ -19587,7 +19601,7 @@
   {
    "full_name": "tstack/lnav",
    "html_url": "https://github.com/tstack/lnav",
-   "stars": 10833,
+   "stars": 10834,
    "language": "C++",
    "topics": [
     "command-line-tool",
@@ -19616,7 +19630,7 @@
   {
    "full_name": "dracula/dracula-theme",
    "html_url": "https://github.com/dracula/dracula-theme",
-   "stars": 23628,
+   "stars": 23629,
    "language": null,
    "topics": [],
    "description": "🧛🏻‍♂️ One theme. All platforms.",
@@ -19651,7 +19665,7 @@
   {
    "full_name": "ryanoasis/nerd-fonts",
    "html_url": "https://github.com/ryanoasis/nerd-fonts",
-   "stars": 65359,
+   "stars": 65370,
    "language": "CSS",
    "topics": [
     "font",
@@ -19680,7 +19694,7 @@
   {
    "full_name": "analysis-tools-dev/static-analysis",
    "html_url": "https://github.com/analysis-tools-dev/static-analysis",
-   "stars": 14937,
+   "stars": 14938,
    "language": "Rust",
    "topics": [
     "analysis",
@@ -19705,7 +19719,7 @@
   {
    "full_name": "pot-app/pot-desktop",
    "html_url": "https://github.com/pot-app/pot-desktop",
-   "stars": 19313,
+   "stars": 19310,
    "language": "JavaScript",
    "topics": [
     "linux",
@@ -19732,7 +19746,7 @@
   {
    "full_name": "isocpp/CppCoreGuidelines",
    "html_url": "https://github.com/isocpp/CppCoreGuidelines",
-   "stars": 45511,
+   "stars": 45516,
    "language": "CSS",
    "topics": [],
    "description": "The C++ Core Guidelines are a set of tried-and-true guidelines, rules, and best practices about coding in C++",
@@ -19747,7 +19761,7 @@
   {
    "full_name": "yhirose/cpp-httplib",
    "html_url": "https://github.com/yhirose/cpp-httplib",
-   "stars": 17020,
+   "stars": 17023,
    "language": "C++",
    "topics": [
     "cpp",
@@ -19789,7 +19803,7 @@
   {
    "full_name": "codecrafters-io/build-your-own-x",
    "html_url": "https://github.com/codecrafters-io/build-your-own-x",
-   "stars": 566842,
+   "stars": 567073,
    "language": "Markdown",
    "topics": [
     "awesome-list",
@@ -19811,7 +19825,7 @@
   {
    "full_name": "Ponderfly/GoogleTranslateIpCheck",
    "html_url": "https://github.com/Ponderfly/GoogleTranslateIpCheck",
-   "stars": 5128,
+   "stars": 5127,
    "language": "C#",
    "topics": [],
    "description": "扫描国内可用的谷歌翻译IP",
@@ -19847,7 +19861,7 @@
   {
    "full_name": "NVIDIA/cuda-samples",
    "html_url": "https://github.com/NVIDIA/cuda-samples",
-   "stars": 9818,
+   "stars": 9820,
    "language": "C++",
    "topics": [
     "cuda",
@@ -19868,7 +19882,7 @@
   {
    "full_name": "leandromoreira/digital_video_introduction",
    "html_url": "https://github.com/leandromoreira/digital_video_introduction",
-   "stars": 16427,
+   "stars": 16429,
    "language": "Jupyter Notebook",
    "topics": [
     "adaptive-streaming",
@@ -19904,7 +19918,7 @@
   {
    "full_name": "ntegrals/openbrowser",
    "html_url": "https://github.com/ntegrals/openbrowser",
-   "stars": 9604,
+   "stars": 9606,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -19926,7 +19940,7 @@
   {
    "full_name": "open-guides/og-aws",
    "html_url": "https://github.com/open-guides/og-aws",
-   "stars": 36458,
+   "stars": 36459,
    "language": "Shell",
    "topics": [],
    "description": "📙 Amazon Web Services — a practical guide",
@@ -19963,7 +19977,7 @@
   {
    "full_name": "vasanthv/ahey",
    "html_url": "https://github.com/vasanthv/ahey",
-   "stars": 4182,
+   "stars": 4180,
    "language": "JavaScript",
    "topics": [],
    "description": "Free group video call for the web. No signups. No downloads.",
@@ -19978,7 +19992,7 @@
   {
    "full_name": "easychen/lean-side-bussiness",
    "html_url": "https://github.com/easychen/lean-side-bussiness",
-   "stars": 12212,
+   "stars": 12213,
    "language": null,
    "topics": [],
    "description": "精益副业：程序员如何优雅地做副业",
@@ -19993,7 +20007,7 @@
   {
    "full_name": "facebookresearch/audiocraft",
    "html_url": "https://github.com/facebookresearch/audiocraft",
-   "stars": 23987,
+   "stars": 23992,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
@@ -20008,7 +20022,7 @@
   {
    "full_name": "521xueweihan/HelloGitHub",
    "html_url": "https://github.com/521xueweihan/HelloGitHub",
-   "stars": 192424,
+   "stars": 192632,
    "language": "Python",
    "topics": [
     "awesome",
@@ -20083,7 +20097,7 @@
   {
    "full_name": "hackclub/putting-the-you-in-cpu",
    "html_url": "https://github.com/hackclub/putting-the-you-in-cpu",
-   "stars": 5589,
+   "stars": 5590,
    "language": "MDX",
    "topics": [
     "cpu",
@@ -20103,7 +20117,7 @@
   {
    "full_name": "AlDanial/cloc",
    "html_url": "https://github.com/AlDanial/cloc",
-   "stars": 23702,
+   "stars": 23703,
    "language": "Perl",
    "topics": [
     "cloc",
@@ -20122,7 +20136,7 @@
   {
    "full_name": "roboticcam/machine-learning-notes",
    "html_url": "https://github.com/roboticcam/machine-learning-notes",
-   "stars": 10393,
+   "stars": 10394,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "My continuously updated Machine Learning, Probabilistic Models and Deep Learning notes and demos (2000+ slides)  我不间断更新的机器学习，概率模型和深度学习的讲义(2000+页)和视频链接",
@@ -20137,7 +20151,7 @@
   {
    "full_name": "XuehaiPan/nvitop",
    "html_url": "https://github.com/XuehaiPan/nvitop",
-   "stars": 7271,
+   "stars": 7276,
    "language": "Python",
    "topics": [
     "command-line-tool",
@@ -20173,7 +20187,7 @@
   {
    "full_name": "dunwu/linux-tutorial",
    "html_url": "https://github.com/dunwu/linux-tutorial",
-   "stars": 7071,
+   "stars": 7072,
    "language": "Shell",
    "topics": [
     "docker",
@@ -20195,7 +20209,7 @@
   {
    "full_name": "imthenachoman/How-To-Secure-A-Linux-Server",
    "html_url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
-   "stars": 32120,
+   "stars": 32124,
    "language": null,
    "topics": [
     "cc-by-sa",
@@ -20219,7 +20233,7 @@
   {
    "full_name": "ljinkai/weekly",
    "html_url": "https://github.com/ljinkai/weekly",
-   "stars": 3863,
+   "stars": 3864,
    "language": null,
    "topics": [],
    "description": "独立开发产品变现周刊，每周五发布。",
@@ -20234,7 +20248,7 @@
   {
    "full_name": "gfxfundamentals/webgl-fundamentals",
    "html_url": "https://github.com/gfxfundamentals/webgl-fundamentals",
-   "stars": 5037,
+   "stars": 5038,
    "language": "HTML",
    "topics": [
     "3d",
@@ -20257,7 +20271,7 @@
   {
    "full_name": "jax-ml/jax",
    "html_url": "https://github.com/jax-ml/jax",
-   "stars": 36708,
+   "stars": 36716,
    "language": "Python",
    "topics": [
     "jax"
@@ -20274,7 +20288,7 @@
   {
    "full_name": "ChatGPTNextWeb/NextChat",
    "html_url": "https://github.com/ChatGPTNextWeb/NextChat",
-   "stars": 88997,
+   "stars": 88999,
    "language": "TypeScript",
    "topics": [
     "calclaude",
@@ -20333,7 +20347,7 @@
   {
    "full_name": "transitive-bullshit/agentic",
    "html_url": "https://github.com/transitive-bullshit/agentic",
-   "stars": 18076,
+   "stars": 18075,
    "language": "TypeScript",
    "topics": [
     "agents",
@@ -20353,7 +20367,7 @@
   {
    "full_name": "NVIDIA/cccl",
    "html_url": "https://github.com/NVIDIA/cccl",
-   "stars": 2594,
+   "stars": 2599,
    "language": "C++",
    "topics": [
     "accelerated-computing",
@@ -20389,7 +20403,7 @@
   {
    "full_name": "ChatGPTBox-dev/chatGPTBox",
    "html_url": "https://github.com/ChatGPTBox-dev/chatGPTBox",
-   "stars": 10789,
+   "stars": 10788,
    "language": "JavaScript",
    "topics": [
     "browser-extension",
@@ -20431,7 +20445,7 @@
   {
    "full_name": "localsend/localsend",
    "html_url": "https://github.com/localsend/localsend",
-   "stars": 101819,
+   "stars": 101983,
    "language": "Dart",
    "topics": [
     "dart",
@@ -20481,7 +20495,7 @@
   {
    "full_name": "massgravel/Microsoft-Activation-Scripts",
    "html_url": "https://github.com/massgravel/Microsoft-Activation-Scripts",
-   "stars": 201722,
+   "stars": 201874,
    "language": "Batchfile",
    "topics": [
     "activator",
@@ -20513,7 +20527,7 @@
   {
    "full_name": "aigc-apps/sd-webui-EasyPhoto",
    "html_url": "https://github.com/aigc-apps/sd-webui-EasyPhoto",
-   "stars": 5128,
+   "stars": 5127,
    "language": "Python",
    "topics": [],
    "description": "📷 EasyPhoto | Your Smart AI Photo Generator.",
@@ -20554,7 +20568,7 @@
   {
    "full_name": "LearnPrompt/LearnPrompt",
    "html_url": "https://github.com/LearnPrompt/LearnPrompt",
-   "stars": 2770,
+   "stars": 2769,
    "language": "MDX",
    "topics": [
     "agent",
@@ -20585,7 +20599,7 @@
   {
    "full_name": "catppuccin/catppuccin",
    "html_url": "https://github.com/catppuccin/catppuccin",
-   "stars": 19989,
+   "stars": 19993,
    "language": "TypeScript",
    "topics": [
     "catppuccin",
@@ -20614,7 +20628,7 @@
   {
    "full_name": "scottbez1/smartknob",
    "html_url": "https://github.com/scottbez1/smartknob",
-   "stars": 22381,
+   "stars": 22389,
    "language": "C++",
    "topics": [],
    "description": "Haptic input knob with software-defined endstops and virtual detents",
@@ -20629,7 +20643,7 @@
   {
    "full_name": "mawww/kakoune",
    "html_url": "https://github.com/mawww/kakoune",
-   "stars": 11163,
+   "stars": 11164,
    "language": "C++",
    "topics": [
     "c-plus-plus",
@@ -20651,7 +20665,7 @@
   {
    "full_name": "rswier/c4",
    "html_url": "https://github.com/rswier/c4",
-   "stars": 10832,
+   "stars": 10831,
    "language": "C",
    "topics": [],
    "description": "C in four functions",
@@ -20689,7 +20703,7 @@
   {
    "full_name": "TeamNewPipe/NewPipe",
    "html_url": "https://github.com/TeamNewPipe/NewPipe",
-   "stars": 41066,
+   "stars": 41085,
    "language": "Java",
    "topics": [
     "4k",
@@ -20742,7 +20756,7 @@
   {
    "full_name": "LiLittleCat/awesome-free-chatgpt",
    "html_url": "https://github.com/LiLittleCat/awesome-free-chatgpt",
-   "stars": 21397,
+   "stars": 21399,
    "language": "Python",
    "topics": [
     "awesome",
@@ -20779,7 +20793,7 @@
   {
    "full_name": "xcanwin/KeepChatGPT",
    "html_url": "https://github.com/xcanwin/KeepChatGPT",
-   "stars": 14886,
+   "stars": 14885,
    "language": "JavaScript",
    "topics": [
     "ai",
@@ -20829,7 +20843,7 @@
   {
    "full_name": "AnalogJ/scrutiny",
    "html_url": "https://github.com/AnalogJ/scrutiny",
-   "stars": 8488,
+   "stars": 8490,
    "language": "Go",
    "topics": [],
    "description": "Hard Drive S.M.A.R.T Monitoring, Historical Trends & Real World Failure Thresholds",
@@ -20844,7 +20858,7 @@
   {
    "full_name": "Significant-Gravitas/AutoGPT",
    "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
-   "stars": 188251,
+   "stars": 188252,
    "language": "Python",
    "topics": [
     "agentic-ai",
@@ -20871,7 +20885,7 @@
   {
    "full_name": "nextai-translator/nextai-translator",
    "html_url": "https://github.com/nextai-translator/nextai-translator",
-   "stars": 25102,
+   "stars": 25103,
    "language": "TypeScript",
    "topics": [
     "browser-extension",
@@ -20914,7 +20928,7 @@
   {
    "full_name": "wowlusitong/awesome-education",
    "html_url": "https://github.com/wowlusitong/awesome-education",
-   "stars": 2218,
+   "stars": 2219,
    "language": null,
    "topics": [
     "awesome",
@@ -20934,7 +20948,7 @@
   {
    "full_name": "GMOogway/shadowrocket-rules",
    "html_url": "https://github.com/GMOogway/shadowrocket-rules",
-   "stars": 5879,
+   "stars": 5887,
    "language": null,
    "topics": [
     "adblock",
@@ -21039,7 +21053,7 @@
   {
    "full_name": "EmbraceAGI/awesome-chatgpt-zh",
    "html_url": "https://github.com/EmbraceAGI/awesome-chatgpt-zh",
-   "stars": 11891,
+   "stars": 11895,
    "language": "Python",
    "topics": [
     "agi",
@@ -21098,7 +21112,7 @@
   {
    "full_name": "ClementTsang/bottom",
    "html_url": "https://github.com/ClementTsang/bottom",
-   "stars": 14392,
+   "stars": 14422,
    "language": "Rust",
    "topics": [
     "bottom",
@@ -21123,7 +21137,7 @@
   {
    "full_name": "flashlight/flashlight",
    "html_url": "https://github.com/flashlight/flashlight",
-   "stars": 5479,
+   "stars": 5478,
    "language": "C++",
    "topics": [
     "autograd",
@@ -21182,7 +21196,7 @@
   {
    "full_name": "akira-cn/moyu",
    "html_url": "https://github.com/akira-cn/moyu",
-   "stars": 2774,
+   "stars": 2778,
    "language": null,
    "topics": [],
    "description": "Github 摸鱼大全！",
@@ -21197,7 +21211,7 @@
   {
    "full_name": "vadimcn/codelldb",
    "html_url": "https://github.com/vadimcn/codelldb",
-   "stars": 3335,
+   "stars": 3336,
    "language": "Rust",
    "topics": [
     "debugger",
@@ -21216,7 +21230,7 @@
   {
    "full_name": "StevenBlack/hosts",
    "html_url": "https://github.com/StevenBlack/hosts",
-   "stars": 31538,
+   "stars": 31543,
    "language": "Python",
    "topics": [
     "ad-blocker",
@@ -21248,7 +21262,7 @@
   {
    "full_name": "DIYgod/RSSHub",
    "html_url": "https://github.com/DIYgod/RSSHub",
-   "stars": 47486,
+   "stars": 47503,
    "language": "TypeScript",
    "topics": [
     "bilibili",
@@ -21283,7 +21297,7 @@
   {
    "full_name": "AZeC4/TelegramGroup",
    "html_url": "https://github.com/AZeC4/TelegramGroup",
-   "stars": 24699,
+   "stars": 24924,
    "language": null,
    "topics": [
     "telegram",
@@ -21306,7 +21320,7 @@
   {
    "full_name": "singgel/Study-Floder",
    "html_url": "https://github.com/singgel/Study-Floder",
-   "stars": 3110,
+   "stars": 3112,
    "language": null,
    "topics": [
     "books",
@@ -21329,7 +21343,7 @@
   {
    "full_name": "WSA-Community/WSAGAScript",
    "html_url": "https://github.com/WSA-Community/WSAGAScript",
-   "stars": 3592,
+   "stars": 3591,
    "language": "Shell",
    "topics": [
     "android",
@@ -21521,7 +21535,7 @@
   {
    "full_name": "jlevy/the-art-of-command-line",
    "html_url": "https://github.com/jlevy/the-art-of-command-line",
-   "stars": 162882,
+   "stars": 162883,
    "language": null,
    "topics": [
     "bash",
@@ -21560,7 +21574,7 @@
   {
    "full_name": "EbookFoundation/free-programming-books",
    "html_url": "https://github.com/EbookFoundation/free-programming-books",
-   "stars": 402970,
+   "stars": 403085,
    "language": "Python",
    "topics": [
     "books",
@@ -21581,7 +21595,7 @@
   {
    "full_name": "TheAlgorithms/C-Plus-Plus",
    "html_url": "https://github.com/TheAlgorithms/C-Plus-Plus",
-   "stars": 34938,
+   "stars": 34942,
    "language": "C++",
    "topics": [
     "algorithm",
@@ -21613,7 +21627,7 @@
   {
    "full_name": "abseil/abseil-cpp",
    "html_url": "https://github.com/abseil/abseil-cpp",
-   "stars": 18220,
+   "stars": 18223,
    "language": "C++",
    "topics": [],
    "description": "Abseil Common Libraries (C++)",
@@ -21678,7 +21692,7 @@
   {
    "full_name": "mack-a/v2ray-agent",
    "html_url": "https://github.com/mack-a/v2ray-agent",
-   "stars": 22542,
+   "stars": 22544,
    "language": "Shell",
    "topics": [
     "cloudflare",
@@ -21733,7 +21747,7 @@
   {
    "full_name": "CompVis/stable-diffusion",
    "html_url": "https://github.com/CompVis/stable-diffusion",
-   "stars": 73615,
+   "stars": 73619,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "A latent text-to-image diffusion model",
@@ -21819,7 +21833,7 @@
   {
    "full_name": "amix/vimrc",
    "html_url": "https://github.com/amix/vimrc",
-   "stars": 31804,
+   "stars": 31802,
    "language": "Vim Script",
    "topics": [],
    "description": "The ultimate Vim configuration (vimrc)",
@@ -21834,7 +21848,7 @@
   {
    "full_name": "sharkdp/fd",
    "html_url": "https://github.com/sharkdp/fd",
-   "stars": 45331,
+   "stars": 45366,
    "language": "Rust",
    "topics": [
     "cli",
@@ -21859,7 +21873,7 @@
   {
    "full_name": "ogham/exa",
    "html_url": "https://github.com/ogham/exa",
-   "stars": 24453,
+   "stars": 24455,
    "language": "Rust",
    "topics": [
     "command-line",
@@ -21879,7 +21893,7 @@
   {
    "full_name": "nvbn/thefuck",
    "html_url": "https://github.com/nvbn/thefuck",
-   "stars": 98025,
+   "stars": 98023,
    "language": "Python",
    "topics": [
     "python",
@@ -21921,7 +21935,7 @@
   {
    "full_name": "tldr-pages/tldr",
    "html_url": "https://github.com/tldr-pages/tldr",
-   "stars": 64342,
+   "stars": 64353,
    "language": "Markdown",
    "topics": [
     "android",
@@ -21972,7 +21986,7 @@
   {
    "full_name": "ggreer/the_silver_searcher",
    "html_url": "https://github.com/ggreer/the_silver_searcher",
-   "stars": 27122,
+   "stars": 27123,
    "language": "C",
    "topics": [
     "ag",
@@ -22049,7 +22063,7 @@
   {
    "full_name": "gitextensions/gitextensions",
    "html_url": "https://github.com/gitextensions/gitextensions",
-   "stars": 8642,
+   "stars": 8643,
    "language": "C#",
    "topics": [
     "git",
@@ -22090,7 +22104,7 @@
   {
    "full_name": "root-project/cling",
    "html_url": "https://github.com/root-project/cling",
-   "stars": 4216,
+   "stars": 4217,
    "language": "C++",
    "topics": [
     "c-plus-plus",
@@ -22130,7 +22144,7 @@
   {
    "full_name": "jobbole/awesome-cpp-cn",
    "html_url": "https://github.com/jobbole/awesome-cpp-cn",
-   "stars": 11230,
+   "stars": 11229,
    "language": null,
    "topics": [
     "cpp"
@@ -22147,7 +22161,7 @@
   {
    "full_name": "facontidavide/CPP_Optimizations_Diary",
    "html_url": "https://github.com/facontidavide/CPP_Optimizations_Diary",
-   "stars": 1429,
+   "stars": 1428,
    "language": "C++",
    "topics": [
     "blog",
@@ -22181,7 +22195,7 @@
   {
    "full_name": "intel/optimization-manual",
    "html_url": "https://github.com/intel/optimization-manual",
-   "stars": 807,
+   "stars": 808,
    "language": "Assembly",
    "topics": [],
    "description": "Contains the source code examples described in the \"Intel® 64 and IA-32 Architectures Optimization Reference Manual\"",
@@ -22230,7 +22244,7 @@
   {
    "full_name": "google/googletest",
    "html_url": "https://github.com/google/googletest",
-   "stars": 39815,
+   "stars": 39816,
    "language": "C++",
    "topics": [],
    "description": "GoogleTest - Google Testing and Mocking Framework",
@@ -22245,7 +22259,7 @@
   {
    "full_name": "valinet/ExplorerPatcher",
    "html_url": "https://github.com/valinet/ExplorerPatcher",
-   "stars": 34475,
+   "stars": 34477,
    "language": "C",
    "topics": [],
    "description": "This project aims to enhance the working environment on Windows",
@@ -22260,7 +22274,7 @@
   {
    "full_name": "LunarVim/LunarVim",
    "html_url": "https://github.com/LunarVim/LunarVim",
-   "stars": 19237,
+   "stars": 19239,
    "language": "Lua",
    "topics": [
     "formatters",
@@ -22292,7 +22306,7 @@
   {
    "full_name": "PowerShell/Win32-OpenSSH",
    "html_url": "https://github.com/PowerShell/Win32-OpenSSH",
-   "stars": 8399,
+   "stars": 8401,
    "language": null,
    "topics": [
     "c",
@@ -22332,7 +22346,7 @@
   {
    "full_name": "Ysurac/openmptcprouter",
    "html_url": "https://github.com/Ysurac/openmptcprouter",
-   "stars": 2572,
+   "stars": 2573,
    "language": "Makefile",
    "topics": [
     "4g",
@@ -22392,7 +22406,7 @@
   {
    "full_name": "marticliment/ElevenClock",
    "html_url": "https://github.com/marticliment/ElevenClock",
-   "stars": 2539,
+   "stars": 2538,
    "language": "Python",
    "topics": [
     "11",
@@ -22500,7 +22514,7 @@
   {
    "full_name": "gibsjose/cpp-cheat-sheet",
    "html_url": "https://github.com/gibsjose/cpp-cheat-sheet",
-   "stars": 5307,
+   "stars": 5305,
    "language": "C++",
    "topics": [],
    "description": "C++ Syntax, Data Structures, and Algorithms Cheat Sheet",
@@ -22515,7 +22529,7 @@
   {
    "full_name": "taskflow/taskflow",
    "html_url": "https://github.com/taskflow/taskflow",
-   "stars": 12261,
+   "stars": 12262,
    "language": "C++",
    "topics": [
     "concurrent-programming",
@@ -22546,7 +22560,7 @@
   {
    "full_name": "fmtlib/fmt",
    "html_url": "https://github.com/fmtlib/fmt",
-   "stars": 26001,
+   "stars": 26019,
    "language": "C++",
    "topics": [
     "c-plus-plus",
@@ -22609,7 +22623,7 @@
   {
    "full_name": "AnthonyCalandra/modern-cpp-features",
    "html_url": "https://github.com/AnthonyCalandra/modern-cpp-features",
-   "stars": 21973,
+   "stars": 21976,
    "language": null,
    "topics": [
     "cpp",
@@ -22631,7 +22645,7 @@
   {
    "full_name": "drogonframework/drogon",
    "html_url": "https://github.com/drogonframework/drogon",
-   "stars": 14464,
+   "stars": 14466,
    "language": "C++",
    "topics": [
     "asynchronous-programming",
@@ -22654,7 +22668,7 @@
   {
    "full_name": "gabime/spdlog",
    "html_url": "https://github.com/gabime/spdlog",
-   "stars": 29870,
+   "stars": 29891,
    "language": "C++",
    "topics": [
     "cpp",
@@ -22707,7 +22721,7 @@
   {
    "full_name": "aristocratos/btop",
    "html_url": "https://github.com/aristocratos/btop",
-   "stars": 35606,
+   "stars": 35613,
    "language": "C++",
    "topics": [],
    "description": "A monitor of resources",
@@ -22722,7 +22736,7 @@
   {
    "full_name": "rohit-px2/nvui",
    "html_url": "https://github.com/rohit-px2/nvui",
-   "stars": 1739,
+   "stars": 1738,
    "language": "C++",
    "topics": [],
    "description": "A modern frontend for Neovim.",
@@ -22737,7 +22751,7 @@
   {
    "full_name": "bpftrace/bpftrace",
    "html_url": "https://github.com/bpftrace/bpftrace",
-   "stars": 10449,
+   "stars": 10452,
    "language": "C++",
    "topics": [
     "bcc",
@@ -22791,7 +22805,7 @@
   {
    "full_name": "brendangregg/FlameGraph",
    "html_url": "https://github.com/brendangregg/FlameGraph",
-   "stars": 19860,
+   "stars": 19863,
    "language": "Perl",
    "topics": [],
    "description": "Stack trace visualizer",
@@ -22826,7 +22840,7 @@
   {
    "full_name": "ttroy50/cmake-examples",
    "html_url": "https://github.com/ttroy50/cmake-examples",
-   "stars": 13075,
+   "stars": 13071,
    "language": "CMake",
    "topics": [
     "boost",
@@ -22880,7 +22894,7 @@
   {
    "full_name": "liuchengxu/space-vim",
    "html_url": "https://github.com/liuchengxu/space-vim",
-   "stars": 2849,
+   "stars": 2850,
    "language": "Vim Script",
    "topics": [
     "neovim",
@@ -22920,7 +22934,7 @@
   {
    "full_name": "iggredible/Learn-Vim",
    "html_url": "https://github.com/iggredible/Learn-Vim",
-   "stars": 15373,
+   "stars": 15375,
    "language": "Dockerfile",
    "topics": [
     "advanced",
@@ -23018,7 +23032,7 @@
   {
    "full_name": "chriskempson/tomorrow-theme",
    "html_url": "https://github.com/chriskempson/tomorrow-theme",
-   "stars": 13976,
+   "stars": 13975,
    "language": "CSS",
    "topics": [
     "color-scheme",
@@ -23058,7 +23072,7 @@
   {
    "full_name": "tablacus/TablacusExplorer",
    "html_url": "https://github.com/tablacus/TablacusExplorer",
-   "stars": 1287,
+   "stars": 1288,
    "language": "C++",
    "topics": [],
    "description": "A tabbed file manager with Add-on support",
@@ -23073,7 +23087,7 @@
   {
    "full_name": "casdoor/casdoor",
    "html_url": "https://github.com/casdoor/casdoor",
-   "stars": 15004,
+   "stars": 15013,
    "language": "Go",
    "topics": [
     "agent",
@@ -23109,7 +23123,7 @@
   {
    "full_name": "mqyqingfeng/Blog",
    "html_url": "https://github.com/mqyqingfeng/Blog",
-   "stars": 31039,
+   "stars": 31038,
    "language": null,
    "topics": [
     "advanced",
@@ -23193,7 +23207,7 @@
   {
    "full_name": "liyupi/mianshiya",
    "html_url": "https://github.com/liyupi/mianshiya",
-   "stars": 6096,
+   "stars": 6099,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -23264,7 +23278,7 @@
   {
    "full_name": "Advanced-Frontend/Daily-Interview-Question",
    "html_url": "https://github.com/Advanced-Frontend/Daily-Interview-Question",
-   "stars": 27311,
+   "stars": 27310,
    "language": "JavaScript",
    "topics": [
     "css",
@@ -23304,7 +23318,7 @@
   {
    "full_name": "geekan/HowToLiveLonger",
    "html_url": "https://github.com/geekan/HowToLiveLonger",
-   "stars": 36352,
+   "stars": 36353,
    "language": "HTML",
    "topics": [
     "github-pages",
@@ -23380,7 +23394,7 @@
   {
    "full_name": "lifei6671/interview-go",
    "html_url": "https://github.com/lifei6671/interview-go",
-   "stars": 5575,
+   "stars": 5574,
    "language": "Go",
    "topics": [
     "golang"
@@ -23397,7 +23411,7 @@
   {
    "full_name": "ChenYilong/iOSInterviewQuestions",
    "html_url": "https://github.com/ChenYilong/iOSInterviewQuestions",
-   "stars": 9552,
+   "stars": 9554,
    "language": "Swift",
    "topics": [],
    "description": "iOS interview questions;iOS面试题集锦（附答案） ",
@@ -23427,7 +23441,7 @@
   {
    "full_name": "donnemartin/system-design-primer",
    "html_url": "https://github.com/donnemartin/system-design-primer",
-   "stars": 379982,
+   "stars": 380129,
    "language": "Python",
    "topics": [
     "design",
@@ -23456,7 +23470,7 @@
   {
    "full_name": "julienschmidt/httprouter",
    "html_url": "https://github.com/julienschmidt/httprouter",
-   "stars": 17144,
+   "stars": 17143,
    "language": "Go",
    "topics": [
     "go",
@@ -23508,7 +23522,7 @@
   {
    "full_name": "forthespada/CS-Books",
    "html_url": "https://github.com/forthespada/CS-Books",
-   "stars": 28159,
+   "stars": 28169,
    "language": null,
    "topics": [
     "algorithms",
@@ -23538,7 +23552,7 @@
   {
    "full_name": "dracula/notepad-plus-plus",
    "html_url": "https://github.com/dracula/notepad-plus-plus",
-   "stars": 368,
+   "stars": 369,
    "language": "TypeScript",
    "topics": [
     "dark-theme",
@@ -23560,7 +23574,7 @@
   {
    "full_name": "lxgw/LxgwWenKai-Screen",
    "html_url": "https://github.com/lxgw/LxgwWenKai-Screen",
-   "stars": 2273,
+   "stars": 2275,
    "language": null,
    "topics": [],
    "description": "LXGW WenKai for Screen Reading.",
@@ -23575,7 +23589,7 @@
   {
    "full_name": "lxgw/LxgwWenKai",
    "html_url": "https://github.com/lxgw/LxgwWenKai",
-   "stars": 27314,
+   "stars": 27336,
    "language": "Python",
    "topics": [
     "cjk",
@@ -23594,7 +23608,7 @@
   {
    "full_name": "izackwu/TeachYourselfCS-CN",
    "html_url": "https://github.com/izackwu/TeachYourselfCS-CN",
-   "stars": 22223,
+   "stars": 22224,
    "language": null,
    "topics": [
     "chinese-translation",
@@ -23614,7 +23628,7 @@
   {
    "full_name": "go-kratos/kratos",
    "html_url": "https://github.com/go-kratos/kratos",
-   "stars": 26050,
+   "stars": 26049,
    "language": "Go",
    "topics": [
     "ai",
@@ -23674,7 +23688,7 @@
   {
    "full_name": "bilibili/overlord",
    "html_url": "https://github.com/bilibili/overlord",
-   "stars": 2247,
+   "stars": 2248,
    "language": "Go",
    "topics": [
     "cache",
@@ -23753,7 +23767,7 @@
   {
    "full_name": "pgkt04/defender-control",
    "html_url": "https://github.com/pgkt04/defender-control",
-   "stars": 2175,
+   "stars": 2180,
    "language": "C++",
    "topics": [
     "defender",
@@ -23906,7 +23920,7 @@
   {
    "full_name": "metowolf/vCards",
    "html_url": "https://github.com/metowolf/vCards",
-   "stars": 6551,
+   "stars": 6554,
    "language": "TypeScript",
    "topics": [
     "china",
@@ -23941,7 +23955,7 @@
   {
    "full_name": "lx-s/WinMute",
    "html_url": "https://github.com/lx-s/WinMute",
-   "stars": 246,
+   "stars": 247,
    "language": "C++",
    "topics": [
     "lock",
@@ -23977,7 +23991,7 @@
   {
    "full_name": "zhongyang219/MusicPlayer2",
    "html_url": "https://github.com/zhongyang219/MusicPlayer2",
-   "stars": 6801,
+   "stars": 6804,
    "language": "C++",
    "topics": [],
    "description": "MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BASS和FFMpeg）。播放器支持大部分常见的音频格式。",
@@ -24025,7 +24039,7 @@
   {
    "full_name": "imDazui/Tvlist-awesome-m3u-m3u8",
    "html_url": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
-   "stars": 30525,
+   "stars": 30536,
    "language": null,
    "topics": [
     "awesome",
@@ -24097,7 +24111,7 @@
   {
    "full_name": "royeo/awesome-programming-books",
    "html_url": "https://github.com/royeo/awesome-programming-books",
-   "stars": 4926,
+   "stars": 4928,
    "language": null,
    "topics": [
     "algorithm",
@@ -24183,7 +24197,7 @@
   {
    "full_name": "ruanyf/weekly",
    "html_url": "https://github.com/ruanyf/weekly",
-   "stars": 109099,
+   "stars": 109155,
    "language": null,
    "topics": [],
    "description": "科技爱好者周刊，每周五发布",
@@ -24218,7 +24232,7 @@
   {
    "full_name": "shayne/go-wsl2-host",
    "html_url": "https://github.com/shayne/go-wsl2-host",
-   "stars": 1680,
+   "stars": 1679,
    "language": "Go",
    "topics": [
     "wsl",
@@ -24251,7 +24265,7 @@
   {
    "full_name": "photoprism/photoprism",
    "html_url": "https://github.com/photoprism/photoprism",
-   "stars": 40504,
+   "stars": 40509,
    "language": "Go",
    "topics": [
     "ai",
@@ -24275,7 +24289,7 @@
   {
    "full_name": "EndlessCheng/codeforces-go",
    "html_url": "https://github.com/EndlessCheng/codeforces-go",
-   "stars": 8825,
+   "stars": 8826,
    "language": "Go",
    "topics": [
     "acm-icpc",
@@ -24307,7 +24321,7 @@
   {
    "full_name": "abhisheknaiidu/awesome-github-profile-readme",
    "html_url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme",
-   "stars": 31708,
+   "stars": 31720,
    "language": null,
    "topics": [
     "awesome",
@@ -24371,7 +24385,7 @@
   {
    "full_name": "neovim/neovim",
    "html_url": "https://github.com/neovim/neovim",
-   "stars": 104132,
+   "stars": 104157,
    "language": "Vim Script",
    "topics": [
     "api",
@@ -24394,7 +24408,7 @@
   {
    "full_name": "MysteryVaibhav/leetcode_company_wise_questions",
    "html_url": "https://github.com/MysteryVaibhav/leetcode_company_wise_questions",
-   "stars": 7397,
+   "stars": 7396,
    "language": null,
    "topics": [],
    "description": "This is a repository containing the list of company wise questions available on leetcode premium",
@@ -24409,7 +24423,7 @@
   {
    "full_name": "skygragon/leetcode-cli",
    "html_url": "https://github.com/skygragon/leetcode-cli",
-   "stars": 3872,
+   "stars": 3873,
    "language": "JavaScript",
    "topics": [],
    "description": "A cli tool to enjoy leetcode!",
@@ -24458,7 +24472,7 @@
   {
    "full_name": "fatih/vim-go",
    "html_url": "https://github.com/fatih/vim-go",
-   "stars": 16219,
+   "stars": 16216,
    "language": "Vim Script",
    "topics": [
     "go",
@@ -24483,7 +24497,7 @@
   {
    "full_name": "sharkdp/bat",
    "html_url": "https://github.com/sharkdp/bat",
-   "stars": 61675,
+   "stars": 61707,
    "language": "Rust",
    "topics": [
     "cli",
@@ -24571,7 +24585,7 @@
   {
    "full_name": "apachecn/Interview",
    "html_url": "https://github.com/apachecn/Interview",
-   "stars": 8988,
+   "stars": 8989,
    "language": "Jupyter Notebook",
    "topics": [
     "interview",
@@ -24780,7 +24794,7 @@
   {
    "full_name": "azl397985856/leetcode",
    "html_url": "https://github.com/azl397985856/leetcode",
-   "stars": 55699,
+   "stars": 55700,
    "language": "JavaScript",
    "topics": [
     "algo",
@@ -24810,7 +24824,7 @@
   {
    "full_name": "doocs/leetcode",
    "html_url": "https://github.com/doocs/leetcode",
-   "stars": 36787,
+   "stars": 36790,
    "language": "Java",
    "topics": [
     "algorithms",
@@ -24834,7 +24848,7 @@
   {
    "full_name": "vnotex/vnote",
    "html_url": "https://github.com/vnotex/vnote",
-   "stars": 13073,
+   "stars": 13075,
    "language": "C++",
    "topics": [
     "editor",
@@ -24937,7 +24951,7 @@
   {
    "full_name": "jbaysolutions/vue-grid-layout",
    "html_url": "https://github.com/jbaysolutions/vue-grid-layout",
-   "stars": 7391,
+   "stars": 7390,
    "language": "JavaScript",
    "topics": [
     "drag-and-drop",
@@ -24960,7 +24974,7 @@
   {
    "full_name": "microsoft/vcpkg",
    "html_url": "https://github.com/microsoft/vcpkg",
-   "stars": 27666,
+   "stars": 27667,
    "language": "CMake",
    "topics": [
     "c",
@@ -24986,7 +25000,7 @@
   {
    "full_name": "jerry-git/learn-python3",
    "html_url": "https://github.com/jerry-git/learn-python3",
-   "stars": 6879,
+   "stars": 6878,
    "language": "HTML",
    "topics": [
     "jupyter-notebook",
@@ -25007,7 +25021,7 @@
   {
    "full_name": "trekhleb/learn-python",
    "html_url": "https://github.com/trekhleb/learn-python",
-   "stars": 18635,
+   "stars": 18644,
    "language": "Python",
    "topics": [
     "learning",
@@ -25029,7 +25043,7 @@
   {
    "full_name": "zhiwehu/Python-programming-exercises",
    "html_url": "https://github.com/zhiwehu/Python-programming-exercises",
-   "stars": 29965,
+   "stars": 29973,
    "language": null,
    "topics": [],
    "description": "100+ Python challenging programming exercises",
@@ -25044,7 +25058,7 @@
   {
    "full_name": "practical-tutorials/project-based-learning",
    "html_url": "https://github.com/practical-tutorials/project-based-learning",
-   "stars": 290833,
+   "stars": 290907,
    "language": "Python",
    "topics": [
     "beginner-project",
@@ -25088,7 +25102,7 @@
   {
    "full_name": "vinta/awesome-python",
    "html_url": "https://github.com/vinta/awesome-python",
-   "stars": 338441,
+   "stars": 338645,
    "language": "Python",
    "topics": [
     "awesome",
@@ -25110,7 +25124,7 @@
   {
    "full_name": "TheAlgorithms/Python",
    "html_url": "https://github.com/TheAlgorithms/Python",
-   "stars": 226596,
+   "stars": 226614,
    "language": "Python",
    "topics": [
     "algorithm",
@@ -25140,7 +25154,7 @@
   {
    "full_name": "liyupi/free-programming-resources",
    "html_url": "https://github.com/liyupi/free-programming-resources",
-   "stars": 3828,
+   "stars": 3829,
    "language": "HTML",
    "topics": [
     "agents",
@@ -25172,7 +25186,7 @@
   {
    "full_name": "liyupi/code-nav",
    "html_url": "https://github.com/liyupi/code-nav",
-   "stars": 2731,
+   "stars": 2733,
    "language": "JavaScript",
    "topics": [
     "ai",
@@ -25229,7 +25243,7 @@
   {
    "full_name": "microsoft/winget-cli",
    "html_url": "https://github.com/microsoft/winget-cli",
-   "stars": 26670,
+   "stars": 26671,
    "language": "C++",
    "topics": [
     "command-line",
@@ -25249,7 +25263,7 @@
   {
    "full_name": "vuejs/vue",
    "html_url": "https://github.com/vuejs/vue",
-   "stars": 212558,
+   "stars": 212197,
    "language": "TypeScript",
    "topics": [
     "framework",
@@ -25269,7 +25283,7 @@
   {
    "full_name": "react/react",
    "html_url": "https://github.com/react/react",
-   "stars": 253024,
+   "stars": 252689,
    "language": "JavaScript",
    "topics": [
     "declarative",
@@ -25291,7 +25305,7 @@
   {
    "full_name": "Richasy/Bili.Uwp",
    "html_url": "https://github.com/Richasy/Bili.Uwp",
-   "stars": 8048,
+   "stars": 8045,
    "language": "C#",
    "topics": [
     "bilibili",
@@ -25309,7 +25323,7 @@
   {
    "full_name": "violet7pan/XYplorer_Help",
    "html_url": "https://github.com/violet7pan/XYplorer_Help",
-   "stars": 749,
+   "stars": 748,
    "language": null,
    "topics": [],
    "description": "XYplorer使用教程-原创",
@@ -25324,7 +25338,7 @@
   {
    "full_name": "elunez/eladmin",
    "html_url": "https://github.com/elunez/eladmin",
-   "stars": 21889,
+   "stars": 21888,
    "language": "Java",
    "topics": [
     "admin",
@@ -25350,7 +25364,7 @@
   {
    "full_name": "PanJiaChen/vue-admin-template",
    "html_url": "https://github.com/PanJiaChen/vue-admin-template",
-   "stars": 20336,
+   "stars": 20337,
    "language": "JavaScript",
    "topics": [
     "axios",
@@ -25374,7 +25388,7 @@
   {
    "full_name": "lin-xin/vue-manage-system",
    "html_url": "https://github.com/lin-xin/vue-manage-system",
-   "stars": 19569,
+   "stars": 19571,
    "language": "Vue",
    "topics": [
     "element-plus",
@@ -25417,7 +25431,7 @@
   {
    "full_name": "inancgumus/learngo",
    "html_url": "https://github.com/inancgumus/learngo",
-   "stars": 20198,
+   "stars": 20201,
    "language": "Go",
    "topics": [
     "best-practices",
@@ -25453,7 +25467,7 @@
   {
    "full_name": "FrontEndGitHub/FrontEndGitHub",
    "html_url": "https://github.com/FrontEndGitHub/FrontEndGitHub",
-   "stars": 6592,
+   "stars": 6591,
    "language": null,
    "topics": [
     "frontend",
@@ -25496,7 +25510,7 @@
   {
    "full_name": "macrozheng/mall",
    "html_url": "https://github.com/macrozheng/mall",
-   "stars": 85091,
+   "stars": 85093,
    "language": "Java",
    "topics": [
     "docker",
@@ -25547,7 +25561,7 @@
   {
    "full_name": "vuejs/awesome-vue",
    "html_url": "https://github.com/vuejs/awesome-vue",
-   "stars": 73449,
+   "stars": 73446,
    "language": null,
    "topics": [],
    "description": "🎉 A curated list of awesome things related to Vue.js",
@@ -25562,7 +25576,7 @@
   {
    "full_name": "0voice/Introduction-to-Golang",
    "html_url": "https://github.com/0voice/Introduction-to-Golang",
-   "stars": 8145,
+   "stars": 8143,
    "language": "Go",
    "topics": [
     "golang"
@@ -25579,7 +25593,7 @@
   {
    "full_name": "doocs/source-code-hunter",
    "html_url": "https://github.com/doocs/source-code-hunter",
-   "stars": 23124,
+   "stars": 23123,
    "language": "Java",
    "topics": [
     "dubbo",
@@ -25622,7 +25636,7 @@
   {
    "full_name": "apache/echarts",
    "html_url": "https://github.com/apache/echarts",
-   "stars": 67852,
+   "stars": 67859,
    "language": "TypeScript",
    "topics": [
     "apache",
@@ -25668,7 +25682,7 @@
   {
    "full_name": "nginx/nginx",
    "html_url": "https://github.com/nginx/nginx",
-   "stars": 34165,
+   "stars": 34264,
    "language": "C",
    "topics": [
     "content-cache",
@@ -25699,7 +25713,7 @@
   {
    "full_name": "redis/redis",
    "html_url": "https://github.com/redis/redis",
-   "stars": 77892,
+   "stars": 77929,
    "language": "C",
    "topics": [
     "cache",
@@ -25735,7 +25749,7 @@
   {
    "full_name": "gogf/gf",
    "html_url": "https://github.com/gogf/gf",
-   "stars": 13319,
+   "stars": 13322,
    "language": "Go",
    "topics": [
     "framework",
@@ -25808,7 +25822,7 @@
   {
    "full_name": "chefyuan/algorithm-base",
    "html_url": "https://github.com/chefyuan/algorithm-base",
-   "stars": 10760,
+   "stars": 10762,
    "language": null,
    "topics": [
     "algorithms",
@@ -25832,7 +25846,7 @@
   {
    "full_name": "dairongpeng/algorithm-note",
    "html_url": "https://github.com/dairongpeng/algorithm-note",
-   "stars": 2035,
+   "stars": 2034,
    "language": "Go",
    "topics": [
     "alogrithms"
@@ -25879,7 +25893,7 @@
   {
    "full_name": "DopplerHQ/awesome-interview-questions",
    "html_url": "https://github.com/DopplerHQ/awesome-interview-questions",
-   "stars": 85851,
+   "stars": 85869,
    "language": null,
    "topics": [
     "android-interview-questions",
@@ -25909,7 +25923,7 @@
   {
    "full_name": "tiger1103/gfast",
    "html_url": "https://github.com/tiger1103/gfast",
-   "stars": 1969,
+   "stars": 1968,
    "language": "Go",
    "topics": [
     "go",
@@ -25994,7 +26008,7 @@
   {
    "full_name": "tuteng/Best-websites-a-programmer-should-visit-zh",
    "html_url": "https://github.com/tuteng/Best-websites-a-programmer-should-visit-zh",
-   "stars": 13751,
+   "stars": 13749,
    "language": null,
    "topics": [],
    "description": "程序员应该访问的最佳网站中文版",
@@ -26072,7 +26086,7 @@
   {
    "full_name": "koderover/zadig",
    "html_url": "https://github.com/koderover/zadig",
-   "stars": 3287,
+   "stars": 3290,
    "language": "Go",
    "topics": [
     "cicd",
@@ -26118,7 +26132,7 @@
   {
    "full_name": "Tencent/secguide",
    "html_url": "https://github.com/Tencent/secguide",
-   "stars": 13437,
+   "stars": 13436,
    "language": null,
    "topics": [
     "guide",
@@ -26204,7 +26218,7 @@
   {
    "full_name": "coder/code-server",
    "html_url": "https://github.com/coder/code-server",
-   "stars": 79999,
+   "stars": 80020,
    "language": "TypeScript",
    "topics": [
     "browser-ide",
@@ -26227,7 +26241,7 @@
   {
    "full_name": "devtron-labs/devtron",
    "html_url": "https://github.com/devtron-labs/devtron",
-   "stars": 5647,
+   "stars": 5648,
    "language": "Go",
    "topics": [
     "aks",
@@ -26263,7 +26277,7 @@
   {
    "full_name": "AllThingsSmitty/css-protips",
    "html_url": "https://github.com/AllThingsSmitty/css-protips",
-   "stars": 30309,
+   "stars": 30310,
    "language": null,
    "topics": [
     "accessibility",
@@ -26311,7 +26325,7 @@
   {
    "full_name": "rachitiitr/modern-cpp-tricks",
    "html_url": "https://github.com/rachitiitr/modern-cpp-tricks",
-   "stars": 719,
+   "stars": 718,
    "language": null,
    "topics": [
     "coding-interviews",
@@ -26331,7 +26345,7 @@
   {
    "full_name": "SigNoz/signoz",
    "html_url": "https://github.com/SigNoz/signoz",
-   "stars": 32775,
+   "stars": 32778,
    "language": "TypeScript",
    "topics": [
     "apm",
@@ -26395,7 +26409,7 @@
   {
    "full_name": "SKeyerror/Psyduck",
    "html_url": "https://github.com/SKeyerror/Psyduck",
-   "stars": 4396,
+   "stars": 4395,
    "language": "Go",
    "topics": [
     "database",
@@ -26417,7 +26431,7 @@
   {
    "full_name": "bradtraversy/50projects50days",
    "html_url": "https://github.com/bradtraversy/50projects50days",
-   "stars": 40630,
+   "stars": 40633,
    "language": "CSS",
    "topics": [],
    "description": "50+ mini web projects using HTML, CSS & JS",
@@ -26432,7 +26446,7 @@
   {
    "full_name": "Keldos-Li/typora-latex-theme",
    "html_url": "https://github.com/Keldos-Li/typora-latex-theme",
-   "stars": 6010,
+   "stars": 6008,
    "language": "SCSS",
    "topics": [
     "latex",
@@ -26475,7 +26489,7 @@
   {
    "full_name": "0voice/campus_recruitmen_questions",
    "html_url": "https://github.com/0voice/campus_recruitmen_questions",
-   "stars": 2671,
+   "stars": 2669,
    "language": null,
    "topics": [
     "acm",
@@ -26534,7 +26548,7 @@
   {
    "full_name": "xxjwxc/uber_go_guide_cn",
    "html_url": "https://github.com/xxjwxc/uber_go_guide_cn",
-   "stars": 8179,
+   "stars": 8178,
    "language": null,
    "topics": [
     "chinese",
@@ -26586,7 +26600,7 @@
   {
    "full_name": "meta/folly",
    "html_url": "https://github.com/meta/folly",
-   "stars": 30577,
+   "stars": 30578,
    "language": "C++",
    "topics": [],
    "description": "An open-source C++ library developed and used at Facebook.",
@@ -26601,7 +26615,7 @@
   {
    "full_name": "cmderdev/cmder",
    "html_url": "https://github.com/cmderdev/cmder",
-   "stars": 27016,
+   "stars": 27017,
    "language": "PowerShell",
    "topics": [
     "c-plus-plus",
@@ -26628,7 +26642,7 @@
   {
    "full_name": "mypaint/mypaint",
    "html_url": "https://github.com/mypaint/mypaint",
-   "stars": 3008,
+   "stars": 3009,
    "language": "Python",
    "topics": [
     "art",
@@ -26720,7 +26734,7 @@
   {
    "full_name": "scutan90/DeepLearning-500-questions",
    "html_url": "https://github.com/scutan90/DeepLearning-500-questions",
-   "stars": 57738,
+   "stars": 57741,
    "language": "JavaScript",
    "topics": [],
    "description": "深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。   未完待续............ 如有意合作，联系scutjy2015@163.com                     版权所有，违权必究       Tan 2018.06",
@@ -26769,7 +26783,7 @@
   {
    "full_name": "unknwon/go-study-index",
    "html_url": "https://github.com/unknwon/go-study-index",
-   "stars": 6630,
+   "stars": 6629,
    "language": null,
    "topics": [
     "go"
@@ -26882,7 +26896,7 @@
   {
    "full_name": "mmcgrana/gobyexample",
    "html_url": "https://github.com/mmcgrana/gobyexample",
-   "stars": 8242,
+   "stars": 8243,
    "language": "Go",
    "topics": [],
    "description": "Go by Example",
@@ -26932,7 +26946,7 @@
   {
    "full_name": "gfwlist/gfwlist",
    "html_url": "https://github.com/gfwlist/gfwlist",
-   "stars": 25763,
+   "stars": 25764,
    "language": null,
    "topics": [
     "anticensorship",
@@ -26953,7 +26967,7 @@
   {
    "full_name": "FelisCatus/SwitchyOmega",
    "html_url": "https://github.com/FelisCatus/SwitchyOmega",
-   "stars": 22602,
+   "stars": 22603,
    "language": "CoffeeScript",
    "topics": [],
    "description": "No longer maintained, see pinned issues",
@@ -26983,7 +26997,7 @@
   {
    "full_name": "AdguardTeam/AdguardBrowserExtension",
    "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension",
-   "stars": 4596,
+   "stars": 4598,
    "language": "TypeScript",
    "topics": [
     "adblock",
@@ -27021,7 +27035,7 @@
   {
    "full_name": "halfrost/LeetCode-Go",
    "html_url": "https://github.com/halfrost/LeetCode-Go",
-   "stars": 33799,
+   "stars": 33800,
    "language": "Go",
    "topics": [
     "acm-icpc",
@@ -27109,7 +27123,7 @@
   {
    "full_name": "astaxie/build-web-application-with-golang",
    "html_url": "https://github.com/astaxie/build-web-application-with-golang",
-   "stars": 43838,
+   "stars": 43839,
    "language": "Go",
    "topics": [],
    "description": "A golang ebook intro how to build a web with golang",
@@ -27124,7 +27138,7 @@
   {
    "full_name": "goplus/xgo",
    "html_url": "https://github.com/goplus/xgo",
-   "stars": 9494,
+   "stars": 9498,
    "language": "Go",
    "topics": [
     "ai-native",
@@ -27189,7 +27203,7 @@
   {
    "full_name": "iina/iina",
    "html_url": "https://github.com/iina/iina",
-   "stars": 47399,
+   "stars": 47412,
    "language": "Swift",
    "topics": [
     "hacktoberfest",
@@ -27250,7 +27264,7 @@
   {
    "full_name": "sirupsen/logrus",
    "html_url": "https://github.com/sirupsen/logrus",
-   "stars": 25782,
+   "stars": 25783,
    "language": "Go",
    "topics": [
     "go",
@@ -27269,7 +27283,7 @@
   {
    "full_name": "zxwk1998/vue-admin-better",
    "html_url": "https://github.com/zxwk1998/vue-admin-better",
-   "stars": 18939,
+   "stars": 18940,
    "language": "Vue",
    "topics": [
     "admin-dashboard",
@@ -27305,7 +27319,7 @@
   {
    "full_name": "yarnpkg/yarn",
    "html_url": "https://github.com/yarnpkg/yarn",
-   "stars": 41460,
+   "stars": 41459,
    "language": "JavaScript",
    "topics": [
     "javascript",
@@ -27325,7 +27339,7 @@
   {
    "full_name": "lanyulei/ferry",
    "html_url": "https://github.com/lanyulei/ferry",
-   "stars": 6618,
+   "stars": 6617,
    "language": "JavaScript",
    "topics": [],
    "description": "本系统是集工单统计、任务钩子、权限管理、灵活配置流程与模版等等于一身的开源工单系统，当然也可以称之为工作流引擎。 致力于减少跨部门之间的沟通，自动任务的执行，提升工作效率与工作质量，减少不必要的工作量与人为出错率。",
@@ -27381,7 +27395,7 @@
   {
    "full_name": "jobbole/awesome-go-cn",
    "html_url": "https://github.com/jobbole/awesome-go-cn",
-   "stars": 7379,
+   "stars": 7380,
    "language": null,
    "topics": [
     "go",
@@ -27399,7 +27413,7 @@
   {
    "full_name": "golang/go",
    "html_url": "https://github.com/golang/go",
-   "stars": 140051,
+   "stars": 139723,
    "language": "Go",
    "topics": [
     "go",
@@ -27617,7 +27631,7 @@
   {
    "full_name": "stevenjoezhang/live2d-widget",
    "html_url": "https://github.com/stevenjoezhang/live2d-widget",
-   "stars": 11048,
+   "stars": 11047,
    "language": "TypeScript",
    "topics": [
     "javascript-plugin",
@@ -27635,7 +27649,7 @@
   {
    "full_name": "geekcompany/ResumeSample",
    "html_url": "https://github.com/geekcompany/ResumeSample",
-   "stars": 28382,
+   "stars": 28381,
    "language": null,
    "topics": [],
    "description": "Resume template for Chinese programmers . 程序员简历模板系列。包括PHP程序员简历模板、iOS程序员简历模板、Android程序员简历模板、Web前端程序员简历模板、Java程序员简历模板、C/C++程序员简历模板、NodeJS程序员简历模板、架构师简历模板以及通用程序员简历模板",
@@ -27754,7 +27768,7 @@
   {
    "full_name": "lydrainbowcat/tedukuri",
    "html_url": "https://github.com/lydrainbowcat/tedukuri",
-   "stars": 2640,
+   "stars": 2639,
    "language": "Roff",
    "topics": [],
    "description": "《算法竞赛进阶指南》资源社区",
@@ -27784,7 +27798,7 @@
   {
    "full_name": "youngyangyang04/leetcode-master",
    "html_url": "https://github.com/youngyangyang04/leetcode-master",
-   "stars": 62856,
+   "stars": 62861,
    "language": "Shell",
    "topics": [
     "algorithm",
@@ -27870,7 +27884,7 @@
   {
    "full_name": "Wei-Xia/most-frequent-technology-english-words",
    "html_url": "https://github.com/Wei-Xia/most-frequent-technology-english-words",
-   "stars": 6127,
+   "stars": 6126,
    "language": "CSS",
    "topics": [
     "chinese",
@@ -27890,7 +27904,7 @@
   {
    "full_name": "TeamStuQ/skill-map",
    "html_url": "https://github.com/TeamStuQ/skill-map",
-   "stars": 22079,
+   "stars": 22080,
    "language": "HTML",
    "topics": [
     "programmer",
@@ -27956,7 +27970,7 @@
   {
    "full_name": "nusr/hacker-laws-zh",
    "html_url": "https://github.com/nusr/hacker-laws-zh",
-   "stars": 12499,
+   "stars": 12500,
    "language": null,
    "topics": [
     "chinese",
@@ -27977,7 +27991,7 @@
   {
    "full_name": "ShameCom/ShameCom",
    "html_url": "https://github.com/ShameCom/ShameCom",
-   "stars": 5593,
+   "stars": 5592,
    "language": null,
    "topics": [],
    "description": "收集校招污点公司或组织，帮助学弟学妹避雷。互联网不曾遗忘！",
@@ -27992,7 +28006,7 @@
   {
    "full_name": "ssbc/patchwork",
    "html_url": "https://github.com/ssbc/patchwork",
-   "stars": 3566,
+   "stars": 3565,
    "language": "JavaScript",
    "topics": [
     "decentralized",
@@ -28024,7 +28038,7 @@
   {
    "full_name": "ssbc/ssb-server",
    "html_url": "https://github.com/ssbc/ssb-server",
-   "stars": 1704,
+   "stars": 1705,
    "language": "JavaScript",
    "topics": [
     "gossip",
@@ -28044,7 +28058,7 @@
   {
    "full_name": "justjavac/free-programming-books-zh_CN",
    "html_url": "https://github.com/justjavac/free-programming-books-zh_CN",
-   "stars": 119745,
+   "stars": 119749,
    "language": null,
    "topics": [
     "android",
@@ -28074,7 +28088,7 @@
   {
    "full_name": "1c7/Crash-Course-Computer-Science-Chinese",
    "html_url": "https://github.com/1c7/Crash-Course-Computer-Science-Chinese",
-   "stars": 10953,
+   "stars": 10952,
    "language": "JavaScript",
    "topics": [
     "computer-science",
@@ -28171,7 +28185,7 @@
   {
    "full_name": "xitu/gold-miner",
    "html_url": "https://github.com/xitu/gold-miner",
-   "stars": 34379,
+   "stars": 34383,
    "language": null,
    "topics": [
     "ai",
@@ -28260,7 +28274,7 @@
   {
    "full_name": "kamyu104/LeetCode-Solutions",
    "html_url": "https://github.com/kamyu104/LeetCode-Solutions",
-   "stars": 6090,
+   "stars": 6093,
    "language": "C++",
    "topics": [
     "algorithm",
@@ -28278,7 +28292,7 @@
     "modern-cpp",
     "python"
    ],
-   "description": "🏋️ Python / Modern C++ Solutions of All 4115 LeetCode Problems (Weekly Update)",
+   "description": "🏋️ Python / Modern C++ Solutions of All 4129 LeetCode Problems (Weekly Update)",
    "description_zh": "🏋️ 全部4033道LeetCode题的Python / 现代C++题解（每周更新）",
    "archived": false,
    "fork": false,
@@ -28312,7 +28326,7 @@
   {
    "full_name": "MisterBooo/LeetCodeAnimation",
    "html_url": "https://github.com/MisterBooo/LeetCodeAnimation",
-   "stars": 76711,
+   "stars": 76706,
    "language": "Java",
    "topics": [
     "animation",
@@ -28348,7 +28362,7 @@
   {
    "full_name": "apachecn/awesome-cs-courses-zh",
    "html_url": "https://github.com/apachecn/awesome-cs-courses-zh",
-   "stars": 871,
+   "stars": 870,
    "language": "Shell",
    "topics": [],
    "description": "计算机公开课推荐",
@@ -28399,7 +28413,7 @@
   {
    "full_name": "xiaoweiChen/CPP-Concurrency-In-Action-2ed-2019",
    "html_url": "https://github.com/xiaoweiChen/CPP-Concurrency-In-Action-2ed-2019",
-   "stars": 2338,
+   "stars": 2337,
    "language": null,
    "topics": [],
    "description": ":book: 作为对《C++ Concurrency in Action - SECOND EDITION》的中文翻译。",
@@ -28414,7 +28428,7 @@
   {
    "full_name": "xiaoweiChen/CMake-Cookbook",
    "html_url": "https://github.com/xiaoweiChen/CMake-Cookbook",
-   "stars": 1475,
+   "stars": 1474,
    "language": null,
    "topics": [],
    "description": ":book: 作为对《CMake Cookbook》的中文翻译。",
@@ -28466,7 +28480,7 @@
   {
    "full_name": "jackfrued/Python-100-Days",
    "html_url": "https://github.com/jackfrued/Python-100-Days",
-   "stars": 188097,
+   "stars": 188104,
    "language": "Jupyter Notebook",
    "topics": [],
    "description": "Python - 100天从新手到大师",
@@ -28481,7 +28495,7 @@
   {
    "full_name": "labuladong/fucking-algorithm",
    "html_url": "https://github.com/labuladong/fucking-algorithm",
-   "stars": 136115,
+   "stars": 136120,
    "language": "Markdown",
    "topics": [
     "algorithms",
@@ -28505,7 +28519,7 @@
   {
    "full_name": "jwasham/coding-interview-university",
    "html_url": "https://github.com/jwasham/coding-interview-university",
-   "stars": 365295,
+   "stars": 365337,
    "language": null,
    "topics": [
     "algorithm",
@@ -28533,7 +28547,7 @@
   {
    "full_name": "taowen/awesome-lowcode",
    "html_url": "https://github.com/taowen/awesome-lowcode",
-   "stars": 14747,
+   "stars": 14746,
    "language": null,
    "topics": [
     "awesome",
@@ -28554,7 +28568,7 @@
   {
    "full_name": "ScoopInstaller/Scoop",
    "html_url": "https://github.com/ScoopInstaller/Scoop",
-   "stars": 24851,
+   "stars": 24853,
    "language": "PowerShell",
    "topics": [
     "installer",
@@ -28574,7 +28588,7 @@
   {
    "full_name": "conan-io/conan",
    "html_url": "https://github.com/conan-io/conan",
-   "stars": 9565,
+   "stars": 9566,
    "language": "Python",
    "topics": [
     "c",
@@ -28597,7 +28611,7 @@
   {
    "full_name": "Vonng/ddia",
    "html_url": "https://github.com/Vonng/ddia",
-   "stars": 24012,
+   "stars": 24019,
    "language": "Python",
    "topics": [
     "book",
@@ -28617,7 +28631,7 @@
   {
    "full_name": "wuye9036/CppTemplateTutorial",
    "html_url": "https://github.com/wuye9036/CppTemplateTutorial",
-   "stars": 10593,
+   "stars": 10596,
    "language": "C++",
    "topics": [],
    "description": "中文的C++ Template的教学指南。与知名书籍C++ Templates不同，该系列教程将C++ Templates作为一门图灵完备的语言来讲授，以求帮助读者对Meta-Programming融会贯通。(正在施工中)",
@@ -28632,7 +28646,7 @@
   {
    "full_name": "yedf2/handy",
    "html_url": "https://github.com/yedf2/handy",
-   "stars": 4636,
+   "stars": 4634,
    "language": "C++",
    "topics": [
     "c",
@@ -28675,7 +28689,7 @@
   {
    "full_name": "be5invis/Sarasa-Gothic",
    "html_url": "https://github.com/be5invis/Sarasa-Gothic",
-   "stars": 13095,
+   "stars": 13097,
    "language": "JavaScript",
    "topics": [
     "font",
@@ -28693,7 +28707,7 @@
   {
    "full_name": "CyC2018/CS-Notes",
    "html_url": "https://github.com/CyC2018/CS-Notes",
-   "stars": 186632,
+   "stars": 186638,
    "language": "JavaScript",
    "topics": [
     "algorithm",
@@ -28774,7 +28788,7 @@
   {
    "full_name": "talkgo/read",
    "html_url": "https://github.com/talkgo/read",
-   "stars": 6171,
+   "stars": 6170,
    "language": "Go",
    "topics": [
     "article",
@@ -28801,7 +28815,7 @@
   {
    "full_name": "linyacool/WebServer",
    "html_url": "https://github.com/linyacool/WebServer",
-   "stars": 8214,
+   "stars": 8216,
    "language": "C++",
    "topics": [
     "cpp11",
@@ -28825,7 +28839,7 @@
   {
    "full_name": "huihut/interview",
    "html_url": "https://github.com/huihut/interview",
-   "stars": 38342,
+   "stars": 38347,
    "language": "C++",
    "topics": [
     "algorithm",
@@ -28855,7 +28869,7 @@
   {
    "full_name": "Light-City/CPlusPlusThings",
    "html_url": "https://github.com/Light-City/CPlusPlusThings",
-   "stars": 43642,
+   "stars": 43647,
    "language": "C++",
    "topics": [
     "cplusplus",
@@ -28875,7 +28889,7 @@
   {
    "full_name": "qinguoyi/TinyWebServer",
    "html_url": "https://github.com/qinguoyi/TinyWebServer",
-   "stars": 19772,
+   "stars": 19774,
    "language": "C++",
    "topics": [
     "cpp",
@@ -28911,7 +28925,7 @@
   {
    "full_name": "huaxz1986/cplusplus-_Implementation_Of_Introduction_to_Algorithms",
    "html_url": "https://github.com/huaxz1986/cplusplus-_Implementation_Of_Introduction_to_Algorithms",
-   "stars": 4058,
+   "stars": 4056,
    "language": "C++",
    "topics": [],
    "description": "《算法导论》第三版中算法的C++实现",
@@ -28926,7 +28940,7 @@
   {
    "full_name": "jackzhenguo/python-small-examples",
    "html_url": "https://github.com/jackzhenguo/python-small-examples",
-   "stars": 8118,
+   "stars": 8120,
    "language": "Python",
    "topics": [
     "data-science",
@@ -28990,7 +29004,7 @@
   {
    "full_name": "Yixiaohan/show-me-the-code",
    "html_url": "https://github.com/Yixiaohan/show-me-the-code",
-   "stars": 13725,
+   "stars": 13726,
    "language": null,
    "topics": [
     "python",
@@ -29074,7 +29088,7 @@
   {
    "full_name": "changkun/modern-cpp-tutorial",
    "html_url": "https://github.com/changkun/modern-cpp-tutorial",
-   "stars": 25983,
+   "stars": 25985,
    "language": "C++",
    "topics": [
     "cpp",
@@ -29112,7 +29126,7 @@
   {
    "full_name": "xingshaocheng/architect-awesome",
    "html_url": "https://github.com/xingshaocheng/architect-awesome",
-   "stars": 60828,
+   "stars": 60826,
    "language": null,
    "topics": [],
    "description": "后端架构师技术图谱",
@@ -29127,7 +29141,7 @@
   {
    "full_name": "nilbuild/developer-roadmap",
    "html_url": "https://github.com/nilbuild/developer-roadmap",
-   "stars": 373173,
+   "stars": 373227,
    "language": "TypeScript",
    "topics": [
     "angular-roadmap",
@@ -29161,7 +29175,7 @@
   {
    "full_name": "algorithm-visualizer/algorithm-visualizer",
    "html_url": "https://github.com/algorithm-visualizer/algorithm-visualizer",
-   "stars": 49598,
+   "stars": 49626,
    "language": "JavaScript",
    "topics": [
     "algorithm",
@@ -29181,7 +29195,7 @@
   {
    "full_name": "jobbole/awesome-programming-books",
    "html_url": "https://github.com/jobbole/awesome-programming-books",
-   "stars": 15623,
+   "stars": 15628,
    "language": null,
    "topics": [],
    "description": "经典编程书籍大全，涵盖：计算机系统与网络、系统架构、算法与数据结构、前端开发、后端开发、移动开发、数据库、测试、项目与团队、程序员职业修炼、求职面试等",
@@ -29196,7 +29210,7 @@
   {
    "full_name": "DeathKing/Learning-SICP",
    "html_url": "https://github.com/DeathKing/Learning-SICP",
-   "stars": 11306,
+   "stars": 11305,
    "language": "Ruby",
    "topics": [
     "compiler-principles",
@@ -29253,7 +29267,7 @@
   {
    "full_name": "HugoBlox/kit",
    "html_url": "https://github.com/HugoBlox/kit",
-   "stars": 9805,
+   "stars": 9809,
    "language": "HTML",
    "topics": [
     "academic",
@@ -29289,7 +29303,7 @@
   {
    "full_name": "files-community/Files",
    "html_url": "https://github.com/files-community/Files",
-   "stars": 46933,
+   "stars": 46948,
    "language": "C#",
    "topics": [
     "alternatives",
@@ -29366,7 +29380,7 @@
   {
    "full_name": "fffaraz/awesome-cpp",
    "html_url": "https://github.com/fffaraz/awesome-cpp",
-   "stars": 74727,
+   "stars": 74748,
    "language": null,
    "topics": [
     "awesome",
@@ -29409,7 +29423,7 @@
   {
    "full_name": "sindresorhus/awesome",
    "html_url": "https://github.com/sindresorhus/awesome",
-   "stars": 546065,
+   "stars": 546631,
    "language": null,
    "topics": [
     "awesome",
@@ -29454,7 +29468,7 @@
   {
    "full_name": "doocs/advanced-java",
    "html_url": "https://github.com/doocs/advanced-java",
-   "stars": 79205,
+   "stars": 79207,
    "language": "Java",
    "topics": [
     "advanced-java",
