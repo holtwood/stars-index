@@ -6,17 +6,17 @@
 
 | 项目 | 星数 | 语言 | 描述 |
 |------|------|------|------|
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 162.1k | TypeScript | 基于 Tauri 构建的现代化图形界面客户端，支持在 Windows、macOS 和 Linux 运行，提供定制化代理体验 |
-| [2dust/v2rayN](https://github.com/2dust/v2rayN) | ⭐ 122.0k | C# | 支持Xray、sing-box等的多平台GUI客户端，兼容Windows、Linux与macOS |
-| [concord-net/FlClash](https://github.com/concord-net/FlClash) | ⭐ 67.1k | Dart | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-so… |
-| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | ⭐ 67.0k | Kotlin | 适用于 Android 的 V2Ray 客户端，支持 Xray 核心与 v2fly 核心 |
-| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ⭐ 52.9k | Go | 一个用于聚合与分发的统一AI模型 hub，支持将各类大语言模型转换为兼容OpenAI、Claude或Gemini的格式，是供个人与企业进行模型管理的集中网关。 |
-| [MetaCubeX/ClashMetaForAndroid🔀](https://github.com/MetaCubeX/ClashMetaForAndroid) | ⭐ 50.7k | Kotlin | 适用于 Android 的基于规则的隧道工具 |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 162.3k | TypeScript | 基于 Tauri 构建的现代化图形界面客户端，支持在 Windows、macOS 和 Linux 运行，提供定制化代理体验 |
+| [2dust/v2rayN](https://github.com/2dust/v2rayN) | ⭐ 122.1k | C# | 支持Xray、sing-box等的多平台GUI客户端，兼容Windows、Linux与macOS |
+| [concord-net/FlClash](https://github.com/concord-net/FlClash) | ⭐ 67.3k | Dart | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-so… |
+| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | ⭐ 67.1k | Kotlin | 适用于 Android 的 V2Ray 客户端，支持 Xray 核心与 v2fly 核心 |
+| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ⭐ 53.0k | Go | 一个用于聚合与分发的统一AI模型 hub，支持将各类大语言模型转换为兼容OpenAI、Claude或Gemini的格式，是供个人与企业进行模型管理的集中网关。 |
+| [MetaCubeX/ClashMetaForAndroid🔀](https://github.com/MetaCubeX/ClashMetaForAndroid) | ⭐ 50.8k | Kotlin | 适用于 Android 的基于规则的隧道工具 |
 | [Johnshall/Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever) | ⭐ 32.6k |  | 提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。 |
 | [StevenBlack/hosts](https://github.com/StevenBlack/hosts) | ⭐ 31.5k | Python | 🔒 整合并扩展来自多个精选来源的 hosts 文件，可按需选择 porn、社交媒体等类别的扩展规则。 |
 | [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | ⭐ 29.6k |  | 🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Pre… |
 | [blackmatrix7/ios_rule_script🟡](https://github.com/blackmatrix7/ios_rule_script) | ⭐ 28.8k | JavaScript | 分流规则、重写写规则及脚本。 |
-| [mihomo-party-org/clash-party](https://github.com/mihomo-party-org/clash-party) | ⭐ 27.4k | TypeScript | :electron: 又一款 Mihomo 图形界面 |
+| [mihomo-party-org/clash-party](https://github.com/mihomo-party-org/clash-party) | ⭐ 27.5k | TypeScript | :electron: 又一款 Mihomo 图形界面 |
 | [gfwlist/gfwlist](https://github.com/gfwlist/gfwlist) | ⭐ 25.8k |  | 这里独一份的 gfwlist |
 | [MatsuriDayo/NekoBoxForAndroid🟡](https://github.com/MatsuriDayo/NekoBoxForAndroid) | ⭐ 23.7k | Kotlin | Android 版 NekoBox / sing-box / Android 通用代理工具链 |
 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | ⭐ 22.6k | CoffeeScript | 不再维护，详情见置顶 issue |
@@ -27,7 +27,7 @@
 | [MatsuriDayo/nekoray🟡](https://github.com/MatsuriDayo/nekoray) | ⭐ 15.2k | C++ | 不再维护，自寻替代品。 Qt based cross-platform GUI proxy configuration manager (backend: si… |
 | [alibaba/tengine](https://github.com/alibaba/tengine) | ⭐ 13.4k | C | 高性能 Web 服务器与反向代理，100% 兼容 nginx。 |
 | [mrpond/BlockTheSpot🟡](https://github.com/mrpond/BlockTheSpot) | ⭐ 12.4k | C++ | 适用于 Spotify 的视频、音频与横幅广告拦截跳过工具 |
-| [KaringX/clashmi](https://github.com/KaringX/clashmi) | ⭐ 10.9k | Dart | 适配 iOS/MacOS/Android/Windows/Linux 的 Clash Mihomo |
+| [KaringX/clashmi](https://github.com/KaringX/clashmi) | ⭐ 11.0k | Dart | 适配 iOS/MacOS/Android/Windows/Linux 的 Clash Mihomo |
 | [wulabing/Xray_onekey](https://github.com/wulabing/Xray_onekey) | ⭐ 9.3k | Shell | Xray 基于 Nginx 的 VLESS + XTLS 一键安装脚本 |
 | [zero-peak/ZeroOmega🔀](https://github.com/zero-peak/ZeroOmega) | ⭐ 8.2k | CoffeeScript | 快速便捷地管理并切换多个代理。 |
 | [v2fly/fhs-install-v2ray](https://github.com/v2fly/fhs-install-v2ray) | ⭐ 6.8k | Shell | 用于在 Debian / CentOS / Fedora / openSUSE 等支持 systemd 的操作系统上安装 V2Ray 的 Bash 脚本 |
@@ -40,7 +40,7 @@
 | [salarcode/SmartProxy](https://github.com/salarcode/SmartProxy) | ⭐ 2.8k | TypeScript | 适用于 Firefox/Chrome 的浏览器扩展。SmartProxy 可根据可自定义规则，为你访问的网站自动开启/关闭代理。 |
 | [Ysurac/openmptcprouter](https://github.com/Ysurac/openmptcprouter) | ⭐ 2.6k | Makefile | OpenMPTCProuter 是一个在 OpenWrt 上通过 Multipath TCP (MPTCP) 聚合多条互联网连接的开源解决方案 |
 | [BiFangKNT/mtga](https://github.com/BiFangKNT/mtga) | ⭐ 1.2k | Python | 基于本地代理的方式，绕过 IDE 的固定模型服务商限制 |
-| [ccpopy/antissh](https://github.com/ccpopy/antissh) | ⭐ 595 | Shell | 反重力Agent代理一键脚本，支持WSL、SSH远程 |
+| [ccpopy/antissh](https://github.com/ccpopy/antissh) | ⭐ 596 | Shell | 反重力Agent代理一键脚本，支持WSL、SSH远程 |
 | [foxyproxy/firefox-extension](https://github.com/foxyproxy/firefox-extension) | ⭐ 542 | JavaScript | 适用于 Firefox 57（Quantum）及以上版本的 Firefox 扩展 FoxyProxy |
 | [MetaCubeX/clash-verge🟡](https://github.com/MetaCubeX/clash-verge) | ⭐ 436 | TypeScript | 基于 Tauri 构建的 Clash 图形界面，支持 Windows、macOS 和 Linux。 |
 | [TopChina/proxy-list](https://github.com/TopChina/proxy-list) | ⭐ 309 |  | 免费代理列表，含HTTP、Socks4与Socks5开放代理 |

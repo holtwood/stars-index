@@ -2,12 +2,13 @@
 
 > 我的 GitHub Star 分类导航 · 由脚本自动生成 · 与 [Star Lists](https://github.com/holtwood?tab=stars) 同步
 
-![项目数](https://img.shields.io/badge/Star_项目-1392-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--03-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
+![项目数](https://img.shields.io/badge/Star_项目-1393-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--04-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
 
-> 📈 **1392** 个项目 · **19** 个分类 · **28** 个 Star Lists · 每日自动同步
+> 📈 **1393** 个项目 · **19** 个分类 · **28** 个 Star Lists · 每日自动同步
 
 ## 🔥 最近收藏
 
+- ⭐ [Javis603/token-monitor](https://github.com/Javis603/token-monitor) — Local-first desktop widget for tracking token usage, costs,… `2026-12-03`
 - ⭐ [fortypercnt/stream-translator](https://github.com/fortypercnt/stream-translator) —  `2026-11-27`
 - ⭐ [ionic-bond/stream-translator-gpt](https://github.com/ionic-bond/stream-translator-gpt) — A stream-translator fork with VAD based audio slicing & GPT… `2026-11-27`
 - ⭐ [DancingLi/LiteAsk](https://github.com/DancingLi/LiteAsk) — Lightweight cross-platform (macOS & Windows) AI selection tr… `2026-11-24`
@@ -22,7 +23,6 @@
 - ⭐ [thaw-app/Thaw](https://github.com/thaw-app/Thaw) — The open source menu bar manager `2026-11-04`
 - ⭐ [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) — Mooncake is the serving platform for Kimi, a leading LLM ser… `2026-10-31`
 - ⭐ [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) — 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推… `2026-10-30`
-- ⭐ [Saivineeth147/lora-speedrun](https://github.com/Saivineeth147/lora-speedrun) — Speedrunning LoRA fine-tuning: frozen task, frozen hardware,… `2026-10-28`
 
 ## 📑 分类导航
 
@@ -46,11 +46,11 @@
 | 🧬 生物信息 | 51 | `█░░░░░░░░░░░░░░░` (4%) | [docs/bio.md](docs/bio.md) |
 | 📚 学习资源与清单 | 224 | `███░░░░░░░░░░░░░` (16%) | [docs/learning.md](docs/learning.md) |
 | 🎯 面试资料 | 15 | `█░░░░░░░░░░░░░░░` (1%) | [docs/interview.md](docs/interview.md) |
-| 📦 其他与杂项 | 100 | `█░░░░░░░░░░░░░░░` (7%) | [docs/misc.md](docs/misc.md) |
+| 📦 其他与杂项 | 101 | `█░░░░░░░░░░░░░░░` (7%) | [docs/misc.md](docs/misc.md) |
 
 ## 📊 快速入口
 
-- 📦 [全量索引(1392)](docs/all.md) — 所有项目按 ⭐ 排序
+- 📦 [全量索引(1393)](docs/all.md) — 所有项目按 ⭐ 排序
 - 🗣️ [按语言浏览](docs/by-language.md) — 语言分布一览
 
 ## 🔄 自动同步
