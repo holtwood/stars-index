@@ -2,7 +2,7 @@
 
 > 我的 GitHub Star 分类导航 · 由脚本自动生成 · 与 [Star Lists](https://github.com/holtwood?tab=stars) 同步
 
-![项目数](https://img.shields.io/badge/Star_项目-1393-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--04-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
+![项目数](https://img.shields.io/badge/Star_项目-1393-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--05-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
 
 > 📈 **1393** 个项目 · **19** 个分类 · **28** 个 Star Lists · 每日自动同步
 
@@ -20,7 +20,7 @@
 - ⭐ [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) — A free, source-available and fair-code licensed mac app clea… `2026-11-04`
 - ⭐ [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) — Move and resize windows on macOS with keyboard shortcuts and… `2026-11-04`
 - ⭐ [aonez/Keka](https://github.com/aonez/Keka) — The macOS & iOS file archiver `2026-11-04`
-- ⭐ [thaw-app/Thaw](https://github.com/thaw-app/Thaw) — The open source menu bar manager `2026-11-04`
+- ⭐ [thaw-app/Thaw](https://github.com/thaw-app/Thaw) — The open source menu bar manager. Home of Thaw and Punkto `2026-11-04`
 - ⭐ [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) — Mooncake is the serving platform for Kimi, a leading LLM ser… `2026-10-31`
 - ⭐ [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) — 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推… `2026-10-30`
 
