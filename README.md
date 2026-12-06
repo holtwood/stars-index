@@ -2,13 +2,13 @@
 
 > 我的 GitHub Star 分类导航 · 由脚本自动生成 · 与 [Star Lists](https://github.com/holtwood?tab=stars) 同步
 
-![项目数](https://img.shields.io/badge/Star_项目-1393-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--05-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
+![项目数](https://img.shields.io/badge/Star_项目-1393-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--06-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
 
 > 📈 **1393** 个项目 · **19** 个分类 · **28** 个 Star Lists · 每日自动同步
 
 ## 🔥 最近收藏
 
-- ⭐ [Javis603/token-monitor](https://github.com/Javis603/token-monitor) — Local-first desktop widget for tracking token usage, costs,… `2026-12-03`
+- ⭐ [Javis603/token-monitor](https://github.com/Javis603/token-monitor) — Local-first desktop app with multi-device sync. Track token… `2026-12-03`
 - ⭐ [fortypercnt/stream-translator](https://github.com/fortypercnt/stream-translator) —  `2026-11-27`
 - ⭐ [ionic-bond/stream-translator-gpt](https://github.com/ionic-bond/stream-translator-gpt) — A stream-translator fork with VAD based audio slicing & GPT… `2026-11-27`
 - ⭐ [DancingLi/LiteAsk](https://github.com/DancingLi/LiteAsk) — Lightweight cross-platform (macOS & Windows) AI selection tr… `2026-11-24`
