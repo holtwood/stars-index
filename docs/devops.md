@@ -6,7 +6,7 @@
 
 | 项目 | 星数 | 语言 | 描述 |
 |------|------|------|------|
-| [caddyserver/caddy](https://github.com/caddyserver/caddy) | ⭐ 80.0k | Go | 快速可扩展的多平台 HTTP/1-2-3 Web 服务器，自带自动 HTTPS |
+| [caddyserver/caddy](https://github.com/caddyserver/caddy) | ⭐ 80.1k | Go | 快速可扩展的多平台 HTTP/1-2-3 Web 服务器，自带自动 HTTPS |
 | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | ⭐ 72.2k | Rust | 用 Rust 编写的非官方兼容 Bitwarden 的服务端，曾用名 bitwarden_rs |
 | [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) | ⭐ 53.0k | Shell | 在 Docker 中运行 macOS 虚拟机！在 Docker 中运行接近原生性能的 OSX-KVM！支持 X11 转发！适用于 OS X 安全研究的 CI/C… |
 | [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) | ⭐ 39.3k | TypeScript | 使用 Trilium Notes 构建你的个人知识库 |
@@ -19,7 +19,7 @@
 | [Mailu/Mailu](https://github.com/Mailu/Mailu) | ⭐ 7.7k | Python | 隔离式邮件分发——作为 Docker 镜像的邮件服务器 |
 | [photoview/photoview](https://github.com/photoview/photoview) | ⭐ 6.6k | Go | 适用于自托管个人服务器的相册 |
 | [devcontainers/spec](https://github.com/devcontainers/spec) | ⭐ 5.9k |  | Development Containers：使用容器作为全功能开发环境。 |
-| [devtron-labs/devtron](https://github.com/devtron-labs/devtron) | ⭐ 5.7k | Go | 你所需的唯一 Kubernetes 仪表盘 |
+| [devtron-labs/devtron](https://github.com/devtron-labs/devtron) | ⭐ 5.6k | Go | 你所需的唯一 Kubernetes 仪表盘 |
 | [bostrot/wslmanager](https://github.com/bostrot/wslmanager) | ⭐ 4.1k | Dart | GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Ins… |
 | [devcontainers/images](https://github.com/devcontainers/images) | ⭐ 2.2k | Shell | 预构建开发容器镜像仓库，发布于 mcr.microsoft.com/devcontainers |
 | [ttionya/vaultwarden-backup](https://github.com/ttionya/vaultwarden-backup) | ⭐ 1.9k | Shell | 通过 rclone 备份 vaultwarden（原 bitwarden_rs）的 SQLite3/PostgreSQL/MySQL/MariaDB 数据库，支… |
@@ -28,7 +28,7 @@
 | [Alex-D/dotfiles](https://github.com/Alex-D/dotfiles) | ⭐ 211 | Shell | Windows + WSL 2 Ubuntu + Windows Terminal + zsh + systemd + p10k + Docker + Inte… |
 | [linuxserver/docker-baseimage-ubuntu](https://github.com/linuxserver/docker-baseimage-ubuntu) | ⭐ 133 | Dockerfile |  |
 | [shuguangnet/docker_backup_script](https://github.com/shuguangnet/docker_backup_script) | ⭐ 120 | Shell | 检测docker容器并自动备份挂载卷以及本地挂载目录 |
-| [Bioconductor/bioconductor_docker](https://github.com/Bioconductor/bioconductor_docker) | ⭐ 93 | Dockerfile | 适用于 Bioconductor 的 Docker 容器 |
+| [Bioconductor/bioconductor_docker](https://github.com/Bioconductor/bioconductor_docker) | ⭐ 92 | Dockerfile | 适用于 Bioconductor 的 Docker 容器 |
 | [robertdebock/docker-ubuntu-systemd](https://github.com/robertdebock/docker-ubuntu-systemd) | ⭐ 36 | Dockerfile | 用于测试 Ansible 角色的容器，支持使用 systemd 功能 |
 | [eniocarboni/docker-ubuntu-systemd](https://github.com/eniocarboni/docker-ubuntu-systemd) | ⭐ 34 | Dockerfile | 预装 systemd 的 Ubuntu LTS Docker 容器，适用于 Ansible 和 Molecule 测试 |
 | [spongehah/Openagent-Github-Bridge](https://github.com/spongehah/Openagent-Github-Bridge) | ⭐ 10 | Go | 用于AI修复Issue、开发规划、斜杠命令编码和PR评审、支持完整工作区控制的自托管GitHub转OpenCode桥接工具 |
