@@ -44,6 +44,14 @@ def load_repos():
     return repos
 
 
+def drop_private(repos):
+    """剔除转私有的星标仓库，避免名称或描述进入翻译服务与公开缓存。
+
+    `private` 字段缺失时按公开处理，与 gen_index.py 的生成期口径一致。
+    """
+    return [r for r in repos if not r.get("private")]
+
+
 def load_cache():
     if os.path.exists(CACHE):
         with open(CACHE, encoding="utf-8") as f:
@@ -92,8 +100,9 @@ def main():
         print("ERROR: 需要环境变量 NEWAPI_BASE_URL 与 NEWAPI_API_KEY", file=sys.stderr)
         sys.exit(2)
 
-    repos = load_repos()
-    cache = load_cache()
+    repos = drop_private(load_repos())
+    public_names = {r["full_name"] for r in repos}
+    cache = {k: v for k, v in load_cache().items() if k in public_names}
     todo = []
     for r in repos:
         name = r["full_name"]

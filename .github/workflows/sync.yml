@@ -49,6 +49,9 @@ jobs:
       - name: Generate index
         run: python3 scripts/gen_index.py
 
+      - name: Verify generated outputs
+        run: python3 scripts/gen_index.py --check
+
       - name: Commit and push
         env:
           GH_TOKEN: ${{ github.token }}
