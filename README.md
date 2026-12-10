@@ -2,12 +2,13 @@
 
 > 我的 GitHub Star 分类导航 · 由脚本自动生成 · 与 [Star Lists](https://github.com/holtwood?tab=stars) 同步
 
-![项目数](https://img.shields.io/badge/Star_项目-1394-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--09-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
+![项目数](https://img.shields.io/badge/Star_项目-1396-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--10-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
 
-> 📈 **1394** 个项目 · **19** 个分类 · **28** 个 Star Lists · 每日自动同步
+> 📈 **1396** 个项目 · **19** 个分类 · **28** 个 Star Lists · 每日自动同步
 
 ## 🔥 最近收藏
 
+- ⭐ [Inupedia/diagram-design-cn](https://github.com/Inupedia/diagram-design-cn) — 面向编码智能体的中文图表技能：54 种类型，单文件 HTML/SVG，字体内嵌可离线打开 `2026-12-10`
 - ⭐ [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — An open-source remote desktop application designed for self-… `2026-12-08`
 - ⭐ [Javis603/token-monitor](https://github.com/Javis603/token-monitor) — Local-first desktop app with multi-device sync. Track token… `2026-12-03`
 - ⭐ [fortypercnt/stream-translator](https://github.com/fortypercnt/stream-translator) —  `2026-11-27`
@@ -22,7 +23,6 @@
 - ⭐ [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) — Move and resize windows on macOS with keyboard shortcuts and… `2026-11-04`
 - ⭐ [aonez/Keka](https://github.com/aonez/Keka) — The macOS & iOS file archiver `2026-11-04`
 - ⭐ [thaw-app/Thaw](https://github.com/thaw-app/Thaw) — The open source menu bar manager. Home of Thaw and Punkto `2026-11-04`
-- ⭐ [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) — Mooncake is the serving platform for Kimi, a leading LLM ser… `2026-10-31`
 
 ## 📑 分类导航
 
@@ -30,9 +30,9 @@
 |------|--------|------|------|
 | 🤖 AI 与 LLM | 307 | `████░░░░░░░░░░░░` (22%) | [docs/ai.md](docs/ai.md) |
 | ☁️ DevOps 与云原生 | 26 | `█░░░░░░░░░░░░░░░` (2%) | [docs/devops.md](docs/devops.md) |
-| 🧩 语言生态 | 258 | `███░░░░░░░░░░░░░` (19%) | [docs/lang.md](docs/lang.md) |
+| 🧩 语言生态 | 258 | `███░░░░░░░░░░░░░` (18%) | [docs/lang.md](docs/lang.md) |
 | 🎨 前端与 Web | 85 | `█░░░░░░░░░░░░░░░` (6%) | [docs/frontend.md](docs/frontend.md) |
-| ⌨️ CLI 与终端 | 128 | `█░░░░░░░░░░░░░░░` (9%) | [docs/cli.md](docs/cli.md) |
+| ⌨️ CLI 与终端 | 129 | `█░░░░░░░░░░░░░░░` (9%) | [docs/cli.md](docs/cli.md) |
 | 🗄️ 数据库与存储 | 13 | `█░░░░░░░░░░░░░░░` (1%) | [docs/storage.md](docs/storage.md) |
 | 🔐 安全与逆向 | 3 | `█░░░░░░░░░░░░░░░` (0%) | [docs/security.md](docs/security.md) |
 | 🌐 网络与代理 | 40 | `█░░░░░░░░░░░░░░░` (3%) | [docs/net.md](docs/net.md) |
@@ -46,11 +46,11 @@
 | 🧬 生物信息 | 51 | `█░░░░░░░░░░░░░░░` (4%) | [docs/bio.md](docs/bio.md) |
 | 📚 学习资源与清单 | 224 | `███░░░░░░░░░░░░░` (16%) | [docs/learning.md](docs/learning.md) |
 | 🎯 面试资料 | 15 | `█░░░░░░░░░░░░░░░` (1%) | [docs/interview.md](docs/interview.md) |
-| 📦 其他与杂项 | 102 | `█░░░░░░░░░░░░░░░` (7%) | [docs/misc.md](docs/misc.md) |
+| 📦 其他与杂项 | 103 | `█░░░░░░░░░░░░░░░` (7%) | [docs/misc.md](docs/misc.md) |
 
 ## 📊 快速入口
 
-- 📦 [全量索引(1394)](docs/all.md) — 所有项目按 ⭐ 排序
+- 📦 [全量索引(1396)](docs/all.md) — 所有项目按 ⭐ 排序
 - 🗣️ [按语言浏览](docs/by-language.md) — 语言分布一览
 
 ## 🔄 自动同步
