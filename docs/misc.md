@@ -6,20 +6,20 @@
 
 | 项目 | 星数 | 语言 | 描述 |
 |------|------|------|------|
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 270.7k | Python | The agent that grows with you |
-| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 176.0k | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code,… |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 134.7k | Rust | An open-source remote desktop application designed for self-hosting, as an alter… |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | ⭐ 108.0k | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer:… |
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | ⭐ 95.4k | JavaScript | 酷炫的自托管监控工具 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 271.2k | Python | The agent that grows with you |
+| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 178.0k | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code,… |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 135.0k | Rust | An open-source remote desktop application designed for self-hosting, as an alter… |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | ⭐ 109.1k | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer:… |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | ⭐ 95.5k | JavaScript | 酷炫的自托管监控工具 |
 | [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐ 49.2k | Python | 社区驱动的增强型文档管理系统：扫描、索引并归档您所有的文档 |
+| [yetone/magpie](https://github.com/yetone/magpie) | ⭐ 48.2k | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Co… |
 | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | ⭐ 48.1k | TypeScript | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi… |
-| [yetone/magpie](https://github.com/yetone/magpie) | ⭐ 47.9k | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Co… |
 | [LC044/WeChatMsg](https://github.com/LC044/WeChatMsg) | ⭐ 42.4k |  |  |
-| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 42.1k | C# | ShareX is a free and open-source application that enables users to capture or re… |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | ⭐ 41.0k | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
+| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 42.2k | C# | ShareX is a free and open-source application that enables users to capture or re… |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | ⭐ 41.1k | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
 | [searxng/searxng](https://github.com/searxng/searxng) | ⭐ 40.5k | Python | SearXNG 是一款免费的互联网元搜索引擎，可聚合来自多种搜索服务与数据库的搜索结果。它不会追踪用户，也不会为用户建立画像。 |
 | [zellij-org/zellij](https://github.com/zellij-org/zellij) | ⭐ 36.6k | Rust | A terminal workspace with batteries included |
-| [gethomepage/homepage](https://github.com/gethomepage/homepage) | ⭐ 34.0k | JavaScript | 支持Docker和服务API集成的高度可自定义主页（起始页/应用仪表盘） |
+| [gethomepage/homepage](https://github.com/gethomepage/homepage) | ⭐ 34.1k | JavaScript | 支持Docker和服务API集成的高度可自定义主页（起始页/应用仪表盘） |
 | [atuinsh/atuin](https://github.com/atuinsh/atuin) | ⭐ 33.0k | Rust | ✨ Shell history and AI agent sessions, searchable, resumable and synced across m… |
 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | ⭐ 30.5k | Swift | Move and resize windows on macOS with keyboard shortcuts and snap areas |
 | [henrygd/beszel](https://github.com/henrygd/beszel) | ⭐ 28.1k | Go | 轻量服务器监控，支持历史数据、Docker 统计和告警。 |
@@ -33,7 +33,7 @@
 | [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) | ⭐ 15.3k | Swift | A free, source-available and fair-code licensed mac app cleaner |
 | [openchamber/openchamber](https://github.com/openchamber/openchamber) | ⭐ 13.7k | TypeScript | Agentic Development Environment based on OpenCode AI agent |
 | [CyberCommy/geektime-books](https://github.com/CyberCommy/geektime-books) | ⭐ 13.5k |  | :books: 极客时间电子书 |
-| [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | ⭐ 13.1k | Swift | The open source menu bar manager. Home of Thaw and Punkto |
+| [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | ⭐ 13.2k | Swift | The open source menu bar manager. Home of Thaw and Punkto |
 | [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM) | ⭐ 12.1k | Python | MiniCPM5: SOTA on-device LLMs, small yet powerful. |
 | [sissbruecker/linkding](https://github.com/sissbruecker/linkding) | ⭐ 11.5k | Python | 可自托管的书签管理器，设计简约、运行快速，通过Docker即可轻松部署。 |
 | [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ⭐ 11.1k | TypeScript | Let AI agents use your real, logged-in browser without interrupting your work. C… |
@@ -41,11 +41,11 @@
 | [zai-org/ZCode](https://github.com/zai-org/ZCode) | ⭐ 9.2k | TypeScript | Z.ai's coding agent harness. Powerful, intelligent, extensible. |
 | [vastsa/FileCodeBox](https://github.com/vastsa/FileCodeBox) | ⭐ 8.9k | Python | 文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anonymous Passc… |
 | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | ⭐ 8.8k | PHP | A minimalist, open source online pastebin where the server has zero knowledge of… |
-| [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) | ⭐ 8.7k | Python | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配… |
+| [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) | ⭐ 8.8k | Python | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配… |
 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | ⭐ 8.6k | TypeScript | ThinkRail is the agentic IDE that gets better every time you use it |
 | [aonez/Keka](https://github.com/aonez/Keka) | ⭐ 7.8k | PHP | The macOS & iOS file archiver |
+| [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) | ⭐ 7.7k | TypeScript | BookOrbit: Your Reading Space |
 | [gopherchina/conference](https://github.com/gopherchina/conference) | ⭐ 7.6k |  |  |
-| [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) | ⭐ 7.5k | TypeScript | BookOrbit: Your Reading Space |
 | [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | ⭐ 7.3k | C++ | Mooncake is the serving platform for Kimi, a leading LLM service provided by Moo… |
 | [looplj/axonhub](https://github.com/looplj/axonhub) | ⭐ 5.5k | Go | ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, lo… |
 | [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5) | ⭐ 5.0k | JavaScript | 无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek… |
@@ -70,21 +70,21 @@
 | [OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL) | ⭐ 1.0k |  | 去AI味提示词-作家增强-SKILL |
 | [J3n5en/bye](https://github.com/J3n5en/bye) | ⭐ 1.0k |  |  |
 | [nicoxiang/geektime-downloader](https://github.com/nicoxiang/geektime-downloader) | ⭐ 984 | Go | 极客时间课程下载器，支持下载极客时间专栏/视频课/每日一课/大厂实践/训练营视频 |
-| [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) | ⭐ 977 | Shell | Ally-Health 是一款智能医疗助手，它依托先进AI技术与医学专业知识革新个人健康管理。它通过自然语言交互帮助用户记录症状、管理用药、整理病历并获取多学科… |
-| [konbakuyomu/smartsearch](https://github.com/konbakuyomu/smartsearch) | ⭐ 961 | Python |  |
-| [markhorn-dev/astro-nano](https://github.com/markhorn-dev/astro-nano) | ⭐ 958 | Astro | Astro Nano is a static, minimalist, lightweight, lightning fast portfolio and bl… |
+| [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) | ⭐ 978 | Shell | Ally-Health 是一款智能医疗助手，它依托先进AI技术与医学专业知识革新个人健康管理。它通过自然语言交互帮助用户记录症状、管理用药、整理病历并获取多学科… |
+| [konbakuyomu/smartsearch](https://github.com/konbakuyomu/smartsearch) | ⭐ 962 | Python |  |
+| [markhorn-dev/astro-nano](https://github.com/markhorn-dev/astro-nano) | ⭐ 959 | Astro | Astro Nano is a static, minimalist, lightweight, lightning fast portfolio and bl… |
 | [czm15053/write-notes-like-deepseek](https://github.com/czm15053/write-notes-like-deepseek) | ⭐ 921 | HTML | 像 DeepSeek 团队一样沉淀 Agent Notes——决策、取舍与验证一处留痕，半年后仍可追溯。可叠加到任何仓库 |
 | [golangboy/wxocr](https://github.com/golangboy/wxocr) | ⭐ 892 |  | 无内容 |
-| [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) | ⭐ 867 | Go | 类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and m… |
+| [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) | ⭐ 869 | Go | 类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and m… |
 | [zkep/my-geektime](https://github.com/zkep/my-geektime) | ⭐ 852 | Go | 👏 Make learning a lifelong habit. 学无止境 |
 | [MAXeaglet/commandcode-proxy](https://github.com/MAXeaglet/commandcode-proxy) | ⭐ 810 | JavaScript | Command Code API 反代代理，兼容 OpenAI 与 Anthropic 接口 | Reverse proxy exposing Command… |
 | [Delppine1024/TGreen](https://github.com/Delppine1024/TGreen) | ⭐ 796 |  | 部分文件在 T v1.1 上可正常运行（最新支持版本为 v1.9.5/1.9.2-dev），基于 TC 开发 |
 | [trevortylerlee/astro-micro](https://github.com/trevortylerlee/astro-micro) | ⭐ 544 | Astro | Blog theme for Astro with search and comments built-in. Zero frameworks. |
 | [uaxe/geektime-pdfs](https://github.com/uaxe/geektime-pdfs) | ⭐ 416 |  | 👏极客时间 pdf |
-| [Jia-Ethan/zcode-keysmith](https://github.com/Jia-Ethan/zcode-keysmith) | ⭐ 374 | Python | ZCode App managed true system-role entrypoint |
+| [Jia-Ethan/zcode-keysmith](https://github.com/Jia-Ethan/zcode-keysmith) | ⭐ 375 | Python | ZCode App managed true system-role entrypoint |
 | [gpu-mode/reference-kernels](https://github.com/gpu-mode/reference-kernels) | ⭐ 343 | Python | Official Problem Sets / Reference Kernels for the GPU MODE Leaderboard! |
 | [fortypercnt/stream-translator](https://github.com/fortypercnt/stream-translator) | ⭐ 269 | Python |  |
-| [soshial/xdxf_makedict](https://github.com/soshial/xdxf_makedict) | ⭐ 251 |  | XDXF 是开放免费的词典格式，以结构化语义化方式存储词条，是兼容性最强的可转换词典格式 |
+| [soshial/xdxf_makedict](https://github.com/soshial/xdxf_makedict) | ⭐ 250 |  | XDXF 是开放免费的词典格式，以结构化语义化方式存储词条，是兼容性最强的可转换词典格式 |
 | [ionic-bond/stream-translator-gpt🔀](https://github.com/ionic-bond/stream-translator-gpt) | ⭐ 228 | Python | A stream-translator fork with VAD based audio slicing & GPT / Gemini translation… |
 | [yyxyz/Book](https://github.com/yyxyz/Book) | ⭐ 226 |  |  |
 | [johnnynunez/Xiaomi-Notebook-Air-1Gen](https://github.com/johnnynunez/Xiaomi-Notebook-Air-1Gen) | ⭐ 176 | ASL | 小米笔记本Air 第一代 |
