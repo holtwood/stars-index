@@ -2,9 +2,9 @@
 
 > 我的 GitHub Star 分类导航 · 由脚本自动生成 · 与 [Star Lists](https://github.com/holtwood?tab=stars) 同步
 
-![项目数](https://img.shields.io/badge/Star_项目-1396-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--15-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
+![项目数](https://img.shields.io/badge/Star_项目-1395-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--16-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
 
-> 📈 **1396** 个项目 · **19** 个分类 · **28** 个 Star Lists · 每日自动同步
+> 📈 **1395** 个项目 · **19** 个分类 · **28** 个 Star Lists · 每日自动同步
 
 ## 🔥 最近收藏
 
@@ -44,13 +44,13 @@
 | ⚡ 高性能计算 | 5 | `█░░░░░░░░░░░░░░░` (0%) | [docs/hpc.md](docs/hpc.md) |
 | 🗜️ 压缩与编码 | 3 | `█░░░░░░░░░░░░░░░` (0%) | [docs/compression.md](docs/compression.md) |
 | 🧬 生物信息 | 51 | `█░░░░░░░░░░░░░░░` (4%) | [docs/bio.md](docs/bio.md) |
-| 📚 学习资源与清单 | 224 | `███░░░░░░░░░░░░░` (16%) | [docs/learning.md](docs/learning.md) |
+| 📚 学习资源与清单 | 223 | `███░░░░░░░░░░░░░` (16%) | [docs/learning.md](docs/learning.md) |
 | 🎯 面试资料 | 15 | `█░░░░░░░░░░░░░░░` (1%) | [docs/interview.md](docs/interview.md) |
 | 📦 其他与杂项 | 103 | `█░░░░░░░░░░░░░░░` (7%) | [docs/misc.md](docs/misc.md) |
 
 ## 📊 快速入口
 
-- 📦 [全量索引(1396)](docs/all.md) — 所有项目按 ⭐ 排序
+- 📦 [全量索引(1395)](docs/all.md) — 所有项目按 ⭐ 排序
 - 🗣️ [按语言浏览](docs/by-language.md) — 语言分布一览
 
 ## 🔄 自动同步
