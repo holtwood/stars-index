@@ -53,8 +53,8 @@
 | [dishait/tov-template](https://github.com/dishait/tov-template) | ⭐ 962 | TypeScript | vite + vue3 + ts 开箱即用现代开发模板 | vite + vue3 + ts out-of-the-box modern development… |
 | [nicejade/wealth-tracker](https://github.com/nicejade/wealth-tracker) | ⭐ 922 | Svelte | 💰生财有迹（Wealth Tracker）是一款专注于个人资产分析的应用程序。其核心功能是：全面记录并展示用户的资产状况，帮助用户轻松了解财务现状；运用 AI… |
 | [844704781/ximalaya_downloader](https://github.com/844704781/ximalaya_downloader) | ⭐ 869 | JavaScript | ⭐️ 一个可爱且任性的 喜马拉雅专辑音频无限制下载器O(∩_∩)O |
-| [yenche123/liubai](https://github.com/yenche123/liubai) | ⭐ 867 | TypeScript | 赋能你自己！ |
-| [nutstore/obsidian-nutstore-sync](https://github.com/nutstore/obsidian-nutstore-sync) | ⭐ 706 | TypeScript |  |
+| [yenche123/liubai](https://github.com/yenche123/liubai) | ⭐ 866 | TypeScript | 赋能你自己！ |
+| [nutstore/obsidian-nutstore-sync](https://github.com/nutstore/obsidian-nutstore-sync) | ⭐ 710 | TypeScript |  |
 | [lunavaledev/mobaxterm-crack](https://github.com/lunavaledev/mobaxterm-crack) | ⭐ 632 | TypeScript | 破解MobaXterm的高级版，生成密钥，支持几乎所有版本。 |
 | [o8oo8o/WebCurl](https://github.com/o8oo8o/WebCurl) | ⭐ 616 | HTML | 极简网页版API调试神器 |
 | [Sergei-Korneev/obsidian-local-images-plus](https://github.com/Sergei-Korneev/obsidian-local-images-plus) | ⭐ 583 | TypeScript | 本仓库是 obsidian-local-images 插件的重制项目，该插件的核心功能是将 Markdown 笔记中的图片下载到本地存储。 |
@@ -62,8 +62,8 @@
 | [ButaiKirin/MicrosoftHostsPicker](https://github.com/ButaiKirin/MicrosoftHostsPicker) | ⭐ 506 | CSS | 用于筛选Microsoft服务最快IP的轻量Python脚本 |
 | [oncework/Codeexpander](https://github.com/oncework/Codeexpander) | ⭐ 476 | JavaScript | 跨平台文本扩展工具，可通过缩写快速插入代码片段、代码模板和动态内容，内置截图标注与剪贴板管理器，为开发者、创作者及日常工作流提升生产力。 |
 | [hbctraining/In-depth-NGS-Data-Analysis-Course🟡](https://github.com/hbctraining/In-depth-NGS-Data-Analysis-Course) | ⭐ 446 | HTML |  |
-| [wzdnzd/resume](https://github.com/wzdnzd/resume) | ⭐ 433 | TypeScript | 功能丰富、支持灵活自定义的简历生成工具 |
-| [MistRipple/ace-tool](https://github.com/MistRipple/ace-tool) | ⭐ 427 | TypeScript |  |
+| [wzdnzd/resume](https://github.com/wzdnzd/resume) | ⭐ 434 | TypeScript | 功能丰富、支持灵活自定义的简历生成工具 |
+| [MistRipple/ace-tool](https://github.com/MistRipple/ace-tool) | ⭐ 426 | TypeScript |  |
 | [warengonzaga/css-text-portrait-builder](https://github.com/warengonzaga/css-text-portrait-builder) | ⭐ 374 | JavaScript | 一款广受欢迎的纯CSS文字肖像生成工具，用来送给你爱的人。 |
 | [rational-stars/GitHub-Freshness](https://github.com/rational-stars/GitHub-Freshness) | ⭐ 364 | JavaScript | GitHub Freshness 在线文档 |
 | [AnkRoot/Augment-BYOK](https://github.com/AnkRoot/Augment-BYOK) | ⭐ 338 | JavaScript |  |
@@ -71,7 +71,7 @@
 | [zhugezifang/ai_timeline](https://github.com/zhugezifang/ai_timeline) | ⭐ 231 | HTML | AI时间线，产品地址：http://www.ai-timeline.top |
 | [summertime-wu/make_cnblogs_better](https://github.com/summertime-wu/make_cnblogs_better) | ⭐ 216 | HTML | 博客园样式美化、自定义博客园样式 |
 | [haripo/react-github-contribution-calendar](https://github.com/haripo/react-github-contribution-calendar) | ⭐ 173 | HTML | 用于实现 GitHub 风格热力图日历的 React 组件 |
-| [scottbedard/svelte-heatmap](https://github.com/scottbedard/svelte-heatmap) | ⭐ 167 | JavaScript | GitHub 贡献图的轻量可定制版本 |
+| [scottbedard/svelte-heatmap](https://github.com/scottbedard/svelte-heatmap) | ⭐ 165 | JavaScript | GitHub 贡献图的轻量可定制版本 |
 | [happyhope/GitCracken](https://github.com/happyhope/GitCracken) | ⭐ 115 |  |  |
 | [struy-cn/Y-TOC](https://github.com/struy-cn/Y-TOC) | ⭐ 103 | Vue |  |
 | [lxdao-official/lx-scale](https://github.com/lxdao-official/lx-scale) | ⭐ 100 | TypeScript | 专业心理健康自测工具，帮助你了解自身精神状态 |
