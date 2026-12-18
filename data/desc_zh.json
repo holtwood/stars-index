@@ -1084,6 +1084,7 @@
  "senghoo/golang-design-pattern": "设计模式 Golang实现－《研磨设计模式》读书笔记",
  "septag/vscode-vax-dark-theme": "适用于 VSCode 的默认 Visual Assist 深色主题",
  "seqan/seqan3": "用于序列分析的现代C++库，包含该库的第3版本及API文档。",
+ "sergiye/winUpdateMiniTool": "Windows Update Mini Tool 是一款用于在 Windows 操作系统上管理 Microsoft 产品更新的工具",
  "sgl-project/sglang": "SGLang 是面向大语言模型和多模态模型的高性能服务框架。",
  "shadcn/improve": "使用你能力最强的模型审查代码库，再制定方案交给低成本模型执行。",
  "sharkdp/bat": "带翅膀的 cat(1) 克隆版",

@@ -1,30 +1,30 @@
-# ⭐ StarsIndex
+# StarsIndex
 
-> 我的 GitHub Star 分类导航 · 由脚本自动生成 · 与 [Star Lists](https://github.com/holtwood?tab=stars) 同步
+我的 GitHub Star 分类索引。分类以 [Star Lists](https://github.com/holtwood?tab=stars) 为准，README、分类页和前端数据都由脚本生成，不手改。
 
 ![项目数](https://img.shields.io/badge/Star_项目-1395-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--18-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
 
-> 📈 **1395** 个项目 · **19** 个分类 · **28** 个 Star Lists · 每日自动同步
+当前收录 **1395** 个项目，分为 **19** 个主题，来自 **28** 个 Star Lists。
 
-## 🔥 最近收藏
+## 最近收藏
 
-- ⭐ [Inupedia/diagram-design-cn](https://github.com/Inupedia/diagram-design-cn) — 面向编码智能体的中文图表技能：54 种类型，单文件 HTML/SVG，字体内嵌可离线打开 `2026-12-10`
-- ⭐ [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — An open-source remote desktop application designed for self-… `2026-12-08`
-- ⭐ [Javis603/token-monitor](https://github.com/Javis603/token-monitor) — Local-first desktop app with multi-device sync. Track token… `2026-12-03`
-- ⭐ [fortypercnt/stream-translator](https://github.com/fortypercnt/stream-translator) —  `2026-11-27`
-- ⭐ [ionic-bond/stream-translator-gpt](https://github.com/ionic-bond/stream-translator-gpt) — A stream-translator fork with VAD based audio slicing & GPT… `2026-11-27`
-- ⭐ [DancingLi/LiteAsk](https://github.com/DancingLi/LiteAsk) — Lightweight cross-platform (macOS & Windows) AI selection tr… `2026-11-24`
-- ⭐ [Theproudcold/sea-resume](https://github.com/Theproudcold/sea-resume) — 纯前端的简历工作台：6 套模板、岗位版本管理与差异比较、自带 API Key 的 AI 助手、可搜索 PDF 导出。无后… `2026-11-24`
-- ⭐ [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) — Official SGLang x Datawhale course on LLM inference: underst… `2026-11-20`
-- ⭐ [guotree/magpie-websearch](https://github.com/guotree/magpie-websearch) — 给 magpie 更多搜索方式：一个插件，持续接入更多搜索 API。More web search for magpie… `2026-11-08`
-- ⭐ [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) — 类finalshell的ssh客户端 // An source-available finalshell copy, w… `2026-11-08`
-- ⭐ [wxyhgk/retain-pdf](https://github.com/wxyhgk/retain-pdf) — 在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档 `2026-11-06`
-- ⭐ [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) — A free, source-available and fair-code licensed mac app clea… `2026-11-04`
-- ⭐ [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) — Move and resize windows on macOS with keyboard shortcuts and… `2026-11-04`
-- ⭐ [aonez/Keka](https://github.com/aonez/Keka) — The macOS & iOS file archiver `2026-11-04`
-- ⭐ [thaw-app/Thaw](https://github.com/thaw-app/Thaw) — The open source menu bar manager. Home of Thaw and Punkto `2026-11-04`
+- [Inupedia/diagram-design-cn](https://github.com/Inupedia/diagram-design-cn) — 面向编码智能体的中文图表技能：54 种类型，单文件 HTML/SVG，字体内嵌可离线打开 `2026-12-10`
+- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — An open-source remote desktop application designed for self-… `2026-12-08`
+- [Javis603/token-monitor](https://github.com/Javis603/token-monitor) — Local-first desktop app with multi-device sync. Track token… `2026-12-03`
+- [fortypercnt/stream-translator](https://github.com/fortypercnt/stream-translator) —  `2026-11-27`
+- [ionic-bond/stream-translator-gpt](https://github.com/ionic-bond/stream-translator-gpt) — A stream-translator fork with VAD based audio slicing & GPT… `2026-11-27`
+- [DancingLi/LiteAsk](https://github.com/DancingLi/LiteAsk) — Lightweight cross-platform (macOS & Windows) AI selection tr… `2026-11-24`
+- [Theproudcold/sea-resume](https://github.com/Theproudcold/sea-resume) — 纯前端的简历工作台：6 套模板、岗位版本管理与差异比较、自带 API Key 的 AI 助手、可搜索 PDF 导出。无后… `2026-11-24`
+- [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) — Official SGLang x Datawhale course on LLM inference: underst… `2026-11-20`
+- [guotree/magpie-websearch](https://github.com/guotree/magpie-websearch) — 给 magpie 更多搜索方式：一个插件，持续接入更多搜索 API。More web search for magpie… `2026-11-08`
+- [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) — 类finalshell的ssh客户端 // An source-available finalshell copy, w… `2026-11-08`
+- [wxyhgk/retain-pdf](https://github.com/wxyhgk/retain-pdf) — 在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档 `2026-11-06`
+- [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) — A free, source-available and fair-code licensed mac app clea… `2026-11-04`
+- [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) — Move and resize windows on macOS with keyboard shortcuts and… `2026-11-04`
+- [aonez/Keka](https://github.com/aonez/Keka) — The macOS & iOS file archiver `2026-11-04`
+- [thaw-app/Thaw](https://github.com/thaw-app/Thaw) — The open source menu bar manager. Home of Thaw and Punkto `2026-11-04`
 
-## 📑 分类导航
+## 分类导航
 
 | 分类 | 项目数 | 占比 | 文档 |
 |------|--------|------|------|
@@ -48,29 +48,29 @@
 | 🎯 面试资料 | 15 | `█░░░░░░░░░░░░░░░` (1%) | [docs/interview.md](docs/interview.md) |
 | 📦 其他与杂项 | 103 | `█░░░░░░░░░░░░░░░` (7%) | [docs/misc.md](docs/misc.md) |
 
-## 📊 快速入口
+## 快速入口
 
-- 📦 [全量索引(1395)](docs/all.md) — 所有项目按 ⭐ 排序
-- 🗣️ [按语言浏览](docs/by-language.md) — 语言分布一览
+- [全量索引（1395）](docs/all.md)：所有项目按星数排序
+- [按语言浏览](docs/by-language.md)：语言分布一览
 
-## 🔄 自动同步
+## 更新
 
-本仓库由 [GitHub Actions](.github/workflows/sync.yml) 每日自动拉取 Star 数据并重新生成,也可在 Actions 页面手动触发 `workflow_dispatch`。
+[GitHub Actions](.github/workflows/sync.yml) 每天拉取 Star 数据并重新生成，也可以在 Actions 页面手动触发 `workflow_dispatch`。
 
-### 本地手动更新
+本地更新需要 GitHub 认证；中文描述翻译额外需要 `NEWAPI_BASE_URL` 和 `NEWAPI_API_KEY`：
 
 ```bash
-# 1. 拉取 stars 数据(需要 GitHub 认证)
-bash scripts/fetch_stars.sh
-# 2. 拉取 Star Lists 归属(需要认证)
-python3 scripts/fetch_lists.py
-# 3. 增量翻译新项目的中文描述(需要 NEWAPI_BASE_URL/NEWAPI_API_KEY 环境变量)
-python3 scripts/translate.py
-# 4. 重新生成 README 与 docs/
-python3 scripts/gen_index.py
-# 干净检出/无网络时：用已提交的 data/stars.json 离线重建并逐字节校验
+bash scripts/fetch_stars.sh       # 拉取 stars
+python3 scripts/fetch_lists.py  # 拉取 Star Lists 归属
+python3 scripts/translate.py    # 增量翻译中文描述
+python3 scripts/gen_index.py    # 重新生成 README、docs 和 data/stars.json
+```
+
+干净检出或无网络时，可以用已提交的 `data/stars.json` 离线重建并逐字节校验：
+
+```bash
 python3 scripts/gen_index.py --check
 ```
 
-> 💡 翻译结果缓存在 `data/desc_zh.json` 随仓库提交,新 star 项目翻译前以英文原文显示。
+翻译缓存保存在 `data/desc_zh.json` 并随仓库提交；还没有翻译的新项目先显示英文描述。
 

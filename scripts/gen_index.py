@@ -286,10 +286,10 @@ def build_recent(repos, desc_zh, n=15):
     # 先按名字升序，再按 star 时间稳定倒序：同一时刻收藏的 repo 顺序可复现。
     starred.sort(key=lambda x: (x['full_name'].casefold(), x['full_name']))
     starred.sort(key=lambda x: x['starred_at'], reverse=True)
-    lines = ["## 🔥 最近收藏", ""]
+    lines = ["## 最近收藏", ""]
     for r in starred[:n]:
         date = r['starred_at'][:10]
-        lines.append(f"- ⭐ [{r['full_name']}]({r['html_url']}) — {zh_desc(r, desc_zh, 60)} `{date}`")
+        lines.append(f"- [{r['full_name']}]({r['html_url']}) — {zh_desc(r, desc_zh, 60)} `{date}`")
     lines.append("")
     return '\n'.join(lines)
 
@@ -297,18 +297,18 @@ def build_recent(repos, desc_zh, n=15):
 # ---------- 生成 README ----------
 def build_readme(total, counts, list_count, repos, desc_zh, today_str):
     readme = []
-    readme.append("# ⭐ StarsIndex")
+    readme.append("# StarsIndex")
     readme.append("")
-    readme.append(f"> 我的 GitHub Star 分类导航 · 由脚本自动生成 · 与 [Star Lists]({STAR_LISTS_URL}) 同步")
+    readme.append("我的 GitHub Star 分类索引。分类以 [Star Lists](" + STAR_LISTS_URL + ") 为准，README、分类页和前端数据都由脚本生成，不手改。")
     readme.append("")
     readme.append(f"![项目数]({badge('Star 项目', str(total), '8A2BE2')}) "
                   f"![最后同步]({badge('最后同步', today_str, '2ea44f')}) "
                   f"![自动更新]({badge('自动更新', 'GitHub Actions', '007ec6')})")
     readme.append("")
-    readme.append(f"> 📈 **{total}** 个项目 · **{len(CATEGORIES)}** 个分类 · **{list_count}** 个 Star Lists · 每日自动同步")
+    readme.append(f"当前收录 **{total}** 个项目，分为 **{len(CATEGORIES)}** 个主题，来自 **{list_count}** 个 Star Lists。")
     readme.append("")
     readme.append(build_recent(repos, desc_zh))
-    readme.append("## 📑 分类导航")
+    readme.append("## 分类导航")
     readme.append("")
     readme.append("| 分类 | 项目数 | 占比 | 文档 |")
     readme.append("|------|--------|------|------|")
@@ -318,32 +318,31 @@ def build_readme(total, counts, list_count, repos, desc_zh, today_str):
         readme.append(f"| {cat['emoji']} {cat['title']} | {cnt} | `{bar(ratio)}` "
                       f"({ratio*100:.0f}%) | [docs/{cat['key']}.md](docs/{cat['key']}.md) |")
     readme.append("")
-    readme.append("## 📊 快速入口")
+    readme.append("## 快速入口")
     readme.append("")
-    readme.append(f"- 📦 [全量索引({total})](docs/{ALL_INDEX}) — 所有项目按 ⭐ 排序")
-    readme.append(f"- 🗣️ [按语言浏览](docs/{LANG_INDEX}) — 语言分布一览")
+    readme.append(f"- [全量索引（{total}）](docs/{ALL_INDEX})：所有项目按星数排序")
+    readme.append(f"- [按语言浏览](docs/{LANG_INDEX})：语言分布一览")
     readme.append("")
-    readme.append("## 🔄 自动同步")
+    readme.append("## 更新")
     readme.append("")
-    readme.append("本仓库由 [GitHub Actions](.github/workflows/sync.yml) 每日自动拉取 Star 数据并重新生成,"
-                  "也可在 Actions 页面手动触发 `workflow_dispatch`。")
+    readme.append("[GitHub Actions](.github/workflows/sync.yml) 每天拉取 Star 数据并重新生成，也可以在 Actions 页面手动触发 `workflow_dispatch`。")
     readme.append("")
-    readme.append("### 本地手动更新")
+    readme.append("本地更新需要 GitHub 认证；中文描述翻译额外需要 `NEWAPI_BASE_URL` 和 `NEWAPI_API_KEY`：")
     readme.append("")
     readme.append("```bash")
-    readme.append("# 1. 拉取 stars 数据(需要 GitHub 认证)")
-    readme.append("bash scripts/fetch_stars.sh")
-    readme.append("# 2. 拉取 Star Lists 归属(需要认证)")
-    readme.append("python3 scripts/fetch_lists.py")
-    readme.append("# 3. 增量翻译新项目的中文描述(需要 NEWAPI_BASE_URL/NEWAPI_API_KEY 环境变量)")
-    readme.append("python3 scripts/translate.py")
-    readme.append("# 4. 重新生成 README 与 docs/")
-    readme.append("python3 scripts/gen_index.py")
-    readme.append("# 干净检出/无网络时：用已提交的 data/stars.json 离线重建并逐字节校验")
+    readme.append("bash scripts/fetch_stars.sh       # 拉取 stars")
+    readme.append("python3 scripts/fetch_lists.py  # 拉取 Star Lists 归属")
+    readme.append("python3 scripts/translate.py    # 增量翻译中文描述")
+    readme.append("python3 scripts/gen_index.py    # 重新生成 README、docs 和 data/stars.json")
+    readme.append("```")
+    readme.append("")
+    readme.append("干净检出或无网络时，可以用已提交的 `data/stars.json` 离线重建并逐字节校验：")
+    readme.append("")
+    readme.append("```bash")
     readme.append("python3 scripts/gen_index.py --check")
     readme.append("```")
     readme.append("")
-    readme.append("> 💡 翻译结果缓存在 `data/desc_zh.json` 随仓库提交,新 star 项目翻译前以英文原文显示。")
+    readme.append("翻译缓存保存在 `data/desc_zh.json` 并随仓库提交；还没有翻译的新项目先显示英文描述。")
     readme.append("")
     return '\n'.join(readme) + '\n'
 
