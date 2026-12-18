@@ -24,7 +24,7 @@
 | [q191201771/lal](https://github.com/q191201771/lal) | ⭐ 3.0k | Go | 🔥 Golang audio/video live streaming lib/client/server. support RTMP, RTSP(RTP/RT… |
 | [oldwinter/knowledge-garden](https://github.com/oldwinter/knowledge-garden) | ⭐ 2.5k | TypeScript | 我的第二大脑 second brain，我的数字花园 digital garden，用obsidian双链笔记软件写作而成 |
 | [zkep/my-geektime](https://github.com/zkep/my-geektime) | ⭐ 855 | Go | 👏 Make learning a lifelong habit. 学无止境 |
-| [lylehust/Chinese-IPTV](https://github.com/lylehust/Chinese-IPTV) | ⭐ 588 |  | 中国电视频道列表（IPV6） |
+| [lylehust/Chinese-IPTV](https://github.com/lylehust/Chinese-IPTV) | ⭐ 587 |  | 中国电视频道列表（IPV6） |
 | [hooke007/mpv.net_CM🟡](https://github.com/hooke007/mpv.net_CM) | ⭐ 544 |  | 🎞 mpv.net_CM 是中文分支模组 |
 
 ---
