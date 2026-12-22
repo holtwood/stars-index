@@ -2,12 +2,14 @@
 
 我的 GitHub Star 分类索引。分类以 [Star Lists](https://github.com/holtwood?tab=stars) 为准，README、分类页和前端数据都由脚本生成，不手改。
 
-![项目数](https://img.shields.io/badge/Star_项目-1395-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--21-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
+![项目数](https://img.shields.io/badge/Star_项目-1397-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--22-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
 
-当前收录 **1395** 个项目，分为 **19** 个主题，来自 **28** 个 Star Lists。
+当前收录 **1397** 个项目，分为 **19** 个主题，来自 **28** 个 Star Lists。
 
 ## 最近收藏
 
+- [AnInsomniacy/rayburst](https://github.com/AnInsomniacy/rayburst) — Redefining the open-source download manager `2026-12-21`
+- [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser) — 📂 Web File Browser `2026-12-21`
 - [Inupedia/diagram-design-cn](https://github.com/Inupedia/diagram-design-cn) — 面向编码智能体的中文图表技能：54 种类型，单文件 HTML/SVG，字体内嵌可离线打开 `2026-12-10`
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — An open-source remote desktop application designed for self-… `2026-12-08`
 - [Javis603/token-monitor](https://github.com/Javis603/token-monitor) — Local-first desktop app with multi-device sync. Track token… `2026-12-03`
@@ -21,8 +23,6 @@
 - [wxyhgk/retain-pdf](https://github.com/wxyhgk/retain-pdf) — 在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档 `2026-11-06`
 - [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) — A free, source-available and fair-code licensed mac app clea… `2026-11-04`
 - [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) — Move and resize windows on macOS with keyboard shortcuts and… `2026-11-04`
-- [aonez/Keka](https://github.com/aonez/Keka) — The macOS & iOS file archiver `2026-11-04`
-- [thaw-app/Thaw](https://github.com/thaw-app/Thaw) — The open source menu bar manager. Home of Thaw and Punkto `2026-11-04`
 
 ## 分类导航
 
@@ -46,11 +46,11 @@
 | 🧬 生物信息 | 51 | `█░░░░░░░░░░░░░░░` (4%) | [docs/bio.md](docs/bio.md) |
 | 📚 学习资源与清单 | 223 | `███░░░░░░░░░░░░░` (16%) | [docs/learning.md](docs/learning.md) |
 | 🎯 面试资料 | 15 | `█░░░░░░░░░░░░░░░` (1%) | [docs/interview.md](docs/interview.md) |
-| 📦 其他与杂项 | 103 | `█░░░░░░░░░░░░░░░` (7%) | [docs/misc.md](docs/misc.md) |
+| 📦 其他与杂项 | 105 | `█░░░░░░░░░░░░░░░` (8%) | [docs/misc.md](docs/misc.md) |
 
 ## 快速入口
 
-- [全量索引（1395）](docs/all.md)：所有项目按星数排序
+- [全量索引（1397）](docs/all.md)：所有项目按星数排序
 - [按语言浏览](docs/by-language.md)：语言分布一览
 
 ## 更新
