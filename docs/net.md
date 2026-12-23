@@ -6,10 +6,10 @@
 
 | 项目 | 星数 | 语言 | 描述 |
 |------|------|------|------|
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 166.6k | Rust | 基于 Tauri 构建的现代化图形界面客户端，支持在 Windows、macOS 和 Linux 运行，提供定制化代理体验 |
-| [2dust/v2rayN](https://github.com/2dust/v2rayN) | ⭐ 123.4k | C# | 支持Xray、sing-box等的多平台GUI客户端，兼容Windows、Linux与macOS |
-| [concord-net/FlClash](https://github.com/concord-net/FlClash) | ⭐ 72.1k | Dart | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-so… |
-| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | ⭐ 68.2k | Kotlin | 适用于 Android 的 V2Ray 客户端，支持 Xray 核心与 v2fly 核心 |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 166.8k | Rust | 基于 Tauri 构建的现代化图形界面客户端，支持在 Windows、macOS 和 Linux 运行，提供定制化代理体验 |
+| [2dust/v2rayN](https://github.com/2dust/v2rayN) | ⭐ 123.5k | C# | 支持Xray、sing-box等的多平台GUI客户端，兼容Windows、Linux与macOS |
+| [concord-net/FlClash](https://github.com/concord-net/FlClash) | ⭐ 72.4k | Dart | A multi-platform proxy client based on ClashMeta,simple and easy to use, open-so… |
+| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | ⭐ 68.3k | Kotlin | 适用于 Android 的 V2Ray 客户端，支持 Xray 核心与 v2fly 核心 |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | ⭐ 54.0k | Go | 一个用于聚合与分发的统一AI模型 hub，支持将各类大语言模型转换为兼容OpenAI、Claude或Gemini的格式，是供个人与企业进行模型管理的集中网关。 |
 | [MetaCubeX/ClashMetaForAndroid🔀](https://github.com/MetaCubeX/ClashMetaForAndroid) | ⭐ 52.0k | Kotlin | 适用于 Android 的基于规则的隧道工具 |
 | [Johnshall/Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever) | ⭐ 33.1k |  | 提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。 |
@@ -22,7 +22,7 @@
 | [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | ⭐ 22.7k | Shell | Xray、Tuic、hysteria2、sing-box 八合一一键脚本 |
 | [FelisCatus/SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | ⭐ 22.6k | CoffeeScript | 不再维护，详情见置顶 issue |
 | [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | ⭐ 21.3k |  | 🦄 🎃 👻 V2Ray 路由规则文件加强版，可代替 V2Ray 官方 geoip.dat 和 geosite.dat，适用于 V2Ray、Xray-core、m… |
-| [KaringX/karing](https://github.com/KaringX/karing) | ⭐ 16.7k | Dart | 简单强大的代理工具，支持 clash/sing-box 路由规则 |
+| [KaringX/karing](https://github.com/KaringX/karing) | ⭐ 16.8k | Dart | 简单强大的代理工具，支持 clash/sing-box 路由规则 |
 | [v2rayA/v2rayA](https://github.com/v2rayA/v2rayA) | ⭐ 16.0k | Go | Project V 的网页图形界面客户端，支持 VMess、VLESS、SS、SSR、Trojan、Tuic 与 Juicity 协议。 |
 | [MatsuriDayo/nekoray🟡](https://github.com/MatsuriDayo/nekoray) | ⭐ 15.1k | C++ | 不再维护，自寻替代品。 Qt based cross-platform GUI proxy configuration manager (backend: si… |
 | [alibaba/tengine](https://github.com/alibaba/tengine) | ⭐ 13.5k | C | 高性能 Web 服务器与反向代理，100% 兼容 nginx。 |
