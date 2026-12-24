@@ -7,7 +7,7 @@
 | 项目 | 星数 | 语言 | 描述 |
 |------|------|------|------|
 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | ⭐ 80.4k | Go | 快速可扩展的多平台 HTTP/1-2-3 Web 服务器，自带自动 HTTPS |
-| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | ⭐ 73.1k | Rust | 用 Rust 编写的非官方兼容 Bitwarden 的服务端，曾用名 bitwarden_rs |
+| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | ⭐ 73.2k | Rust | 用 Rust 编写的非官方兼容 Bitwarden 的服务端，曾用名 bitwarden_rs |
 | [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) | ⭐ 53.0k | Shell | 在 Docker 中运行 macOS 虚拟机！在 Docker 中运行接近原生性能的 OSX-KVM！支持 X11 转发！适用于 OS X 安全研究的 CI/C… |
 | [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) | ⭐ 39.6k | TypeScript | 使用 Trilium Notes 构建你的个人知识库 |
 | [nginx/nginx](https://github.com/nginx/nginx) | ⭐ 34.6k | C | NGINX 开源版官方仓库。 |
@@ -30,7 +30,7 @@
 | [shuguangnet/docker_backup_script](https://github.com/shuguangnet/docker_backup_script) | ⭐ 120 | Shell | 检测docker容器并自动备份挂载卷以及本地挂载目录 |
 | [Bioconductor/bioconductor_docker](https://github.com/Bioconductor/bioconductor_docker) | ⭐ 92 | Dockerfile | 适用于 Bioconductor 的 Docker 容器 |
 | [robertdebock/docker-ubuntu-systemd](https://github.com/robertdebock/docker-ubuntu-systemd) | ⭐ 36 | Dockerfile | 用于测试 Ansible 角色的容器，支持使用 systemd 功能 |
-| [eniocarboni/docker-ubuntu-systemd](https://github.com/eniocarboni/docker-ubuntu-systemd) | ⭐ 34 | Dockerfile | 预装 systemd 的 Ubuntu LTS Docker 容器，适用于 Ansible 和 Molecule 测试 |
+| [eniocarboni/docker-ubuntu-systemd](https://github.com/eniocarboni/docker-ubuntu-systemd) | ⭐ 35 | Dockerfile | 预装 systemd 的 Ubuntu LTS Docker 容器，适用于 Ansible 和 Molecule 测试 |
 | [spongehah/Openagent-Github-Bridge](https://github.com/spongehah/Openagent-Github-Bridge) | ⭐ 10 | Go | 用于AI修复Issue、开发规划、斜杠命令编码和PR评审、支持完整工作区控制的自托管GitHub转OpenCode桥接工具 |
 
 ---
