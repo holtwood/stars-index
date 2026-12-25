@@ -2,7 +2,7 @@
 
 我的 GitHub Star 分类索引。分类以 [Star Lists](https://github.com/holtwood?tab=stars) 为准，README、分类页和前端数据都由脚本生成，不手改。
 
-![项目数](https://img.shields.io/badge/Star_项目-1397-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--24-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
+![项目数](https://img.shields.io/badge/Star_项目-1397-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--25-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
 
 当前收录 **1397** 个项目，分为 **19** 个主题，来自 **28** 个 Star Lists。
 
