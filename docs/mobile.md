@@ -6,8 +6,8 @@
 
 | 项目 | 星数 | 语言 | 描述 |
 |------|------|------|------|
-| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 106.1k | Dart | AirDrop 的开源跨平台替代工具 |
-| [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | ⭐ 22.6k | Dart | PiliPlus |
+| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 106.3k | Dart | AirDrop 的开源跨平台替代工具 |
+| [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | ⭐ 22.7k | Dart | PiliPlus |
 | [CodeHubApp/CodeHub🟡](https://github.com/CodeHubApp/CodeHub) | ⭐ 22.5k | C# | CodeHub 是一款基于 Xamarin 开发的 iOS 应用程序 |
 | [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager) | ⭐ 20.1k | Kotlin | 一款可提升下载速度的下载管理器 |
 | [libre-tube/LibreTube](https://github.com/libre-tube/LibreTube) | ⭐ 13.2k | Kotlin | 适用于 Android 的第三方 YouTube 前端界面 |
