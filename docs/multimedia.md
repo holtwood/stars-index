@@ -6,7 +6,7 @@
 
 | 项目 | 星数 | 语言 | 描述 |
 |------|------|------|------|
-| [apache/echarts](https://github.com/apache/echarts) | ⭐ 68.0k | TypeScript | Apache ECharts 是一款功能强大、可交互的浏览器端图表与数据可视化库 |
+| [apache/echarts](https://github.com/apache/echarts) | ⭐ 68.1k | TypeScript | Apache ECharts 是一款功能强大、可交互的浏览器端图表与数据可视化库 |
 | [team-spotube/spotube](https://github.com/team-spotube/spotube) | ⭐ 51.6k | Kotlin | 🎧 Open source music streaming app! Available for both desktop & mobile! |
 | [iina/iina](https://github.com/iina/iina) | ⭐ 47.7k | Swift | 适用于 macOS 的现代化视频播放器。 |
 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | ⭐ 41.6k | Java | 适用于 Android 的自由轻量级流媒体前端 |
@@ -24,8 +24,8 @@
 | [q191201771/lal](https://github.com/q191201771/lal) | ⭐ 3.0k | Go | 🔥 Golang audio/video live streaming lib/client/server. support RTMP, RTSP(RTP/RT… |
 | [oldwinter/knowledge-garden](https://github.com/oldwinter/knowledge-garden) | ⭐ 2.5k | TypeScript | 我的第二大脑 second brain，我的数字花园 digital garden，用obsidian双链笔记软件写作而成 |
 | [zkep/my-geektime](https://github.com/zkep/my-geektime) | ⭐ 859 | Go | 👏 Make learning a lifelong habit. 学无止境 |
-| [lylehust/Chinese-IPTV](https://github.com/lylehust/Chinese-IPTV) | ⭐ 588 |  | 中国电视频道列表（IPV6） |
-| [hooke007/mpv.net_CM🟡](https://github.com/hooke007/mpv.net_CM) | ⭐ 543 |  | 🎞 mpv.net_CM 是中文分支模组 |
+| [lylehust/Chinese-IPTV](https://github.com/lylehust/Chinese-IPTV) | ⭐ 589 |  | 中国电视频道列表（IPV6） |
+| [hooke007/mpv.net_CM🟡](https://github.com/hooke007/mpv.net_CM) | ⭐ 542 |  | 🎞 mpv.net_CM 是中文分支模组 |
 
 ---
 [⬆ 返回顶部](#top)
