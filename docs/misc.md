@@ -6,43 +6,43 @@
 
 | 项目 | 星数 | 语言 | 描述 |
 |------|------|------|------|
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 276.5k | Python | The agent that grows with you |
-| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 215.4k | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code,… |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 137.8k | Rust | An open-source remote desktop application designed for self-hosting, as an alter… |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | ⭐ 114.4k | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer:… |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 276.7k | Python | The agent that grows with you |
+| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 217.6k | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code,… |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 138.0k | Rust | An open-source remote desktop application designed for self-hosting, as an alter… |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | ⭐ 114.7k | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer:… |
 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | ⭐ 96.0k | JavaScript | 酷炫的自托管监控工具 |
-| [yetone/magpie](https://github.com/yetone/magpie) | ⭐ 52.6k | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Co… |
-| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐ 49.8k | Python | 社区驱动的增强型文档管理系统：扫描、索引并归档您所有的文档 |
-| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | ⭐ 48.6k | TypeScript | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi… |
-| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 42.7k | C# | ShareX is a free and open-source application that enables users to capture or re… |
+| [yetone/magpie](https://github.com/yetone/magpie) | ⭐ 52.9k | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Co… |
+| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐ 50.0k | Python | 社区驱动的增强型文档管理系统：扫描、索引并归档您所有的文档 |
+| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | ⭐ 48.7k | TypeScript | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi… |
+| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 42.8k | C# | ShareX is a free and open-source application that enables users to capture or re… |
 | [LC044/WeChatMsg](https://github.com/LC044/WeChatMsg) | ⭐ 42.4k |  |  |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | ⭐ 42.0k | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | ⭐ 42.1k | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
 | [searxng/searxng](https://github.com/searxng/searxng) | ⭐ 40.9k | Python | SearXNG 是一款免费的互联网元搜索引擎，可聚合来自多种搜索服务与数据库的搜索结果。它不会追踪用户，也不会为用户建立画像。 |
 | [zellij-org/zellij](https://github.com/zellij-org/zellij) | ⭐ 36.9k | Rust | A terminal workspace with batteries included |
 | [gethomepage/homepage](https://github.com/gethomepage/homepage) | ⭐ 34.3k | JavaScript | 支持Docker和服务API集成的高度可自定义主页（起始页/应用仪表盘） |
 | [atuinsh/atuin](https://github.com/atuinsh/atuin) | ⭐ 33.1k | Rust | ✨ Shell history and AI agent sessions, searchable, resumable and synced across m… |
 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | ⭐ 30.6k | Swift | Move and resize windows on macOS with keyboard shortcuts and snap areas |
-| [henrygd/beszel](https://github.com/henrygd/beszel) | ⭐ 28.4k | Go | 轻量服务器监控，支持历史数据、Docker 统计和告警。 |
-| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | ⭐ 28.2k | Python | DeepInfer: High-performance, large-scale inference framework for DeepSeek models |
+| [henrygd/beszel](https://github.com/henrygd/beszel) | ⭐ 28.5k | Go | 轻量服务器监控，支持历史数据、Docker 统计和告警。 |
+| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | ⭐ 28.3k | Python | DeepInfer: High-performance, large-scale inference framework for DeepSeek models |
 | [louislam/dockge](https://github.com/louislam/dockge) | ⭐ 25.1k | TypeScript | 美观易用且响应式的自托管 docker compose.yaml 面向栈管理器 |
 | [Gar-b-age/CookLikeHOC](https://github.com/Gar-b-age/CookLikeHOC) | ⭐ 25.0k | JavaScript | 🥢像老乡鸡🐔那样做饭。已添加2026年发布的《老乡鸡菜品溯源报告 2.0中新出现的菜品。主要部分于2024年完工，非老乡鸡官方仓库。文字来自《老乡鸡菜品溯源报告… |
 | [p0deje/Maccy](https://github.com/p0deje/Maccy) | ⭐ 22.8k | Swift | Lightweight clipboard manager for macOS |
-| [docmost/docmost](https://github.com/docmost/docmost) | ⭐ 22.7k | TypeScript | Docmost is an open-source collaborative wiki and documentation software. It is a… |
+| [docmost/docmost](https://github.com/docmost/docmost) | ⭐ 22.8k | TypeScript | Docmost is an open-source collaborative wiki and documentation software. It is a… |
 | [Caldis/Mos](https://github.com/Caldis/Mos) | ⭐ 22.2k | Swift | 一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  |  A lightweight tool used to… |
 | [alibaba/zvec](https://github.com/alibaba/zvec) | ⭐ 16.4k | C++ | A lightweight, lightning-fast, in-process vector database |
 | [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) | ⭐ 15.4k | Swift | A free, source-available and fair-code licensed mac app cleaner |
 | [openchamber/openchamber](https://github.com/openchamber/openchamber) | ⭐ 14.1k | TypeScript | Open-source workspace for AI coding agents. Work with one agent or coordinate do… |
 | [CyberCommy/geektime-books](https://github.com/CyberCommy/geektime-books) | ⭐ 13.5k |  | :books: 极客时间电子书 |
 | [thaw-app/Thaw](https://github.com/thaw-app/Thaw) | ⭐ 13.4k | Swift | The open source menu bar manager. Home of Thaw and Punkto |
-| [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM) | ⭐ 12.2k | Python | MiniCPM5: SOTA on-device LLMs, small yet powerful. |
 | [AnInsomniacy/rayburst](https://github.com/AnInsomniacy/rayburst) | ⭐ 12.2k | TypeScript | Redefining the open-source download manager |
+| [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM) | ⭐ 12.2k | Python | MiniCPM5: SOTA on-device LLMs, small yet powerful. |
 | [sissbruecker/linkding](https://github.com/sissbruecker/linkding) | ⭐ 11.6k | Python | 可自托管的书签管理器，设计简约、运行快速，通过Docker即可轻松部署。 |
-| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ⭐ 11.2k | TypeScript | Let AI agents use your real, logged-in browser without interrupting your work. C… |
+| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | ⭐ 11.3k | TypeScript | Let AI agents use your real, logged-in browser without interrupting your work. C… |
 | [nezhahq/nezha](https://github.com/nezhahq/nezha) | ⭐ 10.5k | Go | :trollface: Self-hosted, lightweight server and website monitoring and O&M tool |
 | [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser) | ⭐ 9.8k | Go | 📂 Web File Browser |
 | [zai-org/ZCode](https://github.com/zai-org/ZCode) | ⭐ 9.3k | TypeScript | Z.ai's coding agent harness. Powerful, intelligent, extensible. |
 | [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) | ⭐ 9.1k | Python | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配… |
-| [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) | ⭐ 9.0k | TypeScript | BookOrbit: Your Reading Space |
+| [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) | ⭐ 9.1k | TypeScript | BookOrbit: Your Reading Space |
 | [vastsa/FileCodeBox](https://github.com/vastsa/FileCodeBox) | ⭐ 8.9k | Python | 文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anonymous Passc… |
 | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | ⭐ 8.8k | PHP | A minimalist, open source online pastebin where the server has zero knowledge of… |
 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | ⭐ 8.6k | TypeScript | ThinkRail is the agentic IDE that gets better every time you use it |
@@ -68,20 +68,20 @@
 | [DEEIX-AI/DEEIX-Chat](https://github.com/DEEIX-AI/DEEIX-Chat) | ⭐ 1.7k | Go | An enterprise AI workspace for model routing, multimodal chat, files, tools, bil… |
 | [uaxe/geektime-docs](https://github.com/uaxe/geektime-docs) | ⭐ 1.5k | Python | 👏极客时间 pdf & markdown 文档 |
 | [CometixSpace/CCursor](https://github.com/CometixSpace/CCursor) | ⭐ 1.2k | TypeScript | 为 Cursor IDE 自带密钥！ |
-| [AnnaSuSu/TechSpar](https://github.com/AnnaSuSu/TechSpar) | ⭐ 1.1k | TypeScript | 一个持续进化的面试训练系统。在线体验地址：https://techspar.cn |
+| [AnnaSuSu/TechSpar](https://github.com/AnnaSuSu/TechSpar) | ⭐ 1.2k | TypeScript | 一个持续进化的面试训练系统。在线体验地址：https://techspar.cn |
 | [OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL) | ⭐ 1.1k |  | 去AI味提示词-作家增强-SKILL |
 | [J3n5en/bye](https://github.com/J3n5en/bye) | ⭐ 1.0k |  |  |
 | [nicoxiang/geektime-downloader](https://github.com/nicoxiang/geektime-downloader) | ⭐ 987 | Go | 极客时间课程下载器，支持下载极客时间专栏/视频课/每日一课/大厂实践/训练营视频 |
 | [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) | ⭐ 984 | Shell | Ally-Health 是一款智能医疗助手，它依托先进AI技术与医学专业知识革新个人健康管理。它通过自然语言交互帮助用户记录症状、管理用药、整理病历并获取多学科… |
 | [konbakuyomu/smartsearch](https://github.com/konbakuyomu/smartsearch) | ⭐ 965 | Python |  |
 | [markhorn-dev/astro-nano](https://github.com/markhorn-dev/astro-nano) | ⭐ 959 | Astro | Astro Nano is a static, minimalist, lightweight, lightning fast portfolio and bl… |
-| [czm15053/write-notes-like-deepseek](https://github.com/czm15053/write-notes-like-deepseek) | ⭐ 957 | HTML | 像 DeepSeek 团队一样沉淀 Agent Notes——决策、取舍与验证一处留痕，半年后仍可追溯。可叠加到任何仓库 |
-| [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) | ⭐ 915 | Go | 类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and m… |
+| [czm15053/write-notes-like-deepseek](https://github.com/czm15053/write-notes-like-deepseek) | ⭐ 958 | HTML | 像 DeepSeek 团队一样沉淀 Agent Notes——决策、取舍与验证一处留痕，半年后仍可追溯。可叠加到任何仓库 |
+| [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) | ⭐ 922 | Go | 类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and m… |
 | [golangboy/wxocr](https://github.com/golangboy/wxocr) | ⭐ 890 |  | 无内容 |
 | [zkep/my-geektime](https://github.com/zkep/my-geektime) | ⭐ 859 | Go | 👏 Make learning a lifelong habit. 学无止境 |
-| [MAXeaglet/commandcode-proxy](https://github.com/MAXeaglet/commandcode-proxy) | ⭐ 821 | JavaScript | Command Code API 反代代理，兼容 OpenAI 与 Anthropic 接口 | Reverse proxy exposing Command… |
+| [MAXeaglet/commandcode-proxy](https://github.com/MAXeaglet/commandcode-proxy) | ⭐ 823 | JavaScript | Command Code API 反代代理，兼容 OpenAI 与 Anthropic 接口 | Reverse proxy exposing Command… |
 | [Delppine1024/TGreen](https://github.com/Delppine1024/TGreen) | ⭐ 797 |  | 部分文件在 T v1.1 上可正常运行（最新支持版本为 v1.9.5/1.9.2-dev），基于 TC 开发 |
-| [trevortylerlee/astro-micro](https://github.com/trevortylerlee/astro-micro) | ⭐ 544 | Astro | Blog theme for Astro with search and comments built-in. Zero frameworks. |
+| [trevortylerlee/astro-micro](https://github.com/trevortylerlee/astro-micro) | ⭐ 545 | Astro | Blog theme for Astro with search and comments built-in. Zero frameworks. |
 | [uaxe/geektime-pdfs](https://github.com/uaxe/geektime-pdfs) | ⭐ 418 |  | 👏极客时间 pdf |
 | [Jia-Ethan/zcode-keysmith](https://github.com/Jia-Ethan/zcode-keysmith) | ⭐ 377 | Python | ZCode App managed true system-role entrypoint |
 | [gpu-mode/reference-kernels](https://github.com/gpu-mode/reference-kernels) | ⭐ 346 | Python | Official Problem Sets / Reference Kernels for the GPU MODE Leaderboard! |
