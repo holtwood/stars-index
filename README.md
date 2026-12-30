@@ -2,12 +2,15 @@
 
 我的 GitHub Star 分类索引。分类以 [Star Lists](https://github.com/holtwood?tab=stars) 为准，README、分类页和前端数据都由脚本生成，不手改。
 
-![项目数](https://img.shields.io/badge/Star_项目-1399-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--29-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
+![项目数](https://img.shields.io/badge/Star_项目-1402-8A2BE2) ![最后同步](https://img.shields.io/badge/最后同步-2026--12--30-2ea44f) ![自动更新](https://img.shields.io/badge/自动更新-GitHub_Actions-007ec6)
 
-当前收录 **1399** 个项目，分为 **19** 个主题，来自 **28** 个 Star Lists。
+当前收录 **1402** 个项目，分为 **19** 个主题，来自 **28** 个 Star Lists。
 
 ## 最近收藏
 
+- [AlienTechSoftware/notecraft](https://github.com/AlienTechSoftware/notecraft) — An open-source note-taking and organization app, built to be… `2026-12-30`
+- [tagspaces/tagspaces](https://github.com/tagspaces/tagspaces) — TagSpaces is an offline, open source, document manager with… `2026-12-30`
+- [huami1314/WCLab](https://github.com/huami1314/WCLab) — 微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱 `2026-12-30`
 - [t8y2/dbx](https://github.com/t8y2/dbx) — lightweight cross-platform database client for 100+ database… `2026-12-28`
 - [storytold/craft-anything](https://github.com/storytold/craft-anything) — Craft Anything: understand how any software works, and craft… `2026-12-28`
 - [AnInsomniacy/rayburst](https://github.com/AnInsomniacy/rayburst) — Redefining the open-source download manager `2026-12-21`
@@ -20,9 +23,6 @@
 - [DancingLi/LiteAsk](https://github.com/DancingLi/LiteAsk) — Lightweight cross-platform (macOS & Windows) AI selection tr… `2026-11-24`
 - [Theproudcold/sea-resume](https://github.com/Theproudcold/sea-resume) — 纯前端的简历工作台：6 套模板、岗位版本管理与差异比较、自带 API Key 的 AI 助手、可搜索 PDF 导出。无后… `2026-11-24`
 - [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) — Official SGLang x Datawhale course on LLM inference: underst… `2026-11-20`
-- [guotree/magpie-websearch](https://github.com/guotree/magpie-websearch) — 给 magpie 更多搜索方式：一个插件，持续接入更多搜索 API。More web search for magpie… `2026-11-08`
-- [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) — 类finalshell的ssh客户端 // An source-available finalshell copy, w… `2026-11-08`
-- [wxyhgk/retain-pdf](https://github.com/wxyhgk/retain-pdf) — 在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档 `2026-11-06`
 
 ## 分类导航
 
@@ -46,11 +46,11 @@
 | 🧬 生物信息 | 51 | `█░░░░░░░░░░░░░░░` (4%) | [docs/bio.md](docs/bio.md) |
 | 📚 学习资源与清单 | 223 | `███░░░░░░░░░░░░░` (16%) | [docs/learning.md](docs/learning.md) |
 | 🎯 面试资料 | 15 | `█░░░░░░░░░░░░░░░` (1%) | [docs/interview.md](docs/interview.md) |
-| 📦 其他与杂项 | 107 | `█░░░░░░░░░░░░░░░` (8%) | [docs/misc.md](docs/misc.md) |
+| 📦 其他与杂项 | 110 | `█░░░░░░░░░░░░░░░` (8%) | [docs/misc.md](docs/misc.md) |
 
 ## 快速入口
 
-- [全量索引（1399）](docs/all.md)：所有项目按星数排序
+- [全量索引（1402）](docs/all.md)：所有项目按星数排序
 - [按语言浏览](docs/by-language.md)：语言分布一览
 
 ## 更新
