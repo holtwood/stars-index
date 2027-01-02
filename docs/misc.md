@@ -6,32 +6,32 @@
 
 | 项目 | 星数 | 语言 | 描述 |
 |------|------|------|------|
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 278.6k | Python | The agent that grows with you |
-| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 228.4k | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code,… |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 139.0k | Rust | An open-source remote desktop application designed for self-hosting, as an alter… |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | ⭐ 116.3k | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer:… |
-| [GrowingGit/GitHub-Chinese-Top-Charts](https://github.com/GrowingGit/GitHub-Chinese-Top-Charts) | ⭐ 108.3k | Java | :cn: GitHub中文排行榜，各语言分设「软件 | 资料」榜单，精准定位中文好项目。各取所需，高效学习。 |
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | ⭐ 96.1k | JavaScript | 酷炫的自托管监控工具 |
-| [storytold/photocraft](https://github.com/storytold/photocraft) | ⭐ 87.2k | Rust | PhotoCraft: An open-source photo editor written from scratch in pure Rust |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | ⭐ 57.9k | Rust | Craft Anything: understand how any software works, and craft your own. |
-| [yetone/magpie](https://github.com/yetone/magpie) | ⭐ 54.1k | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Co… |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 278.8k | Python | The agent that grows with you |
+| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 230.1k | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code,… |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 139.1k | Rust | An open-source remote desktop application designed for self-hosting, as an alter… |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | ⭐ 116.9k | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer:… |
+| [GrowingGit/GitHub-Chinese-Top-Charts](https://github.com/GrowingGit/GitHub-Chinese-Top-Charts) | ⭐ 108.4k | Java | :cn: GitHub中文排行榜，各语言分设「软件 | 资料」榜单，精准定位中文好项目。各取所需，高效学习。 |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | ⭐ 96.2k | JavaScript | 酷炫的自托管监控工具 |
+| [storytold/photocraft](https://github.com/storytold/photocraft) | ⭐ 87.4k | Rust | PhotoCraft: An open-source photo editor written from scratch in pure Rust |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | ⭐ 58.6k | Rust | Craft Anything: understand how any software works, and craft your own. |
+| [yetone/magpie](https://github.com/yetone/magpie) | ⭐ 54.2k | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Co… |
 | [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐ 50.2k | Python | 社区驱动的增强型文档管理系统：扫描、索引并归档您所有的文档 |
 | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | ⭐ 48.8k | TypeScript | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi… |
-| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 42.9k | C# | ShareX is a free and open-source application that enables users to capture or re… |
+| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 43.0k | C# | ShareX is a free and open-source application that enables users to capture or re… |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | ⭐ 42.4k | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
 | [LC044/WeChatMsg](https://github.com/LC044/WeChatMsg) | ⭐ 42.4k |  |  |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | ⭐ 42.3k | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
-| [searxng/searxng](https://github.com/searxng/searxng) | ⭐ 41.0k | Python | SearXNG 是一款免费的互联网元搜索引擎，可聚合来自多种搜索服务与数据库的搜索结果。它不会追踪用户，也不会为用户建立画像。 |
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | ⭐ 40.5k | Go | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an… |
+| [searxng/searxng](https://github.com/searxng/searxng) | ⭐ 41.1k | Python | SearXNG 是一款免费的互联网元搜索引擎，可聚合来自多种搜索服务与数据库的搜索结果。它不会追踪用户，也不会为用户建立画像。 |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | ⭐ 40.7k | Go | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an… |
 | [zellij-org/zellij](https://github.com/zellij-org/zellij) | ⭐ 37.0k | Rust | A terminal workspace with batteries included |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | ⭐ 35.6k | Rust | lightweight cross-platform database client for 100+ databases, including MySQL,… |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | ⭐ 35.7k | Rust | lightweight cross-platform database client for 100+ databases, including MySQL,… |
 | [gethomepage/homepage](https://github.com/gethomepage/homepage) | ⭐ 34.4k | JavaScript | 支持Docker和服务API集成的高度可自定义主页（起始页/应用仪表盘） |
 | [atuinsh/atuin](https://github.com/atuinsh/atuin) | ⭐ 33.2k | Rust | ✨ Shell history and AI agent sessions, searchable, resumable and synced across m… |
 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | ⭐ 30.6k | Swift | Move and resize windows on macOS with keyboard shortcuts and snap areas |
-| [henrygd/beszel](https://github.com/henrygd/beszel) | ⭐ 28.6k | Go | 轻量服务器监控，支持历史数据、Docker 统计和告警。 |
+| [henrygd/beszel](https://github.com/henrygd/beszel) | ⭐ 28.7k | Go | 轻量服务器监控，支持历史数据、Docker 统计和告警。 |
 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | ⭐ 28.3k | Python | DeepInfer: High-performance, large-scale inference framework for DeepSeek models |
 | [louislam/dockge](https://github.com/louislam/dockge) | ⭐ 25.1k | TypeScript | 美观易用且响应式的自托管 docker compose.yaml 面向栈管理器 |
 | [Gar-b-age/CookLikeHOC](https://github.com/Gar-b-age/CookLikeHOC) | ⭐ 25.0k | JavaScript | 🥢像老乡鸡🐔那样做饭。已添加2026年发布的《老乡鸡菜品溯源报告 2.0中新出现的菜品。主要部分于2024年完工，非老乡鸡官方仓库。文字来自《老乡鸡菜品溯源报告… |
-| [p0deje/Maccy](https://github.com/p0deje/Maccy) | ⭐ 22.8k | Swift | Lightweight clipboard manager for macOS |
+| [p0deje/Maccy](https://github.com/p0deje/Maccy) | ⭐ 22.9k | Swift | Lightweight clipboard manager for macOS |
 | [docmost/docmost](https://github.com/docmost/docmost) | ⭐ 22.8k | TypeScript | Docmost is an open-source collaborative wiki and documentation software. It is a… |
 | [Caldis/Mos](https://github.com/Caldis/Mos) | ⭐ 22.3k | Swift | 一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  |  A lightweight tool used to… |
 | [alibaba/zvec](https://github.com/alibaba/zvec) | ⭐ 16.4k | C++ | A lightweight, lightning-fast, in-process vector database |
@@ -66,7 +66,7 @@
 | [deepseek-ai/deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe) | ⭐ 3.1k | Rust |  |
 | [angusdevgo/IDM_Pro_Tool](https://github.com/angusdevgo/IDM_Pro_Tool) | ⭐ 2.9k | C# | Activation & Lifecycle State Maintenance Toolkit |
 | [wxyhgk/retain-pdf](https://github.com/wxyhgk/retain-pdf) | ⭐ 2.8k | Rust | 在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档 |
-| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | ⭐ 2.6k | Python | Official SGLang x Datawhale course on LLM inference: understand inference, build… |
+| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | ⭐ 2.7k | Python | Official SGLang x Datawhale course on LLM inference: understand inference, build… |
 | [wechat-miniprogram/weui-miniprogram](https://github.com/wechat-miniprogram/weui-miniprogram) | ⭐ 2.4k | TypeScript | 小程序WeUI组件库 |
 | [yhan219/navicat_reset_mac🟡](https://github.com/yhan219/navicat_reset_mac) | ⭐ 2.3k |  | navicat mac版无限重置试用期脚本 Navicat Mac Version Unlimited Trial Reset Script |
 | [anzhihe/learning](https://github.com/anzhihe/learning) | ⭐ 2.2k | Python | Learning Shell，Python，Golang，System，Network |
@@ -86,26 +86,26 @@
 | [czm15053/write-notes-like-deepseek](https://github.com/czm15053/write-notes-like-deepseek) | ⭐ 977 | HTML | 像 DeepSeek 团队一样沉淀 Agent Notes——决策、取舍与验证一处留痕，半年后仍可追溯。可叠加到任何仓库 |
 | [konbakuyomu/smartsearch](https://github.com/konbakuyomu/smartsearch) | ⭐ 964 | Python |  |
 | [markhorn-dev/astro-nano](https://github.com/markhorn-dev/astro-nano) | ⭐ 960 | Astro | Astro Nano is a static, minimalist, lightweight, lightning fast portfolio and bl… |
-| [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) | ⭐ 936 | Go | 类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and m… |
+| [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) | ⭐ 937 | Go | 类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and m… |
 | [golangboy/wxocr](https://github.com/golangboy/wxocr) | ⭐ 890 |  | 无内容 |
 | [zkep/my-geektime](https://github.com/zkep/my-geektime) | ⭐ 863 | Go | 👏 Make learning a lifelong habit. 学无止境 |
-| [MAXeaglet/commandcode-proxy](https://github.com/MAXeaglet/commandcode-proxy) | ⭐ 822 | JavaScript | Command Code API 反代代理，兼容 OpenAI 与 Anthropic 接口 | Reverse proxy exposing Command… |
+| [MAXeaglet/commandcode-proxy](https://github.com/MAXeaglet/commandcode-proxy) | ⭐ 823 | JavaScript | Command Code API 反代代理，兼容 OpenAI 与 Anthropic 接口 | Reverse proxy exposing Command… |
 | [Delppine1024/TGreen](https://github.com/Delppine1024/TGreen) | ⭐ 797 |  | 部分文件在 T v1.1 上可正常运行（最新支持版本为 v1.9.5/1.9.2-dev），基于 TC 开发 |
-| [AlienTechSoftware/notecraft](https://github.com/AlienTechSoftware/notecraft) | ⭐ 651 | Rust | An open-source note-taking and organization app, built to be user-friendly and c… |
+| [AlienTechSoftware/notecraft](https://github.com/AlienTechSoftware/notecraft) | ⭐ 656 | Rust | An open-source note-taking and organization app, built to be user-friendly and c… |
 | [trevortylerlee/astro-micro](https://github.com/trevortylerlee/astro-micro) | ⭐ 545 | Astro | Blog theme for Astro with search and comments built-in. Zero frameworks. |
-| [takushun-wu/WenYuanFonts](https://github.com/takushun-wu/WenYuanFonts) | ⭐ 526 |  | 一种更加适合简体中文情景及其TeX领域的开源中文字体。/A more suitable open-source Chinese font collection… |
+| [takushun-wu/WenYuanFonts](https://github.com/takushun-wu/WenYuanFonts) | ⭐ 527 |  | 一种更加适合简体中文情景及其TeX领域的开源中文字体。/A more suitable open-source Chinese font collection… |
 | [uaxe/geektime-pdfs](https://github.com/uaxe/geektime-pdfs) | ⭐ 418 |  | 👏极客时间 pdf |
 | [Jia-Ethan/zcode-keysmith](https://github.com/Jia-Ethan/zcode-keysmith) | ⭐ 376 | Python | ZCode App managed true system-role entrypoint |
 | [gpu-mode/reference-kernels](https://github.com/gpu-mode/reference-kernels) | ⭐ 345 | Python | Official Problem Sets / Reference Kernels for the GPU MODE Leaderboard! |
 | [fortypercnt/stream-translator](https://github.com/fortypercnt/stream-translator) | ⭐ 271 | Python |  |
 | [soshial/xdxf_makedict](https://github.com/soshial/xdxf_makedict) | ⭐ 250 |  | XDXF 是开放免费的词典格式，以结构化语义化方式存储词条，是兼容性最强的可转换词典格式 |
-| [ionic-bond/stream-translator-gpt🔀](https://github.com/ionic-bond/stream-translator-gpt) | ⭐ 230 | Python | A stream-translator fork with VAD based audio slicing & GPT / Gemini translation… |
+| [ionic-bond/stream-translator-gpt🔀](https://github.com/ionic-bond/stream-translator-gpt) | ⭐ 231 | Python | A stream-translator fork with VAD based audio slicing & GPT / Gemini translation… |
 | [yyxyz/Book](https://github.com/yyxyz/Book) | ⭐ 225 |  |  |
 | [johnnynunez/Xiaomi-Notebook-Air-1Gen](https://github.com/johnnynunez/Xiaomi-Notebook-Air-1Gen) | ⭐ 176 | ASL | 小米笔记本Air 第一代 |
 | [Saivineeth147/lora-speedrun](https://github.com/Saivineeth147/lora-speedrun) | ⭐ 154 | Python | Speedrunning LoRA fine-tuning: frozen task, frozen hardware, public wall-clock l… |
 | [wtsnwei/pdsp](https://github.com/wtsnwei/pdsp) | ⭐ 134 | TeX | 《Personal Development for Smart People》的中文自译版 |
 | [yihui/hugo-prose](https://github.com/yihui/hugo-prose) | ⭐ 117 | HTML | A Hugo theme derived from the XMin theme, and inspired by Wowchemy, Distill, and… |
-| [Inupedia/diagram-design-cn](https://github.com/Inupedia/diagram-design-cn) | ⭐ 111 | HTML | 面向编码智能体的中文图表技能：54 种类型，单文件 HTML/SVG，字体内嵌可离线打开 |
+| [Inupedia/diagram-design-cn](https://github.com/Inupedia/diagram-design-cn) | ⭐ 112 | HTML | 面向编码智能体的中文图表技能：54 种类型，单文件 HTML/SVG，字体内嵌可离线打开 |
 | [archibate/dotfiles-opencode](https://github.com/archibate/dotfiles-opencode) | ⭐ 110 | Python | Archibate 针对 OpenCode 的个人配置 |
 | [ChinaSiro/PromPub.com](https://github.com/ChinaSiro/PromPub.com) | ⭐ 109 | Io |  |
 | [cpulxb/WSL-Image-Clipboard-Helper](https://github.com/cpulxb/WSL-Image-Clipboard-Helper) | ⭐ 100 | Rust | 该工具用于在 Windows 中配合 WSL 环境下的 Claude Code、CodeX、OpenCode等 AI 工具，快速保存剪贴板图片并将其转换为 WS… |
